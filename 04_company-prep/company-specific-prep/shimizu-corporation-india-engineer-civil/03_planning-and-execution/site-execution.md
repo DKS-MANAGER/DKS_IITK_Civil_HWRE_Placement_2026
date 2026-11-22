@@ -1,9 +1,9 @@
-# Technical Guide: Site Execution Management & Field Operations
+ï»¿# Technical Guide: Site Execution Management & Field Operations
 ## Daily Supervision Routines, Subcontractor Coordination & Night Pours
 
-[![Module](https://img.shields.io/badge/Module-Site%20Execution-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/03_planning-and-execution/site-execution.md)
-[![Culture](https://img.shields.io/badge/Japanese%20Site%20Culture-Monozukuri%20%7C%205S-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%2C%203%2C%204-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Site%20Execution-blue.svg)](./shimizu-corporation-india-engineer-civil/03_planning-and-execution/site-execution.md)
+[![Culture](https://img.shields.io/badge/Japanese%20Site%20Culture-Monozukuri%20%7C%205S-orange.svg)](./shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%2C%203%2C%204-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -30,7 +30,7 @@ The Site Civil Engineer drives progress through three operational windows each d
 
 ## 2. Managing Mass Concrete Pours & Night Shifts
 
-Heavy industrial foundations (mats $>1.0$ m thickness, concrete volume $>200$ m³) require specialized night pour management to prevent thermal cracking:
+Heavy industrial foundations (mats $>1.0$ m thickness, concrete volume $>200$ mï¿½) require specialized night pour management to prevent thermal cracking:
 
 1. **Thermal Cracking Prevention:** Hydration of cement generates heat. The core-to-surface temperature differential must not exceed **$20^\circ\text{C}$**.
 2. **Night Pour Advantages:** Lower ambient temperatures reduce peak core hydration temperature and slow slump loss.

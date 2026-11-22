@@ -1,8 +1,8 @@
-# Honest Technical Gap Analysis & Interview Defense Playbook
+﻿# Honest Technical Gap Analysis & Interview Defense Playbook
 ## Identifying Experience Gaps, Constructing Authentic Narratives & Rebuttal Strategies
 
-[![Gap Analysis](https://img.shields.io/badge/Audit-Honest%20Gap%20Analysis-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/10_candidate-fit/gap-analysis.md)
-[![Defense](https://img.shields.io/badge/Interview%20Defense-Zero%20Fabrication-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/hr-interview.md)
+[![Gap Analysis](https://img.shields.io/badge/Audit-Honest%20Gap%20Analysis-blue.svg)](./shimizu-corporation-india-engineer-civil/10_candidate-fit/gap-analysis.md)
+[![Defense](https://img.shields.io/badge/Interview%20Defense-Zero%20Fabrication-green.svg)](./shimizu-corporation-india-engineer-civil/08_interviews/hr-interview.md)
 
 ---
 
@@ -34,10 +34,10 @@ Acknowledge the gap directly, demonstrate that you have thoroughly mastered the 
 
 ## 3. Sample Interview Defense Dialogues
 
-#### Q: "Your resume shows high academic achievement at VNIT and IIT Kanpur in fluid mechanics and modeling. Why should we hire someone with zero site execution experience over a local B.Tech graduate who worked on a building site for 1 year?"
+#### Q: "Your resume shows high academic achievement at Tier-1 NIT and IIT Kanpur in fluid mechanics and modeling. Why should we hire someone with zero site execution experience over a local B.Tech graduate who worked on a building site for 1 year?"
 * **Model Candidate Response:**
   > *"That is a completely fair and important question. While a candidate with a year of local site experience has spent time on a job site, they have often learned fragmented, informal practices that may not align with Shimizu's disciplined Japanese engineering standards.
-  > What I bring is a rock-solid, uncompromised theoretical civil foundation from VNIT Nagpur, combined with the highest level of analytical rigor, precision, and problem-solving discipline from IIT Kanpur. I have thoroughly prepared myself for the realities of this role: from IS 456 concrete acceptance criteria and machine foundation tolerances (IS 2974) to CPWD rate analysis and Shimizu's KYT safety routines.
+  > What I bring is a rock-solid, uncompromised theoretical civil foundation from Tier-1 NIT Nagpur, combined with the highest level of analytical rigor, precision, and problem-solving discipline from IIT Kanpur. I have thoroughly prepared myself for the realities of this role: from IS 456 concrete acceptance criteria and machine foundation tolerances (IS 2974) to CPWD rate analysis and Shimizu's KYT safety routines.
   > Most importantly, my learning agility is proven: at IIT Kanpur, I mastered complex computational fluid modeling and advanced software tools in months. Under the mentorship of Shimizu's senior engineers, I will absorb your site execution SOPs and quality standards faster and with greater technical fidelity than someone carrying unvetted field habits."*
 
 #### Q: "How will you handle a situation on site where an experienced 50-year-old subcontractor foreman aggressively challenges your technical instructions?"

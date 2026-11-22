@@ -1,9 +1,9 @@
-# Commercial Management Deliverables & Subcontract Templates
+ï»¿# Commercial Management Deliverables & Subcontract Templates
 ## Subcontractor Work Orders, Quotation Comparison, RA Billing, Extra Items & EOT Dossiers
 
-[![Document Type](https://img.shields.io/badge/System-Commercial%20Management-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/commercial-management-templates.md)
-[![Standards](https://img.shields.io/badge/Standards-CPWD%20GCC%20%7C%20FIDIC-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contracts-and-boq.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-5%2C%207%2C%2010-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Document Type](https://img.shields.io/badge/System-Commercial%20Management-blue.svg)](./shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/commercial-management-templates.md)
+[![Standards](https://img.shields.io/badge/Standards-CPWD%20GCC%20%7C%20FIDIC-orange.svg)](./shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contracts-and-boq.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-5%2C%207%2C%2010-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -73,11 +73,11 @@ Comparison between Tender BOQ estimates, Good-for-Construction (GFC) drawing tak
 
 | Item Code | Item Description | Unit | Tender BOQ Qty | GFC Takeoff Qty | Executed Qty | Variance (Executed vs BOQ) | Cost Impact (INR) | Reason for Variance |
 |:---:|---|:---:|---:|---:|---:|:---:|---:|---|
-| C-01 | Machine Pit Excavation | m³ | 14,500.0 | 15,200.0 | 15,480.0 | $+980.0 \text{ m³} (+6.8\%)$ | $+1,61,700$ | Pit batter increased to 1:1 due to loose sandy soil strata. |
-| C-02 | PCC M15 Blinding | m³ | 1,200.0 | 1,240.0 | 1,260.0 | $+60.0 \text{ m³} (+5.0\%)$ | $+2,91,000$ | Over-excavated pockets dressed with PCC blinding per client. |
-| C-03 | M35 Machine Foundation | m³ | 1,100.0 | 1,100.0 | 1,095.0 | $-5.0 \text{ m³} (-0.5\%)$ | $-31,250$ | Minor corner chamfers added to avoid cable trench foul. |
+| C-01 | Machine Pit Excavation | mï¿½ | 14,500.0 | 15,200.0 | 15,480.0 | $+980.0 \text{ mï¿½} (+6.8\%)$ | $+1,61,700$ | Pit batter increased to 1:1 due to loose sandy soil strata. |
+| C-02 | PCC M15 Blinding | mï¿½ | 1,200.0 | 1,240.0 | 1,260.0 | $+60.0 \text{ mï¿½} (+5.0\%)$ | $+2,91,000$ | Over-excavated pockets dressed with PCC blinding per client. |
+| C-03 | M35 Machine Foundation | mï¿½ | 1,100.0 | 1,100.0 | 1,095.0 | $-5.0 \text{ mï¿½} (-0.5\%)$ | $-31,250$ | Minor corner chamfers added to avoid cable trench foul. |
 | C-04 | TMT Fe500D Rebar | MT | 145.0 | 152.0 | 154.2 | $+9.2 \text{ MT} (+6.3\%)$ | $+84,640$ | Additional seismic shear links per IS 13920 revision. |
-| C-05 | Shuttering Formwork | m² | 4,200.0 | 4,310.0 | 4,380.0 | $+180.0 \text{ m²} (+4.3\%)$ | $+86,400$ | Extra vertical face shuttering along stepped pedestals. |
+| C-05 | Shuttering Formwork | mï¿½ | 4,200.0 | 4,310.0 | 4,380.0 | $+180.0 \text{ mï¿½} (+4.3\%)$ | $+86,400$ | Extra vertical face shuttering along stepped pedestals. |
 | **NET** | **PACKAGE VARIANCE** | | | | | **$+6.0\%$ overall** | **$+5,92,490$** | **Within 10% contractual variation limit.** |
 
 ---
@@ -89,9 +89,9 @@ Commercial evaluation of three shortlisted subcontractors for RCC Substructure P
 | Evaluation Parameter | Weight | Bidder A: Apex Civil Infra | Bidder B: BuildCon Projects | Bidder C: Deccan Infra Tech |
 |---|:---:|:---:|:---:|:---:|
 | **Quoted Base Value (INR)** | 50% | **?1,84,50,000** (L1) | ?1,92,80,000 (L2) | ?1,98,40,000 (L3) |
-| Concrete Rate (M35/m³) | - | ?6,250 | ?6,450 | ?6,600 |
+| Concrete Rate (M35/mï¿½) | - | ?6,250 | ?6,450 | ?6,600 |
 | Steel Placing Rate (/MT) | - | ?9,200 | ?9,100 | ?9,500 |
-| Shuttering Rate (/m²) | - | ?480 | ?510 | ?525 |
+| Shuttering Rate (/mï¿½) | - | ?480 | ?510 | ?525 |
 | **Machinery Availability** | 15% | 2 Pumps, 4 Mixers (Score: 92) | 1 Pump, 2 Mixers (Score: 78) | Hired machinery (Score: 65) |
 | **Labor Deployment Capacity** | 15% | 150 Workers committed (Score: 95) | 100 Workers (Score: 82) | 80 Workers (Score: 70) |
 | **Safety Compliance & Rating** | 10% | 4.8 / 5.0 (Score: 96) | 4.2 / 5.0 (Score: 84) | 3.9 / 5.0 (Score: 75) |
@@ -144,7 +144,7 @@ Quarterly vendor performance audit evaluated on a 100-point scale:
 
 | Evaluation Criterion | Max Marks | Actual Score | Evaluation Benchmark & Site Observations |
 |---|:---:|:---:|---|
-| **Quality of Workmanship** | 25 | **23** | Formwork plumb within $\pm 3$ mm; only 1 minor honeycombing NCR raised; cube strengths consistently $>40$ N/mm². |
+| **Quality of Workmanship** | 25 | **23** | Formwork plumb within $\pm 3$ mm; only 1 minor honeycombing NCR raised; cube strengths consistently $>40$ N/mmï¿½. |
 | **Schedule & Milestone Adherence** | 25 | **22** | Milestone 1 achieved on time; slight 3-day lag on pit B3 recovered via night shifts. |
 | **Safety & Housekeeping (KYT/5S)** | 20 | **19** | Zero lost-time injuries (LTI); daily TBM attended; 1 minor penalty for uncapped rebar. |
 | **Manpower & Resource Deployment**| 15 | **14** | Maintained average 42 masons/fitters against committed 45; machinery breakdown resolved within 4h. |

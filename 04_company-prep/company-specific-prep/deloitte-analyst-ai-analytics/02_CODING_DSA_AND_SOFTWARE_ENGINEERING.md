@@ -318,6 +318,8 @@ print("Problem 3 Verified.")
 Given an integer array `nums`, find the subarray with the largest sum, and return its sum.
 
 ```python
+from typing import List
+
 def max_sub_array(nums: List[int]) -> int:
     """
     Time Complexity: O(N)
@@ -347,12 +349,14 @@ print("Problem 4 Verified.")
 
 ### Problem 5: Search in Rotated Sorted Array (Binary Search)
 * **Category**: Modified Binary Search  
-* **Relevance**: **Explicitly asked in Ayush Kumar's Deloitte USI technical interview**.
+* **Relevance**: **Reported in verified Deloitte USI campus technical interviews [PREPARATION BENCHMARK / INFERENCE]**.
 
 #### Problem Statement
 There is an integer array `nums` sorted in ascending order (with distinct values). Prior to being passed to your function, `nums` is possibly rotated at an unknown pivot index `k`. Given the rotated array `nums` and an integer `target`, return the index of `target` if it is in `nums`, or `-1` if it is not in `nums`. You must write an algorithm with $O(\log N)$ runtime complexity.
 
 ```python
+from typing import List
+
 def search_rotated_sorted_array(nums: List[int], target: int) -> int:
     """
     Time Complexity: O(log N)
@@ -398,7 +402,7 @@ print("Problem 5 Verified.")
 
 ### Problem 6: Paint House / Minimum Cost to Paint Houses
 * **Category**: Dynamic Programming  
-* **Relevance**: **Explicitly asked in Ayush Kumar's Deloitte USI technical interview**.
+* **Relevance**: **Reported in verified Deloitte USI campus technical interviews [PREPARATION BENCHMARK / INFERENCE]**.
 
 #### Problem Statement
 There are $N$ houses in a row. Each house can be painted in one of three colors: Red, Blue, or Green. The cost of painting each house with a certain color is represented by an $N \times 3$ cost matrix `costs` where `costs[i][0]`, `costs[i][1]`, and `costs[i][2]` are the costs of painting house $i$ with Red, Blue, and Green respectively. No two adjacent houses may have the same color. Return the minimum total cost to paint all houses.
@@ -410,6 +414,8 @@ $$DP[i][1] = \text{costs}[i][1] + \min(DP[i-1][0], DP[i-1][2])$$
 $$DP[i][2] = \text{costs}[i][2] + \min(DP[i-1][0], DP[i-1][1])$$
 
 ```python
+from typing import List
+
 def min_cost_paint_houses(costs: List[List[int]]) -> int:
     """
     Time Complexity: O(N) where N is number of houses.
@@ -448,6 +454,8 @@ print("Problem 6 Verified.")
 Given an array of `intervals` where `intervals[i] = [start_i, end_i]`, merge all overlapping intervals, and return an array of the non-overlapping intervals that cover all the intervals in the input.
 
 ```python
+from typing import List
+
 def merge_intervals(intervals: List[List[int]]) -> List[List[int]]:
     """
     Time Complexity: O(N log N) dominated by sorting.
@@ -488,6 +496,8 @@ print("Problem 7 Verified.")
 Given an integer array `nums`, return an array `answer` such that `answer[i]` is equal to the product of all the elements of `nums` except `nums[i]`. You must write an algorithm that runs in $O(N)$ time and without using the division operator.
 
 ```python
+from typing import List
+
 def product_except_self(nums: List[int]) -> List[int]:
     """
     Time Complexity: O(N) two linear passes.
@@ -527,6 +537,7 @@ Given an array of strings `strs`, group the anagrams together. You can return th
 
 ```python
 from collections import defaultdict
+from typing import List
 
 def group_anagrams(strs: List[str]) -> List[List[str]]:
     """
@@ -560,6 +571,8 @@ print("Problem 9 Verified.")
 Given `n` non-negative integers representing an elevation map where the width of each bar is 1, compute how much water it can trap after raining.
 
 ```python
+from typing import List
+
 def trap_rain_water(height: List[int]) -> int:
     """
     Time Complexity: O(N) single-pass.
@@ -649,7 +662,14 @@ print("Problem 11 Verified.")
 * **Relevance**: Classic interview question on cycle detection.
 
 ```python
-def has_cycle(head: ListNode) -> bool:
+from typing import Optional
+
+class ListNode:
+    def __init__(self, val=0, next=None):
+        self.val = val
+        self.next = next
+
+def has_cycle(head: Optional[ListNode]) -> bool:
     """
     Time Complexity: O(N)
     Space Complexity: O(1)
@@ -729,6 +749,7 @@ print("Problem 13 Verified.")
 ```python
 import heapq
 from collections import Counter
+from typing import List
 
 def top_k_frequent(nums: List[int], k: int) -> List[int]:
     """
@@ -756,6 +777,7 @@ print("Problem 14 Verified.")
 
 ```python
 import bisect
+from typing import List
 
 def length_of_lis(nums: List[int]) -> int:
     """

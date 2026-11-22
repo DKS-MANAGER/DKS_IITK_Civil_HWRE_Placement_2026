@@ -1,8 +1,8 @@
-# Technical Question Bank: 50 High-Yield Solved Questions
+ï»¿# Technical Question Bank: 50 High-Yield Solved Questions
 ## Comprehensive Preparation for Shimizu Corporation India - Engineer (Civil) Written Test
 
-[![Assessment](https://img.shields.io/badge/Question%20Bank-50%20Questions-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/technical-question-bank.md)
-[![Coverage](https://img.shields.io/badge/Coverage-14%20JD%20Responsibilities-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Assessment](https://img.shields.io/badge/Question%20Bank-50%20Questions-blue.svg)](./shimizu-corporation-india-engineer-civil/07_assessments/technical-question-bank.md)
+[![Coverage](https://img.shields.io/badge/Coverage-14%20JD%20Responsibilities-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -17,20 +17,20 @@ Every question in this bank contains: Question ID, Topic, Difficulty (Easy, Medi
 * **Topic:** Concrete Compressive Strength Acceptance
 * **Difficulty:** Medium
 * **Question:** According to IS 456:2000 Table 11, what is the mandatory acceptance criterion for the characteristic compressive strength of concrete of grade M30 based on 4 non-overlapping consecutive test results?
-  * (A) $\ge 30 \text{ N/mm²}$ for mean, and $\ge 27 \text{ N/mm²}$ for individual.
-  * (B) $\ge 34.125 \text{ N/mm²}$ for mean, and $\ge 27 \text{ N/mm²}$ for individual.
-  * (C) $\ge 33.0 \text{ N/mm²}$ for mean, and $\ge 26 \text{ N/mm²}$ for individual.
-  * (D) $\ge 30.825 \text{ N/mm²}$ for mean, and $\ge 25 \text{ N/mm²}$ for individual.
+  * (A) $\ge 30 \text{ N/mmï¿½}$ for mean, and $\ge 27 \text{ N/mmï¿½}$ for individual.
+  * (B) $\ge 34.125 \text{ N/mmï¿½}$ for mean, and $\ge 27 \text{ N/mmï¿½}$ for individual.
+  * (C) $\ge 33.0 \text{ N/mmï¿½}$ for mean, and $\ge 26 \text{ N/mmï¿½}$ for individual.
+  * (D) $\ge 30.825 \text{ N/mmï¿½}$ for mean, and $\ge 25 \text{ N/mmï¿½}$ for individual.
 * **Correct Answer:** **(B)**
-* **Technical Explanation:** Under IS 456 Table 11, for M30 grade, the mean strength of 4 consecutive non-overlapping test results must be $\ge f_{ck} + 0.825 \times \sigma$ (or $f_{ck} + 3$ N/mm², whichever is higher). For M30, standard deviation $\sigma = 5.0$ N/mm². Therefore: $30 + 0.825 \times 5.0 = 30 + 4.125 = 34.125$ N/mm². The individual result criterion is $\ge f_{ck} - 3 = 30 - 3 = 27$ N/mm².
+* **Technical Explanation:** Under IS 456 Table 11, for M30 grade, the mean strength of 4 consecutive non-overlapping test results must be $\ge f_{ck} + 0.825 \times \sigma$ (or $f_{ck} + 3$ N/mmï¿½, whichever is higher). For M30, standard deviation $\sigma = 5.0$ N/mmï¿½. Therefore: $30 + 0.825 \times 5.0 = 30 + 4.125 = 34.125$ N/mmï¿½. The individual result criterion is $\ge f_{ck} - 3 = 30 - 3 = 27$ N/mmï¿½.
 * **Standard Reference:** IS 456:2000, Table 11, Clause 16.1.
-* **Common Misconception:** Students often assume the mean simply has to exceed $f_{ck}$ (30 N/mm²). In quality auditing, a statistical margin of $+4.125$ N/mm² is strictly enforced.
+* **Common Misconception:** Students often assume the mean simply has to exceed $f_{ck}$ (30 N/mmï¿½). In quality auditing, a statistical margin of $+4.125$ N/mmï¿½ is strictly enforced.
 * **Mapped JD Responsibility:** Responsibility 3 & 13.
 
 #### Q02
 * **Topic:** Reinforcement Development Length
 * **Difficulty:** Easy
-* **Question:** What is the development length ($L_d$) of a 20 mm diameter Fe 500 deformed bar in tension embedded in M25 grade concrete, given design bond stress $\tau_{bd} = 1.4$ N/mm² for plain bars?
+* **Question:** What is the development length ($L_d$) of a 20 mm diameter Fe 500 deformed bar in tension embedded in M25 grade concrete, given design bond stress $\tau_{bd} = 1.4$ N/mmï¿½ for plain bars?
   * (A) 678 mm
   * (B) 971 mm
   * (C) 1240 mm
@@ -38,8 +38,8 @@ Every question in this bank contains: Question ID, Topic, Difficulty (Easy, Medi
 * **Correct Answer:** **(B)**
 * **Calculation Steps:**
   1. For Fe 500 deformed bars, IS 456 Clause 26.2.1.1 permits increasing design bond stress by $60\%$:
-     $$\tau_{bd, \text{deformed}} = 1.4 \times 1.60 = 2.24 \text{ N/mm²}$$
-  2. Tensile stress in bar: $\sigma_s = 0.87 f_y = 0.87 \times 500 = 435 \text{ N/mm²}$.
+     $$\tau_{bd, \text{deformed}} = 1.4 \times 1.60 = 2.24 \text{ N/mmï¿½}$$
+  2. Tensile stress in bar: $\sigma_s = 0.87 f_y = 0.87 \times 500 = 435 \text{ N/mmï¿½}$.
   3. $$L_d = \frac{\phi \cdot \sigma_s}{4 \cdot \tau_{bd}} = \frac{20 \times 435}{4 \times 2.24} = \frac{8700}{8.96} = 970.98 \text{ mm} \approx \mathbf{971 \text{ mm}}$$
 * **Standard Reference:** IS 456:2000, Clause 26.2.1.
 * **Common Misconception:** Forgetting to multiply $\tau_{bd}$ by 1.6 for HYSD deformed bars.
@@ -95,7 +95,7 @@ Every question in this bank contains: Question ID, Topic, Difficulty (Easy, Medi
   * (C) M30, Max W/C = 0.45
   * (D) M35, Max W/C = 0.40
 * **Correct Answer:** **(C)**
-* **Technical Explanation:** IS 456 Table 5 states that for "Severe" exposure, the minimum grade of reinforced concrete is M30, minimum cementitious content is $320$ kg/m³, and maximum free water-cement ratio is $0.45$.
+* **Technical Explanation:** IS 456 Table 5 states that for "Severe" exposure, the minimum grade of reinforced concrete is M30, minimum cementitious content is $320$ kg/mï¿½, and maximum free water-cement ratio is $0.45$.
 * **Standard Reference:** IS 456:2000, Table 5.
 * **Mapped JD Responsibility:** Responsibility 4.
 
@@ -197,7 +197,7 @@ Every question in this bank contains: Question ID, Topic, Difficulty (Easy, Medi
 #### Q14
 * **Topic:** Minimum Depth of Foundation
 * **Difficulty:** Medium
-* **Question:** According to Rankine's formula, what is the minimum depth of foundation ($D_{min}$) in a cohesionless soil with safe bearing capacity $q = 150 \text{ kN/m²}$, soil unit weight $\gamma = 18 \text{ kN/m³}$, and angle of internal friction $\phi = 30^\circ$?
+* **Question:** According to Rankine's formula, what is the minimum depth of foundation ($D_{min}$) in a cohesionless soil with safe bearing capacity $q = 150 \text{ kN/mï¿½}$, soil unit weight $\gamma = 18 \text{ kN/mï¿½}$, and angle of internal friction $\phi = 30^\circ$?
   * (A) 0.52 m
   * (B) 0.93 m
   * (C) 1.50 m
@@ -436,12 +436,12 @@ Every question in this bank contains: Question ID, Topic, Difficulty (Easy, Medi
 * **Topic:** IS 1200 Concrete Deductions
 * **Difficulty:** Easy
 * **Question:** According to IS 1200 (Part 2), what is the maximum volume of an opening or void in concrete that is NOT deducted from measurement calculations?
-  * (A) 0.01 m³
-  * (B) 0.1 m³
-  * (C) 0.5 m³
-  * (D) 1.0 m³
+  * (A) 0.01 mï¿½
+  * (B) 0.1 mï¿½
+  * (C) 0.5 mï¿½
+  * (D) 1.0 mï¿½
 * **Correct Answer:** **(B)**
-* **Technical Explanation:** IS 1200 Part 2 Clause 4.1 states: No deduction shall be made for the volume of openings up to $0.1 \text{ m³}$ (or ends of beams, posts, pipes up to $500 \text{ cm²}$ in cross-sectional area).
+* **Technical Explanation:** IS 1200 Part 2 Clause 4.1 states: No deduction shall be made for the volume of openings up to $0.1 \text{ mï¿½}$ (or ends of beams, posts, pipes up to $500 \text{ cmï¿½}$ in cross-sectional area).
 * **Standard Reference:** IS 1200 (Part 2):1974.
 * **Mapped JD Responsibility:** Responsibility 7.
 

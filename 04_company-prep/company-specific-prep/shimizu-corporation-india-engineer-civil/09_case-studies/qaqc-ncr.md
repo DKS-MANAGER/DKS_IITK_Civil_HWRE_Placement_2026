@@ -1,9 +1,9 @@
-# Case Study 3: Quality Non-Conformance & Remediation
+﻿# Case Study 3: Quality Non-Conformance & Remediation
 ## Honeycombing at Industrial Equipment Pedestal: NCR, 5-Why Analysis & Repair
 
-[![Case Study](https://img.shields.io/badge/Case%20Study-03-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/09_case-studies/qaqc-ncr.md)
-[![Focus](https://img.shields.io/badge/Focus-QA%2FQC%20%7C%20NCR%20Protocol-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/04_quality-and-safety/qaqc.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-3%2C%205%2C%2013-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Case Study](https://img.shields.io/badge/Case%20Study-03-blue.svg)](./shimizu-corporation-india-engineer-civil/09_case-studies/qaqc-ncr.md)
+[![Focus](https://img.shields.io/badge/Focus-QA%2FQC%20%7C%20NCR%20Protocol-orange.svg)](./shimizu-corporation-india-engineer-civil/04_quality-and-safety/qaqc.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-3%2C%205%2C%2013-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 

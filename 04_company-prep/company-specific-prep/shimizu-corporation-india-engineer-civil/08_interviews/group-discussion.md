@@ -1,9 +1,9 @@
-# Group Discussion Preparation Playbook: 10 Engineering GD Topics
+﻿# Group Discussion Preparation Playbook: 10 Engineering GD Topics
 ## Blueprints, Arguments, Real Indian Case Studies & Evaluation Rubric
 
-[![Module](https://img.shields.io/badge/Module-Group%20Discussion-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/group-discussion.md)
-[![Format](https://img.shields.io/badge/Stage-3%20Recruitment%20Pipeline-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/SELECTION_PROCESS.md)
-[![Rubric](https://img.shields.io/badge/Rubric-Communication%20%26%20Content-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/READINESS_SCORECARD.md)
+[![Module](https://img.shields.io/badge/Module-Group%20Discussion-blue.svg)](./shimizu-corporation-india-engineer-civil/08_interviews/group-discussion.md)
+[![Format](https://img.shields.io/badge/Stage-3%20Recruitment%20Pipeline-orange.svg)](./shimizu-corporation-india-engineer-civil/SELECTION_PROCESS.md)
+[![Rubric](https://img.shields.io/badge/Rubric-Communication%20%26%20Content-green.svg)](./shimizu-corporation-india-engineer-civil/READINESS_SCORECARD.md)
 
 ---
 

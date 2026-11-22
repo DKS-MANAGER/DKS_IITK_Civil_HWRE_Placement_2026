@@ -30,7 +30,7 @@ Total Questions: 25
 ### Q3. [Your Canvas / Ambition Under Pressure] Describe a situation where you had to deliver a complex project under severe time pressure with limited resources.
 **Core Cultural Competency:** Your Canvas / Ambition Under Pressure
 **Recommended STAR-E Narrative:**
-- **Situation (S):** During my BridgeRisk infrastructure risk assessment project, a critical deadline required training XGBoost models on nationwide bridge inspection datasets.
+- **Situation (S):** During my academic asset risk and bridge deterioration modeling project, a critical deadline required training predictive machine learning models on large-scale infrastructure inspection datasets.
 - **Task (T):** Train, cross-validate, and extract SHAP interpretability plots within a compressed 72-hour submission window.
 - **Action (A):** I broke the objective into 6-hour sprint milestones, prioritized hyperparameter tuning pipelines, parallelized cross-validation batches, and eliminated non-essential feature sets while preserving model rigor.
 - **Result (R):** Delivered the complete model on schedule with an ROC-AUC of 0.89 and transparent risk factor attributions.
@@ -274,7 +274,7 @@ Total Questions: 25
 **Recommended STAR-E Narrative:**
 - **Situation (S):** Compromised candidates often have generic execution notes, while I bring an IIT Kanpur M.Tech foundation.
 - **Task (T):** Articulate a compelling, honest closing value pitch.
-- **Action (A):** Because I combine the rigorous civil engineering fundamentals of VNIT Nagpur and IIT Kanpur with advanced analytical problem-solving and an unshakeable 100/0 ownership mindset. I don't just supervise labor; I understand the fluid rheology of concrete pumping, the structural load paths of shear walls, and the mathematical logic of CPM schedules. I am completely mobile, physically resilient, and eager to build my long-term career on site with Godrej Properties.
+- **Action (A):** Because I combine the rigorous civil engineering fundamentals of a premier Tier-1 NIT and IIT Kanpur with advanced analytical problem-solving and an unshakeable 100/0 ownership mindset. I don't just supervise labor; I understand the fluid rheology of concrete pumping, the structural load paths of shear walls, and the mathematical logic of CPM schedules. I am completely mobile, physically resilient, and eager to build my long-term career on site with Godrej Properties.
 - **Result (R):** Compelling, memorable closing alignment with Godrej leadership values.
 - **Evaluation & Learning (E):** The best site execution managers are not those who blindly repeat past habits, but those who bring deep engineering intellect, operational rigor, and personal ownership to the job.
 **Key Behavioral Signal:** Demonstrates authentic 100/0 ownership, high resilience, collaborative problem-solving, and alignment with Godrej values.

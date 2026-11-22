@@ -7,9 +7,9 @@
 
 ## 1. Pitch: "Walk Me Through Your Background & Why Godrej Properties?"
 
-> *"Good morning. My name is Divyansh, and I am completing my Master's in Civil Engineering at IIT Kanpur, following a B.Tech in Civil Engineering from VNIT Nagpur.*  
+> *"Good morning. I am an M.Tech Civil (HWRE) postgraduate researcher at IIT Kanpur, following a B.Tech in Civil Engineering from a premier Tier-1 NIT.*  
 >  
-> *Throughout my 6 years in civil engineering, I have built a rock-solid foundation across structural mechanics, concrete technology, geotechnical engineering, and quantitative modeling. My Master's research at IIT Kanpur focused on complex fluid-structure interactions, which demanded immense technical discipline, independent hypothesis testing, and rigorous validation against standards.*  
+> *Throughout my 6 years in civil engineering, I have built a rock-solid foundation across structural mechanics, concrete technology, geotechnical engineering, and quantitative modeling. My Master's research at IIT Kanpur focused on complex hydro-structural interactions, which demanded immense technical discipline, independent hypothesis testing, and rigorous validation against standards.*  
 >  
 > *While many of my peers pursued pure software or research roles, my true ambition has always been core construction project execution. Civil engineering is realized on the ground, on the project site. I am drawn to Godrej Properties because it is India's No. 1 developer, combining a 129-year legacy of trust with cutting-edge construction engineering like Mivan aluform, sustainable urban townships, and rigorous quality standards.*  
 >  
@@ -21,7 +21,7 @@
 
 > *"That is a very fair and important question, and I appreciate the opportunity to address it directly.*  
 >  
-> *First, my Master's degree is fundamentally an **M.Tech in Civil Engineering**. Before specializing, I completed four full years of rigorous undergraduate civil engineering at VNIT Nagpur, covering reinforced concrete design, building materials, soil mechanics, and estimation. My civil engineering foundation is 100% intact.*  
+> *First, my Master's degree is fundamentally an **M.Tech in Civil Engineering**. Before specializing, I completed four full years of rigorous undergraduate civil engineering at a premier National Institute of Technology (Tier-1 NIT), covering reinforced concrete design, building materials, soil mechanics, and estimation. My civil engineering foundation is 100% intact.*  
 >  
 > *Second, modern high-rise construction in Indian metros faces massive hydraulic and geotechnical challenges: deep basement excavations requiring contiguous shoring, high groundwater dewatering, complex stormwater runoff networks, and multi-stage water boosting systems. My specialized water resources background is a direct asset in resolving these site challenges.*  
 >  

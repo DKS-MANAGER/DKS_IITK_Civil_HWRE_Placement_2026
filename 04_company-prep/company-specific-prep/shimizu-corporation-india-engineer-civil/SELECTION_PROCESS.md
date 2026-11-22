@@ -1,8 +1,8 @@
-# Selection Process Architecture & Strategy Guide
+﻿# Selection Process Architecture & Strategy Guide
 ## Shimizu Corporation India - Engineer (Civil)
 
-[![Pipeline](https://img.shields.io/badge/Process-8--Stage%20Pipeline-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/SELECTION_PROCESS.md)
-[![Verification](https://img.shields.io/badge/Source-Placement%20Proforma%20%5BPROFORMA%5D-purple.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/PLACEMENT_FACTS.md)
+[![Pipeline](https://img.shields.io/badge/Process-8--Stage%20Pipeline-blue.svg)](./shimizu-corporation-india-engineer-civil/SELECTION_PROCESS.md)
+[![Verification](https://img.shields.io/badge/Source-Placement%20Proforma%20%5BPROFORMA%5D-purple.svg)](./shimizu-corporation-india-engineer-civil/PLACEMENT_FACTS.md)
 
 ---
 
@@ -40,7 +40,7 @@ The official placement proforma establishes an 8-stage selection process `[PROFO
 
 ### Stage 1: Application Submission
 * **Focus:** Uploading a clean, professionally formatted one-page IITK placement resume.
-* **Key Strategy:** Highlight VNIT Nagpur B.Tech Civil foundations (RCC, geotechnical, surveying, estimation), IITK M.Tech HWRE coursework (fluid mechanics, computational methods), laboratory experience, software proficiency (AutoCAD, Excel, Python), and academic project problem-solving.
+* **Key Strategy:** Highlight Tier-1 NIT Nagpur B.Tech Civil foundations (RCC, geotechnical, surveying, estimation), IITK M.Tech HWRE coursework (fluid mechanics, computational methods), laboratory experience, software proficiency (AutoCAD, Excel, Python), and academic project problem-solving.
 
 ### Stage 2: Pre-Placement Talk (PPT)
 * **Focus:** Understanding Shimizu's active Indian projects, Japanese leadership team, and corporate mission.
@@ -54,7 +54,7 @@ The official placement proforma establishes an 8-stage selection process `[PROFO
   - Define the scope early using an engineering framework (Technical -> Economic -> Environmental -> Safety).
   - Inject concrete Indian infrastructure and industrial construction examples (e.g., DMIC corridors, semiconductor fab plants, precast adoption).
   - Invite quieter candidates to speak.
-  - Re-read [08_interviews/group-discussion.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/group-discussion.md) for 10 full GD blueprints.
+  - Re-read [08_interviews/group-discussion.md](./shimizu-corporation-india-engineer-civil/08_interviews/group-discussion.md) for 10 full GD blueprints.
 
 ### Stage 4: Resume Shortlisting
 * **Focus:** Panel review of candidates cleared through the GD round.
@@ -70,7 +70,7 @@ The official placement proforma establishes an 8-stage selection process `[PROFO
   - Estimation & Costing (IS 1200 measurement methods, BOQ quantity takeoff).
   - Industrial Civil Construction (equipment foundations, anchor bolts, floor hardeners).
   - Construction Safety & QA/QC (ITP, hold points, PPE, BOCW Act).
-* **Preparation Asset:** Complete [07_assessments/mock-test-01.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/mock-test-01.md) through [mock-test-03.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/mock-test-03.md).
+* **Preparation Asset:** Complete [07_assessments/mock-test-01.md](./shimizu-corporation-india-engineer-civil/07_assessments/mock-test-01.md) through [mock-test-03.md](./shimizu-corporation-india-engineer-civil/07_assessments/mock-test-03.md).
 
 ### Stage 6: Technical Interview
 * **Focus:** Deep technical probing by Shimizu senior construction managers and technical directors.
@@ -80,13 +80,13 @@ The official placement proforma establishes an 8-stage selection process `[PROFO
   2. *Site Execution & Troubleshooting:* 8 complex site scenario dilemmas (concrete honeycombing, compaction failure, drawing revision after excavation, crane safety).
   3. *Industrial Construction:* Why machine foundations require dynamic vibration isolation, anchor bolt pocket grouting, and super-flat flooring tolerances.
   4. *Commercial & Subcontractor Contracts:* How to manage extra items, verify RA bills, and prevent scope disputes.
-* **Preparation Asset:** Thoroughly rehearse [08_interviews/technical-interview.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/technical-interview.md) and [08_interviews/scenario-based-interview.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/scenario-based-interview.md).
+* **Preparation Asset:** Thoroughly rehearse [08_interviews/technical-interview.md](./shimizu-corporation-india-engineer-civil/08_interviews/technical-interview.md) and [08_interviews/scenario-based-interview.md](./shimizu-corporation-india-engineer-civil/08_interviews/scenario-based-interview.md).
 
 ### Stage 7: HR Interview
 * **Focus:** Assessing cultural fit, behavioral maturity, resilience, willingness to work anywhere in India, and leadership potential.
 * **Duration:** 20 to 30 minutes.
 * **Core Questions:** "Tell me about yourself", "Why Shimizu Corporation?", "Are you genuinely willing to work at remote industrial factory sites across India?", "How do you handle demanding subcontractors and labor unions?", "Why move from Hydraulics research to site execution?"
-* **Preparation Asset:** Rehearse [08_interviews/hr-interview.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/hr-interview.md).
+* **Preparation Asset:** Rehearse [08_interviews/hr-interview.md](./shimizu-corporation-india-engineer-civil/08_interviews/hr-interview.md).
 
 ### Stage 8: Recruitment & Medical Clearance
 * **Focus:** Issuance of formal offer letter, submission of academic transcripts, and completion of the 10 mandatory pre-employment medical examinations `[PROFORMA]`.

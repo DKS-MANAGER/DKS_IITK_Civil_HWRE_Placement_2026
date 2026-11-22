@@ -1,8 +1,8 @@
-# Curated Technical Standards & BIS Codes Registry
+﻿# Curated Technical Standards & BIS Codes Registry
 ## Indian Standards, National Building Code & Site Execution Guidelines
 
-[![Standards](https://img.shields.io/badge/Registry-BIS%20Standards-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
-[![Verification](https://img.shields.io/badge/Verification-Current%20Editions-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
+[![Standards](https://img.shields.io/badge/Registry-BIS%20Standards-blue.svg)](./shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
+[![Verification](https://img.shields.io/badge/Verification-Current%20Editions-green.svg)](./shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
 
 ---
 

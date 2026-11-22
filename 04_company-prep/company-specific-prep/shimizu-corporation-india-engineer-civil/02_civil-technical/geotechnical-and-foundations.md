@@ -1,9 +1,9 @@
-# Technical Guide: Geotechnical Engineering & Foundation Construction
+﻿# Technical Guide: Geotechnical Engineering & Foundation Construction
 ## Soil Mechanics, Compaction, Isolated/Raft Footings, Piling & Dewatering
 
-[![Module](https://img.shields.io/badge/Module-Geotechnical%20Engineering-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/geotechnical-and-foundations.md)
-[![Standards](https://img.shields.io/badge/Standards-IS%202720%20%7C%20IS%201904%20%7C%20IS%202911-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-3%20%26%204-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Geotechnical%20Engineering-blue.svg)](./shimizu-corporation-india-engineer-civil/02_civil-technical/geotechnical-and-foundations.md)
+[![Standards](https://img.shields.io/badge/Standards-IS%202720%20%7C%20IS%201904%20%7C%20IS%202911-orange.svg)](./shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-3%20%26%204-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 

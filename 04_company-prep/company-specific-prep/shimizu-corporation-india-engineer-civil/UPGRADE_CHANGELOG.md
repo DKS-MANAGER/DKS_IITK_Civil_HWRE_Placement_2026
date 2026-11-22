@@ -1,8 +1,8 @@
-# Upgrade Changelog & Audit Record
+﻿# Upgrade Changelog & Audit Record
 ## Shimizu Corporation India - Engineer (Civil) Preparation Suite
 
-[![Changelog](https://img.shields.io/badge/Changelog-Comprehensive%20Upgrade-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/UPGRADE_CHANGELOG.md)
-[![Audit](https://img.shields.io/badge/Audit-Passed%20(72%20Files)-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/UPGRADE_CHANGELOG.md)
+[![Changelog](https://img.shields.io/badge/Changelog-Comprehensive%20Upgrade-blue.svg)](./shimizu-corporation-india-engineer-civil/UPGRADE_CHANGELOG.md)
+[![Audit](https://img.shields.io/badge/Audit-Passed%20(72%20Files)-green.svg)](./shimizu-corporation-india-engineer-civil/UPGRADE_CHANGELOG.md)
 
 ---
 

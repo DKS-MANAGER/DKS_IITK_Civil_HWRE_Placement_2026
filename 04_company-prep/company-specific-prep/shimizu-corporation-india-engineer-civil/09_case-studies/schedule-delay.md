@@ -1,9 +1,9 @@
-# Case Study 2: Schedule Delay Recovery in Factory Construction
+﻿# Case Study 2: Schedule Delay Recovery in Factory Construction
 ## S-Curve Analysis, Critical Path Slippage, Look-Ahead Crashing & Manager Briefing
 
-[![Case Study](https://img.shields.io/badge/Case%20Study-02-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/09_case-studies/schedule-delay.md)
-[![Focus](https://img.shields.io/badge/Focus-CPM%20Scheduling%20%7C%20EVM-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/03_planning-and-execution/milestone-scheduling.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-1%2C%202%2C%209%2C%2011-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Case Study](https://img.shields.io/badge/Case%20Study-02-blue.svg)](./shimizu-corporation-india-engineer-civil/09_case-studies/schedule-delay.md)
+[![Focus](https://img.shields.io/badge/Focus-CPM%20Scheduling%20%7C%20EVM-orange.svg)](./shimizu-corporation-india-engineer-civil/03_planning-and-execution/milestone-scheduling.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-1%2C%202%2C%209%2C%2011-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 

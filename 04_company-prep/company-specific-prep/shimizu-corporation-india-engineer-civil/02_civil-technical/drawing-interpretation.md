@@ -1,9 +1,9 @@
-# Technical Guide: Drawing Interpretation & Document Control
+ï»¿# Technical Guide: Drawing Interpretation & Document Control
 ## Reading GFC Drawings, Bar Bending Schedules, MEP Coordination & RFIs
 
-[![Module](https://img.shields.io/badge/Module-Drawing%20Interpretation-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/drawing-interpretation.md)
-[![Standards](https://img.shields.io/badge/Standards-IS%20962%20%7C%20SP%2034-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-1%20%26%2013-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Drawing%20Interpretation-blue.svg)](./shimizu-corporation-india-engineer-civil/02_civil-technical/drawing-interpretation.md)
+[![Standards](https://img.shields.io/badge/Standards-IS%20962%20%7C%20SP%2034-orange.svg)](./shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-1%20%26%2013-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -134,7 +134,7 @@ When a drawing ambiguity, missing dimension, or inter-service clash is detected,
 - Issue formal **RFI No. SCI-RFI-CIV-021** to Design Engineering:
   - *Query:* Clarify foundation TOC elevation, furnish anchor bolt sleeve detail with trimmer bars, and confirm stormwater pipe invert level relative to PCC blinding bed.
   - *Proposed Solution:* Maintain TOC at $+98.350$ m to receive 150 mm floor screed; provide $100 \text{ mm} \phi$ PVC sleeves around anchor bolts with $2 \times 16 \text{ mm} \phi$ trimmer bars; route HDPE drain 400 mm clear below PCC with 150 mm M15 concrete encasement.
-  - *Schedule Impact:* Requires reply within 48 hours to avoid holding up the scheduled 100 m³ night pour.
+  - *Schedule Impact:* Requires reply within 48 hours to avoid holding up the scheduled 100 mï¿½ night pour.
 
 ---
 
@@ -155,25 +155,25 @@ When a drawing ambiguity, missing dimension, or inter-service clash is detected,
    - Total Excavation Depth $H = 100.000 - 98.300 = \mathbf{1.70 \text{ m}}$.
 2. **PCC Dimensions:**
    - Length = $4.00 + 2 \times 0.10 = 4.20$ m; Width = $3.00 + 2 \times 0.10 = 3.20$ m.
-   - PCC Area = $4.20 \times 3.20 = 13.44 \text{ m}²$.
-   - **PCC Volume:** $13.44 \times 0.10 = \mathbf{1.344 \text{ m}³}$.
+   - PCC Area = $4.20 \times 3.20 = 13.44 \text{ m}ï¿½$.
+   - **PCC Volume:** $13.44 \times 0.10 = \mathbf{1.344 \text{ m}ï¿½}$.
 3. **Excavation Pit Bottom Dimensions (including 300 mm working space):**
    - Bottom Length $L_b = 4.20 + 2 \times 0.30 = 4.80$ m.
    - Bottom Width $W_b = 3.20 + 2 \times 0.30 = 3.80$ m.
-   - Bottom Area $A_b = 4.80 \times 3.80 = 18.24 \text{ m}²$.
+   - Bottom Area $A_b = 4.80 \times 3.80 = 18.24 \text{ m}ï¿½$.
 4. **Excavation Pit Top Dimensions (with 1:1 slope, $H = 1.70$ m):**
    - Top Length $L_t = 4.80 + 2 \times 1.70 = 8.20$ m.
    - Top Width $W_t = 3.80 + 2 \times 1.70 = 7.20$ m.
-   - Top Area $A_t = 8.20 \times 7.20 = 59.04 \text{ m}²$.
-   - Mid Area $A_m = \left(\frac{4.80 + 8.20}{2}\right) \times \left(\frac{3.80 + 7.20}{2}\right) = 6.50 \times 5.50 = 35.75 \text{ m}²$.
+   - Top Area $A_t = 8.20 \times 7.20 = 59.04 \text{ m}ï¿½$.
+   - Mid Area $A_m = \left(\frac{4.80 + 8.20}{2}\right) \times \left(\frac{3.80 + 7.20}{2}\right) = 6.50 \times 5.50 = 35.75 \text{ m}ï¿½$.
 5. **Total Excavation Volume (Prismoidal Formula):**
-   $$V_{exc} = \frac{1.70}{6} [18.24 + 4(35.75) + 59.04] = 0.2833 \times [18.24 + 143.00 + 59.04] = 0.2833 \times 220.28 = \mathbf{62.41 \text{ m}³}$$
+   $$V_{exc} = \frac{1.70}{6} [18.24 + 4(35.75) + 59.04] = 0.2833 \times [18.24 + 143.00 + 59.04] = 0.2833 \times 220.28 = \mathbf{62.41 \text{ m}ï¿½}$$
 6. **RCC Footing Concrete Volume:**
-   $$V_{rcc} = 4.00 \times 3.00 \times 0.80 = \mathbf{9.60 \text{ m}³}$$
+   $$V_{rcc} = 4.00 \times 3.00 \times 0.80 = \mathbf{9.60 \text{ m}ï¿½}$$
 7. **Shuttering Formwork Area (Vertical Perimeter):**
-   $$\text{Area} = 2 \times (4.00 + 3.00) \times 0.80 = 14.0 \times 0.80 = \mathbf{11.20 \text{ m}²}$$
+   $$\text{Area} = 2 \times (4.00 + 3.00) \times 0.80 = 14.0 \times 0.80 = \mathbf{11.20 \text{ m}ï¿½}$$
 8. **Net Backfill Volume:**
-   $$V_{backfill} = V_{exc} - (V_{pcc} + V_{rcc}) = 62.41 - (1.344 + 9.60) = 62.41 - 10.944 = \mathbf{51.47 \text{ m}³}$$
+   $$V_{backfill} = V_{exc} - (V_{pcc} + V_{rcc}) = 62.41 - (1.344 + 9.60) = 62.41 - 10.944 = \mathbf{51.47 \text{ m}ï¿½}$$
 
 ---
 

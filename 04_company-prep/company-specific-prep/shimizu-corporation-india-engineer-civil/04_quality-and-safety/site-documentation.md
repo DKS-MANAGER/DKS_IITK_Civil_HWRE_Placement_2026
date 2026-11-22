@@ -1,9 +1,9 @@
-# Technical Guide: Site Documentation & Records Governance
+ï»¿# Technical Guide: Site Documentation & Records Governance
 ## Site Order Books, Pour Cards, Test Registers, Hindrance Logs & Handover Dossiers
 
-[![Module](https://img.shields.io/badge/Module-Site%20Documentation-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/04_quality-and-safety/site-documentation.md)
-[![Governance](https://img.shields.io/badge/Governance-Auditable%20Records-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/project-reporting.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-5%20%26%207-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Site%20Documentation-blue.svg)](./shimizu-corporation-india-engineer-civil/04_quality-and-safety/site-documentation.md)
+[![Governance](https://img.shields.io/badge/Governance-Auditable%20Records-orange.svg)](./shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/project-reporting.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-5%20%26%207-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -42,7 +42,7 @@ The **Concrete Pour Card** is the legal gatekeeper of structural casting. It con
    - Transit mixer ticket number, batching time, arrival time, and pour start/end time.
    - Initial slump and temperature recorded.
    - Identification numbers of 7-day and 28-day concrete cube sets cast.
-   - Total volume of concrete poured (m³).
+   - Total volume of concrete poured (mï¿½).
 3. **Post-Pour Stage (Sign-off by QA/QC after 24-48 hours):**
    - Visual inspection of stripped concrete surfaces: absence of honeycombing, cold joints, or grout leakage.
    - Verification of continuous curing method (ponding water, wet hessian cloth, or approved curing compound).

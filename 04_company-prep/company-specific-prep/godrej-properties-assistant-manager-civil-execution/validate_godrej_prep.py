@@ -11,6 +11,7 @@ MODULE_ROOT = os.path.dirname(os.path.abspath(__file__))
 ALL_REQUIRED_FILES = [
     "README.md",
     "validate_godrej_prep.py",
+    "AUDIT_CHANGELOG.md",
     "00_COMPANY_AND_ROLE_RESEARCH/company_overview.md",
     "00_COMPANY_AND_ROLE_RESEARCH/compensation_and_benefits.md",
     "00_COMPANY_AND_ROLE_RESEARCH/culture_and_values.md",
@@ -78,6 +79,11 @@ ALL_REQUIRED_FILES = [
     "07_PRACTICAL_EXERCISES/qaqc_dashboard/concrete_cube_qaqc_dashboard.md",
     "07_PRACTICAL_EXERCISES/qaqc_dashboard/qaqc_analyzer.py",
     "07_PRACTICAL_EXERCISES/rcc_execution_checklist/rcc_floor_execution_checklist.md",
+    "07_PRACTICAL_EXERCISES/execution_calculators/concrete_mix_design.py",
+    "07_PRACTICAL_EXERCISES/execution_calculators/bar_bending_schedule.py",
+    "07_PRACTICAL_EXERCISES/execution_calculators/earthwork_estimation.py",
+    "07_PRACTICAL_EXERCISES/execution_calculators/contractor_ra_billing.py",
+    "07_PRACTICAL_EXERCISES/execution_calculators/test_execution_calculators.py",
     "08_INTERVIEW_PREPARATION/behavioural_interview.md",
     "08_INTERVIEW_PREPARATION/company_specific_questions.md",
     "08_INTERVIEW_PREPARATION/hr_questions.md",
@@ -95,7 +101,7 @@ ALL_REQUIRED_FILES = [
 ]
 
 def test_file_structure():
-    print("=== TEST SUITE 1: FILE EXISTENCE & STRUCTURAL INTEGRITY (83 FILES) ===")
+    print("=== TEST SUITE 1: FILE EXISTENCE & STRUCTURAL INTEGRITY ===")
     missing = []
     too_small = []
     for rel_path in ALL_REQUIRED_FILES:
@@ -109,7 +115,7 @@ def test_file_structure():
     
     assert len(missing) == 0, f"Missing {len(missing)} files: {missing}"
     assert len(too_small) == 0, f"Files too small: {too_small}"
-    print(f"  [PASS] All {len(ALL_REQUIRED_FILES)} files present with verified minimum size.\n")
+    print(f"  [PASS] All {len(ALL_REQUIRED_FILES)} required files present with verified minimum size.\n")
 
 def extract_and_verify_unique(rel_path, pattern, min_count, label):
     p = os.path.join(MODULE_ROOT, rel_path)
@@ -186,7 +192,7 @@ def test_mandatory_fields_completeness():
         assert "Units & Key Assumptions" in c or "Units & Assumptions" in c, f"Missing Units in {f_rel}"
         assert "Common Mistakes" in c, f"Missing Common Mistakes in {f_rel}"
         assert "Standard Reference" in c, f"Missing Standard Reference in {f_rel}"
-        print(f"  [PASS] {os.path.basename(f_rel)}: All 7 required metadata fields verified.")
+        print(f"  [PASS] {os.path.basename(f_rel)}: All required metadata fields verified.")
     
     # Technical Interview 5-tier check
     p_tech = os.path.join(MODULE_ROOT, "08_INTERVIEW_PREPARATION", "technical_interview.md")
@@ -208,8 +214,64 @@ def test_mandatory_fields_completeness():
     print("  [PASS] behavioural_interview.md: STAR-E format and Godrej Core Values verified.")
     print("[SUCCESS] All metadata and pedagogical frameworks verified complete.\n")
 
+def test_mcq_answer_consistency():
+    print("=== TEST SUITE 4: MCQ ANSWER CONSISTENCY & PEDAGOGICAL AUDIT ===")
+    mcq_files = [
+        "06_ASSESSMENT_PREPARATION/technical_test/construction_materials_and_concrete_mcqs.md",
+        "06_ASSESSMENT_PREPARATION/technical_test/rcc_and_structural_mcqs.md",
+        "06_ASSESSMENT_PREPARATION/technical_test/construction_execution_mcqs.md",
+        "06_ASSESSMENT_PREPARATION/technical_test/qaqc_mcqs.md",
+        "06_ASSESSMENT_PREPARATION/technical_test/project_planning_cpm_mcqs.md",
+        "06_ASSESSMENT_PREPARATION/technical_test/quantity_surveying_boq_mcqs.md",
+        "06_ASSESSMENT_PREPARATION/technical_test/site_safety_mcqs.md"
+    ]
+    
+    total_audited = 0
+    for rel in mcq_files:
+        fp = os.path.join(MODULE_ROOT, rel)
+        with open(fp, "r", encoding="utf-8") as f:
+            text = f.read()
+        
+        blocks = re.findall(r'(### Q\d+[\.:].+?)(?=### Q|\Z)', text, re.S)
+        for b in blocks:
+            total_audited += 1
+            q_num = re.search(r'### Q(\d+)', b).group(1)
+            ans_m = re.search(r'\*\*Correct Answer:\*\*\s*`?([^`\n]+)`?', b)
+            assert ans_m, f"Missing Correct Answer in {rel} Q{q_num}"
+            ans = ans_m.group(1).strip()
+            
+            opts = [o.strip() for o in re.findall(r'- \[[ xX]?\]\s*(.+)', b)]
+            assert len(opts) == 4, f"{rel} Q{q_num}: expected 4 options, got {len(opts)}: {opts}"
+            assert len(set(opts)) == 4, f"{rel} Q{q_num}: duplicate options found: {opts}"
+            
+            matched = False
+            for o in opts:
+                if ans.lower() == o.lower() or ans.lower() in o.lower() or o.lower() in ans.lower():
+                    matched = True
+                    break
+            assert matched, f"{rel} Q{q_num}: Correct answer '{ans}' does not match any option: {opts}"
+        print(f"  [PASS] {os.path.basename(rel)}: All {len(blocks)} MCQs verified (4 unique options, correct answer aligned).")
+    
+    # Also verify aptitude questions
+    p_apt = os.path.join(MODULE_ROOT, "06_ASSESSMENT_PREPARATION/aptitude/quantitative_and_construction_aptitude.md")
+    with open(p_apt, "r", encoding="utf-8") as f:
+        apt_text = f.read()
+    apt_blocks = re.findall(r'(### Q\d+[\.:].+?)(?=### Q|\Z)', apt_text, re.S)
+    for b in apt_blocks:
+        total_audited += 1
+        q_num = re.search(r'### Q(\d+)', b).group(1)
+        ans_m = re.search(r'\*\*Correct Solution:\*\*\s*`?([^`\n]+)`?', b)
+        assert ans_m, f"Missing Correct Solution in aptitude Q{q_num}"
+        ans = ans_m.group(1).strip()
+        opts = [o.strip() for o in re.findall(r'- \[[ xX]?\]\s*(.+)', b)]
+        assert len(opts) == 4, f"Aptitude Q{q_num}: expected 4 options, got {len(opts)}"
+        matched = any(ans.lower() in o.lower() or o.lower() in ans.lower() for o in opts)
+        assert matched, f"Aptitude Q{q_num}: answer '{ans}' does not match options {opts}"
+    print(f"  [PASS] quantitative_and_construction_aptitude.md: All {len(apt_blocks)} aptitude MCQs verified.")
+    print(f"[SUCCESS] Total {total_audited} MCQs rigorously audited with 100% answer consistency.\n")
+
 def test_executable_exercises():
-    print("=== TEST SUITE 4: COMPUTATIONAL SCRIPT EXECUTION & ASSERTIONS ===")
+    print("=== TEST SUITE 5: COMPUTATIONAL SCRIPT EXECUTION & ASSERTIONS ===")
     
     # 1. Schedule Script
     p_sched = os.path.join(MODULE_ROOT, "07_PRACTICAL_EXERCISES", "construction_schedule", "schedule_calculations.py")
@@ -252,7 +314,7 @@ def test_executable_exercises():
     print("[SUCCESS] All practical exercise scripts verified with exact ground truth numbers.\n")
 
 def test_markdown_numerical_consistency():
-    print("=== TEST SUITE 5: MARKDOWN NUMERICAL CONSISTENCY CROSS-CHECK ===")
+    print("=== TEST SUITE 6: MARKDOWN NUMERICAL CONSISTENCY CROSS-CHECK ===")
     
     # 1. Schedule Markdown
     with open(os.path.join(MODULE_ROOT, "07_PRACTICAL_EXERCISES", "construction_schedule", "tower_construction_schedule.md"), "r", encoding="utf-8") as f:
@@ -297,15 +359,159 @@ def test_markdown_numerical_consistency():
     print("  [PASS] executive_mpr_sample.md EVM table and text cross-checked with 100% precision.")
     print("[SUCCESS] All markdown documentation perfectly mirrors automated calculation scripts.\n")
 
+def test_relative_link_integrity():
+    print("=== TEST SUITE 7: MARKDOWN RELATIVE LINK INTEGRITY CHECK ===")
+    broken_links = []
+    checked_count = 0
+    
+    for root, _, files in os.walk(MODULE_ROOT):
+        for f in files:
+            if f.endswith(".md"):
+                file_path = os.path.join(root, f)
+                with open(file_path, "r", encoding="utf-8") as md_f:
+                    text = md_f.read()
+                
+                # Match markdown link destinations: ](target)
+                targets = re.findall(r'\]\(([^)]+)\)', text)
+                for target in targets:
+                    # Ignore anchors, web urls, email links
+                    if target.startswith("http://") or target.startswith("https://") or target.startswith("mailto:") or target.startswith("#"):
+                        continue
+                    
+                    # Strip anchor and query if present
+                    clean_target = target.split("#")[0].split("?")[0].strip()
+                    if not clean_target:
+                        continue
+                    
+                    # Resolve relative path
+                    target_abs = os.path.normpath(os.path.join(root, clean_target))
+                    checked_count += 1
+                    if not os.path.exists(target_abs):
+                        broken_links.append((os.path.relpath(file_path, MODULE_ROOT), target, target_abs))
+    
+    assert len(broken_links) == 0, f"Found {len(broken_links)} broken relative markdown links: {broken_links}"
+    print(f"  [PASS] Verified {checked_count} relative markdown links across the repository. 100% resolve to valid files.\n")
+
+def test_candidate_privacy_and_anonymity():
+    print("=== TEST SUITE 8: CANDIDATE PRIVACY & STRICT ANONYMITY AUDIT ===")
+    # Forbidden patterns per critical mandate
+    forbidden_terms = [
+        (r'\bDivyansh\b', "Personal name 'Divyansh'"),
+        (r'\bdivya\b', "Username/personal identifier 'divya'"),
+        (r'\bVNIT\b', "Undergraduate college name 'VNIT'"),
+        (r'\bBridgeRisk\b', "Specific project brand 'BridgeRisk'"),
+        (r'file:///+[a-zA-Z]:/', "Absolute Windows file:/// URL")
+    ]
+    
+    violations = []
+    file_count = 0
+    for root, _, files in os.walk(MODULE_ROOT):
+        for f in files:
+            if f.endswith(".md") or f.endswith(".py") or f.endswith(".csv"):
+                file_count += 1
+                fp = os.path.join(root, f)
+                with open(fp, "r", encoding="utf-8", errors="ignore") as file_handle:
+                    content = file_handle.read()
+                
+                for pattern, desc in forbidden_terms:
+                    # Skip self-check regex definitions in this validator script
+                    if f == "validate_godrej_prep.py" and pattern in [r'\bDivyansh\b', r'\bdivya\b', r'\bVNIT\b', r'\bBridgeRisk\b', r'file:///+[a-zA-Z]:/']:
+                        continue
+                    matches = re.findall(pattern, content, re.IGNORECASE)
+                    if matches:
+                        violations.append((os.path.relpath(fp, MODULE_ROOT), desc, len(matches)))
+    
+    assert len(violations) == 0, f"Privacy violations detected: {violations}"
+    print(f"  [PASS] Audited {file_count} files. ZERO personal names, college names, project brands, or local URLs found.\n")
+
+def test_compensation_and_eligibility_provenance():
+    print("=== TEST SUITE 9: COMPENSATION & ELIGIBILITY PROVENANCE AUDIT ===")
+    # 1. Compensation tagging
+    p_comp = os.path.join(MODULE_ROOT, "00_COMPANY_AND_ROLE_RESEARCH", "compensation_and_benefits.md")
+    with open(p_comp, "r", encoding="utf-8") as f:
+        c_comp = f.read()
+    assert "[PROFORMA]" in c_comp, "Missing [PROFORMA] tag in compensation_and_benefits.md"
+    assert "[HISTORICAL CSV RECORD - UNCONFIRMED FOR 2026]" in c_comp, "Missing historical unconfirmed tag in compensation_and_benefits.md"
+    assert "Rs. 12,000" in c_comp, "Typo in monthly conveyance allowance"
+    print("  [PASS] compensation_and_benefits.md clearly separates [PROFORMA] CTC from unconfirmed historical bonuses.")
+    
+    # 2. Placement Proforma
+    p_prof = os.path.join(MODULE_ROOT, "00_COMPANY_AND_ROLE_RESEARCH", "placement_proforma.md")
+    with open(p_prof, "r", encoding="utf-8") as f:
+        c_prof = f.read()
+    assert "[PROFORMA]" in c_prof, "Missing [PROFORMA] tag in placement_proforma.md"
+    assert "[HISTORICAL CSV RECORD - UNCONFIRMED FOR 2026]" in c_prof, "Missing historical bonus tag in placement_proforma.md"
+    assert "[UNVERIFIED - PENDING SPO CONFIRMATION]" in c_prof, "Missing unverified HWRE tag in placement_proforma.md"
+    print("  [PASS] placement_proforma.md marks CTC as [PROFORMA] and HWRE eligibility as [UNVERIFIED - PENDING SPO CONFIRMATION].")
+    
+    # 3. Eligibility Verification
+    p_elig = os.path.join(MODULE_ROOT, "00_COMPANY_AND_ROLE_RESEARCH", "eligibility_verification.md")
+    with open(p_elig, "r", encoding="utf-8") as f:
+        c_elig = f.read()
+    assert "[UNVERIFIED - PENDING SPO CONFIRMATION]" in c_elig, "Missing unverified HWRE tag in eligibility_verification.md"
+    print("  [PASS] eligibility_verification.md designates M.Tech HWRE branch eligibility as [UNVERIFIED - PENDING SPO CONFIRMATION].")
+
+    # 4. Original JD Extraction Provenance Triangulation
+    p_jd = os.path.join(MODULE_ROOT, "00_COMPANY_AND_ROLE_RESEARCH", "original_jd_extraction.md")
+    with open(p_jd, "r", encoding="utf-8") as f:
+        c_jd = f.read()
+    assert "Provenance Triangulation" in c_jd, "Missing Provenance Triangulation in original_jd_extraction.md"
+    assert "[PROFORMA]" in c_jd and "[HISTORICAL CSV RECORD - UNCONFIRMED FOR 2026]" in c_jd
+    print("  [PASS] original_jd_extraction.md contains full Provenance Triangulation across Proforma, JD, and CSV.\n")
+
+def test_statutory_billing_and_standards():
+    print("=== TEST SUITE 10: STATUTORY BILLING DEDUCTIONS & CURRENT IS STANDARDS ===")
+    p_mgmt = os.path.join(MODULE_ROOT, "05_PROJECT_MANAGEMENT", "contractor_management.md")
+    with open(p_mgmt, "r", encoding="utf-8") as f:
+        c_mgmt = f.read()
+    assert "Section 194C" in c_mgmt, "Missing Section 194C in contractor_management.md"
+    assert "Section 51" in c_mgmt, "Missing Section 51 GST TDS in contractor_management.md"
+    assert "BOCW" in c_mgmt or "Building and Other Construction Workers" in c_mgmt, "Missing BOCW in contractor_management.md"
+    assert "not universal constants" in c_mgmt or "NOT universal constants" in c_mgmt, "Missing contract-dependence annotation in contractor_management.md"
+    print("  [PASS] contractor_management.md verifies statutory citations (194C, 51, BOCW) and contract dependency.")
+
+    p_num03 = os.path.join(MODULE_ROOT, "03_STRUCTURAL_AND_CIVIL_ENGINEERING", "engineering_numericals.md")
+    with open(p_num03, "r", encoding="utf-8") as f:
+        c_num03 = f.read()
+    assert "Section 194C" in c_num03 and "Section 51" in c_num03 and "BOCW" in c_num03
+    print("  [PASS] 03 engineering_numericals.md Q30 includes full statutory citations.")
+    
+    p_codes = os.path.join(MODULE_ROOT, "04_QUALITY_AND_SAFETY", "standards_and_codes.md")
+    with open(p_codes, "r", encoding="utf-8") as f:
+        c_codes = f.read()
+    assert "IS 456:2000" in c_codes
+    assert "IS 10262:2019" in c_codes
+    assert "IS 383:2016" in c_codes
+    assert "IS 4990" in c_codes
+    assert "IS 1200" in c_codes
+    assert "IS 1199" in c_codes
+    assert "IS 516" in c_codes
+    assert "NBC 2016" in c_codes
+    print("  [PASS] standards_and_codes.md contains all current Indian Standard editions and NBC safety codes.\n")
+
+def test_dynamic_execution_calculators():
+    print("=== TEST SUITE 11: DYNAMIC EXECUTION CALCULATORS & UNIT TESTS ===")
+    test_script = os.path.join(MODULE_ROOT, "07_PRACTICAL_EXERCISES", "execution_calculators", "test_execution_calculators.py")
+    res = subprocess.run([sys.executable, test_script], capture_output=True, text=True, cwd=os.path.dirname(test_script))
+    assert res.returncode == 0, f"test_execution_calculators.py failed: {res.stderr}\n{res.stdout}"
+    assert "OK" in res.stderr or "OK" in res.stdout
+    print("  [PASS] All dynamic unit tests in test_execution_calculators.py passed with 100% success.")
+    print("[SUCCESS] Civil execution computational engines verified with variable inputs and boundary checks.\n")
+
 if __name__ == "__main__":
     print("STARTING DEEP AUDIT & RIGOROUS VERIFICATION FOR GODREJ PROPERTIES PREPARATION MODULE...\n")
     test_file_structure()
     test_question_uniqueness_and_counts()
     test_mandatory_fields_completeness()
+    test_mcq_answer_consistency()
     test_executable_exercises()
     test_markdown_numerical_consistency()
+    test_relative_link_integrity()
+    test_candidate_privacy_and_anonymity()
+    test_compensation_and_eligibility_provenance()
+    test_statutory_billing_and_standards()
+    test_dynamic_execution_calculators()
     print("="*80)
-    print("ALL 5 TEST SUITES PASSED WITH 100% SUCCESS.")
+    print("ALL 11 TEST SUITES PASSED WITH 100% SUCCESS.")
     print("GODREJ PROPERTIES ASSISTANT MANAGER PREPARATION MODULE IS FULLY VERIFIED.")
     print("="*80)
-

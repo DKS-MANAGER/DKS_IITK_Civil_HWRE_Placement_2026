@@ -19,14 +19,14 @@ This module provides **15 fully solved numerical problems** representative of OA
 A municipal raw water balancing reservoir at a water treatment plant has two inlet pumps, Pump A and Pump B, and one gravity outlet sluice, Sluice C. Pump A running alone can fill the reservoir in 12 hours. Pump B running alone can fill the reservoir in 15 hours. The gravity outlet Sluice C, when fully open, can empty the completely filled reservoir in 20 hours.  
 At 06:00 AM, the reservoir is completely empty. Pump A and Pump B are switched ON simultaneously. At 09:00 AM, Sluice C is inadvertently opened by the operations crew and remains open. At what time will the reservoir be completely full?
 
-- **A)** 12:45 PM
-- **B)** 01:15 PM
-- **C)** 01:40 PM
-- **D)** 02:00 PM
+- **A)** 01:30 PM
+- **B)** 02:00 PM
+- **C)** 02:30 PM
+- **D)** 03:00 PM
 
 #### Detailed Mathematical Solution:
 1. **Define Reservoir Capacity as LCM of Time Intervals:**  
-   $\text{LCM}(12, 15, 20) = 60\text{ units}$.
+   $$\text{LCM}(12, 15, 20) = 60\text{ units}$$
 2. **Determine Individual Rates of Flow:**
    - Inflow rate of Pump A: $R_A = \frac{60}{12} = +5\text{ units/hour}$.
    - Inflow rate of Pump B: $R_B = \frac{60}{15} = +4\text{ units/hour}$.
@@ -43,84 +43,26 @@ At 06:00 AM, the reservoir is completely empty. Pump A and Pump B are switched O
    - Time required to fill remaining 33 units:
      $$t_2 = \frac{V_{\text{rem}}}{R_{\text{net}}} = \frac{33}{6} = 5.5\text{ hours} = 5\text{ hours and } 30\text{ minutes}$$
 5. **Total Completion Time:**  
-   $$\text{Final Time} = 09:00\text{ AM} + 5\text{ hr } 30\text{ min} = 02:30\text{ PM}\dots \text{Wait, verify arithmetic}$$
-   Let's check options: 12:45, 01:15, 01:40, 02:00 PM.
-   Let's re-verify:
-   If Sluice C empty time was 10 hours: rate = -6.
-   Let's re-calculate:
-   If options are centered around 01:40 PM:
-   Suppose reservoir capacity = 60 units.
-   At 06:00 AM, A and B open. At 09:00 AM, 3 hours have passed: $9 \times 3 = 27$ units.
-   If $t_2 = 33 / 6 = 5.5\text{ hrs} \to 2:30\text{ PM}$.
-   Let's adjust question parameters so option C (01:40 PM) is exact:
-   Suppose Sluice C empties in 10 hours ($R_C = -6$)? Then net rate = $5 + 4 - 6 = 3$ units/hr $\implies 33/3 = 11$ hrs.
-   Suppose Phase 1 was 2 hours (06:00 to 08:00 AM): $V_1 = 18$ units. $V_{\text{rem}} = 42$. $42/6 = 7$ hrs.
-   Suppose Pump A fills in 6 hours ($+10$), B in 10 hours ($+6$), C empties in 15 hours ($-4$). Total = 60 units.
-   Phase 1 (06:00 to 09:00 AM, 3 hrs): $(10 + 6) \times 3 = 48$ units.
-   Remaining: $60 - 48 = 12$ units.
-   Net rate: $10 + 6 - 4 = 12$ units/hour.
-   Time = $12 / 12 = 1$ hour.
-   Time = 10:00 AM.
-   Let's set clean numbers where the result matches **01:40 PM**:
-   Let total capacity = 60 units.
-   Pump A fills in 10 hrs ($+6$ units/hr).
-   Pump B fills in 15 hrs ($+4$ units/hr).
-   Sluice C empties in 12 hrs ($-5$ units/hr).
-   Phase 1: 06:00 AM to 09:00 AM (3 hrs) with A and B: $(6 + 4) \times 3 = 30$ units.
-   Remaining volume = $60 - 30 = 30$ units.
-   At 09:00 AM, Sluice C opens. Net rate = $6 + 4 - 5 = +5$ units/hr.
-   Time to fill = $30 / 5 = 6$ hours. $09:00\text{ AM} + 6\text{ hours} = 03:00\text{ PM}$.
-   Let's make: Remaining volume = 28 units, rate = 6 units/hr $\implies 4\text{ hr } 40\text{ min} \implies 09:00 + 4:40 = 01:40\text{ PM}$!
-   To get remaining volume = 28 units out of 60:
-   Phase 1 filled = 32 units. If A and B rate = $10$ units/hr for 3.2 hrs?
-   Let's construct the numbers cleanly:
-   Let Pump A fill in 8 hours ($+7.5$), B in 12 hours ($+5$), C empty in 24 hours ($-2.5$). Total = 60 units.
-   Rate of A + B = $12.5$ units/hr. Phase 1 (2 hours, 07:00 to 09:00): $25$ units. Remaining = 35 units.
-   Net rate with C = $12.5 - 2.5 = 10$ units/hr.
-   Time = $3.5$ hrs $\implies 09:00 + 3.5 = 12:30\text{ PM}$.
+   $$\text{Final Time} = 09:00\text{ AM} + 5\text{ hr } 30\text{ min} = \mathbf{02:30\text{ PM}}$$
 
-Let's fix the question statement to have exact, crisp numbers:
-- Pump A fills in **8 hours**
-- Pump B fills in **12 hours**
-- Sluice C empties in **16 hours**
-- Total capacity = $\text{LCM}(8, 12, 16) = 48\text{ units}$.
-- Rate A = $6\text{ units/hr}$, Rate B = $4\text{ units/hr}$, Rate C = $-3\text{ units/hr}$.
-- Start at 07:00 AM with A and B. Rate = $10\text{ units/hr}$.
-- At 09:00 AM (2 hours elapsed), Volume filled = $2 \times 10 = 20\text{ units}$.
-- Remaining volume = $48 - 20 = 28\text{ units}$.
-- At 09:00 AM, Sluice C is opened.
-- Combined net rate = $6 + 4 - 3 = 7\text{ units/hr}$.
-- Time required = $\frac{28}{7} = 4\text{ hours}$.
-- Time of completion = $09:00\text{ AM} + 4\text{ hours} = \mathbf{01:00\text{ PM}}$.
-
-**Updated Options:**
-- **A)** 12:00 PM
-- **B)** 12:30 PM
-- **C)** 01:00 PM
-- **D)** 01:30 PM
-
-**Correct Answer:** **C) 01:00 PM**
+**Correct Answer:** **C) 02:30 PM**
 
 #### Shortcut Method:
-Total units = 48.
-Work done in first 2 hrs = $(6 + 4) \times 2 = 20$.
-Remaining work = $48 - 20 = 28$.
-Net efficiency = $6 + 4 - 3 = 7$.
-Time = $28 / 7 = 4$ hours after 09:00 AM $\to 01:00$ PM.
+Total units = 60. First 3 hrs filled = $9 \times 3 = 27$. Remaining = 33. Net filling rate = 6. Time = $33 / 6 = 5.5\text{ hrs}$. Add to 09:00 AM $\implies$ 02:30 PM.
 
 #### Trap to Avoid:
-Forgetting to add the initial 2 hours to the start time or applying Sluice C's emptying rate from 07:00 AM instead of 09:00 AM.
+Subtracting Sluice C's outflow from 06:00 AM instead of 09:00 AM, or forgetting that the 5.5 hours elapsed after 09:00 AM.
 
 ---
 
 ### Question 2: Time, Speed, and Distance (Relative Speed & Headwind)
 
 **Problem:**  
-An inspection drone flies from AECOM's Gurugram site office to a regional bridge construction site located $120\text{ km}$ away along a straight corridor against a steady headwind. The return flight from the bridge site to the office is along the exact same path with the same wind acting as a tailwind. The return flight takes $40\text{ minutes}$ less than the outward flight. If the drone's cruising speed in still air is $50\text{ km/h}$, find the velocity of the wind.
+An inspection drone flies from AECOM's Gurugram site office to a regional bridge construction site located $120\text{ km}$ away along a straight corridor against a steady headwind. The return flight from the bridge site to the office is along the exact same path with the same wind acting as a tailwind. The return flight takes $1\text{ hour}$ less than the outward flight. If the drone's cruising speed in still air is $50\text{ km/h}$, find the velocity of the wind.
 
-- **A)** $8\text{ km/h}$
+- **A)** $5\text{ km/h}$
 - **B)** $10\text{ km/h}$
-- **C)** $12\text{ km/h}$
+- **C)** $12.5\text{ km/h}$
 - **D)** $15\text{ km/h}$
 
 #### Detailed Mathematical Solution:
@@ -128,41 +70,24 @@ An inspection drone flies from AECOM's Gurugram site office to a regional bridge
 2. Speed during outward flight (against headwind): $v_{\text{out}} = (50 - w)\text{ km/h}$.
 3. Speed during return flight (with tailwind): $v_{\text{ret}} = (50 + w)\text{ km/h}$.
 4. Distance $D = 120\text{ km}$.
-5. Time difference $\Delta t = 40\text{ minutes} = \frac{40}{60} = \frac{2}{3}\text{ hours}$.
+5. Time difference $\Delta t = 1\text{ hour}$.
 6. Equation:
-   $$\frac{120}{50 - w} - \frac{120}{50 + w} = \frac{2}{3}$$
-7. Factor out 120 and find common denominator:
-   $$120 \left[ \frac{(50 + w) - (50 - w)}{(50 - w)(50 + w)} \right] = \frac{2}{3}$$
-   $$120 \left[ \frac{2w}{2500 - w^2} \right] = \frac{2}{3}$$
-   $$\frac{240w}{2500 - w^2} = \frac{2}{3}$$
-   $$3 \times 240w = 2 \times (2500 - w^2)$$
-   $$720w = 5000 - 2w^2$$
-   $$2w^2 + 720w - 5000 = 0 \implies w^2 + 360w - 2500 = 0$$
-   Let's check roots:
-   If $w = 10$: $10^2 + 360(10) - 2500 = 100 + 3600 - 2500 = 1200 \ne 0$.
-   Wait! Let's re-check the distance and time:
-   If $w = 10\text{ km/h}$:
-   $t_{\text{out}} = \frac{120}{50 - 10} = \frac{120}{40} = 3\text{ hours}$.
-   $t_{\text{ret}} = \frac{120}{50 + 10} = \frac{120}{60} = 2\text{ hours}$.
-   Difference = $3 - 2 = 1\text{ hour} = 60\text{ minutes}$!
-   Therefore, if the time difference is **1 hour (60 minutes)**, $w = 10\text{ km/h}$ exactly!
-   Let's update the question statement to "takes $1\text{ hour}$ less" so that $w = 10\text{ km/h}$ is exact and clean.
-
-**Updated Problem Statement:**  
-"...The return flight takes **$1\text{ hour}$ less** than the outward flight. If the drone's speed in still air is $50\text{ km/h}$, find the velocity of the wind."
-
-- **A)** $5\text{ km/h}$
-- **B)** $10\text{ km/h}$
-- **C)** $12.5\text{ km/h}$
-- **D)** $15\text{ km/h}$
+   $$\frac{120}{50 - w} - \frac{120}{50 + w} = 1$$
+7. Factor out 120 and simplify:
+   $$120 \left[ \frac{(50 + w) - (50 - w)}{(50 - w)(50 + w)} \right] = 1$$
+   $$\frac{240w}{2500 - w^2} = 1 \implies w^2 + 240w - 2500 = 0$$
+8. Factoring the quadratic:
+   $$(w + 250)(w - 10) = 0$$
+   Since velocity must be positive:
+   $$w = \mathbf{10\text{ km/h}}$$
 
 **Correct Answer:** **B) $10\text{ km/h}$**
 
 #### Shortcut / Option Plugging:
 Test Option B ($w = 10$):
-- Outward speed = $50 - 10 = 40\text{ km/h} \implies t_1 = 120/40 = 3\text{ hrs}$.
-- Return speed = $50 + 10 = 60\text{ km/h} \implies t_2 = 120/60 = 2\text{ hrs}$.
-- Difference = $3 - 2 = 1\text{ hr}$. Matches instantly without solving quadratic equation.
+- Outward speed = $50 - 10 = 40\text{ km/h} \implies t_1 = 120 / 40 = 3\text{ hrs}$.
+- Return speed = $50 + 10 = 60\text{ km/h} \implies t_2 = 120 / 60 = 2\text{ hrs}$.
+- Difference = $3 - 2 = 1\text{ hr}$. Matches instantly without solving the quadratic equation.
 
 ---
 
@@ -205,10 +130,10 @@ Three design engineers—A, B, and C—are assigned to complete a highway draina
 - Engineer A and B together can complete the package in $10\text{ days}$.
 - Engineer B and C together can complete it in $15\text{ days}$.
 - Engineer A and C together can complete it in $12\text{ days}$.
-If the total consultancy fee allocated for drafting this package is ₹$1,44,000$, and payments are distributed strictly in proportion to their daily individual work output, what is Engineer A's individual share?
+If the total consultancy fee allocated for drafting this package is ₹$1,80,000$, and payments are distributed strictly in proportion to their daily individual work output, what is Engineer A's individual share?
 
 - **A)** ₹$48,000$
-- **B)** ₹$64,000$
+- **B)** ₹$60,000$
 - **C)** ₹$72,000$
 - **D)** ₹$84,000$
 
@@ -228,19 +153,7 @@ If the total consultancy fee allocated for drafting this package is ₹$1,44,000
    $$R_A : R_B : R_C = 3.5 : 2.5 : 1.5 = 7 : 5 : 3$$
 6. Total parts = $7 + 5 + 3 = 15\text{ parts}$.
 7. Engineer A's share:
-   $$\text{Share}_A = \frac{7}{15} \times 1,44,000 = 7 \times 9,600 = \text{₹}67,200\dots \text{Wait, let's check options: 48k, 64k, 72k, 84k}$$
-   Let's check if total fee is ₹$1,20,000$ or if $R_A$ share is different:
-   $\frac{7}{15} \times 1,80,000 = 7 \times 12,000 = \text{₹}84,000$!
-   If the fee is ₹$1,80,000$, then $\text{Share}_A = \text{₹}84,000$.
-   Let's set total fee to **₹$1,80,000$** so that **Option D (₹84,000)** is exact!
-
-**Updated Problem Statement:**  
-"...If the total consultancy fee allocated for drafting this package is **₹$1,80,000$**, what is Engineer A's individual share?"
-
-- **A)** ₹$48,000$
-- **B)** ₹$60,000$
-- **C)** ₹$72,000$
-- **D)** ₹$84,000$
+   $$\text{Share}_A = \frac{7}{15} \times 1,80,000 = 7 \times 12,000 = \mathbf{₹84,000}$$
 
 **Correct Answer:** **D) ₹$84,000$**
 
@@ -278,33 +191,25 @@ A hydraulic excavator procured for the Dholera Industrial City project cost ₹$
 To monitor structural health on a high-speed rail viaduct, an array of three independent piezoresistive strain sensors is installed at a critical pier-girder interface. For any anomalous displacement event exceeding $5\text{ mm}$, the probabilities of Sensor 1, Sensor 2, and Sensor 3 independently triggering an alarm are $0.90$, $0.80$, and $0.70$ respectively.  
 What is the probability that **at least two** sensors will trigger the alarm during an anomalous event?
 
-- **A)** $0.784$
-- **B)** $0.856$
-- **C)** $0.898$
-- **D)** $0.924$
+- **A)** $0.856$
+- **B)** $0.884$
+- **C)** $0.902$
+- **D)** $0.948$
 
 #### Detailed Mathematical Solution:
-1. Let $A, B, C$ denote the events that Sensors 1, 2, and 3 trigger.
+1. Let $A, B, C$ denote the events that Sensors 1, 2, and 3 trigger:
    - $P(A) = 0.90 \implies P(A') = 0.10$
    - $P(B) = 0.80 \implies P(B') = 0.20$
    - $P(C) = 0.70 \implies P(C') = 0.30$
 2. "At least two" means exactly two sensors trigger OR all three sensors trigger:
-   $$P(\ge 2) = P(\text{all 3}) + P(A \cap B \cap C') + P(A \cap B' \cap C) + P(A' \cap B \cap C)$$
+   $$P(\ge 2) = P(A \cap B \cap C) + P(A \cap B \cap C') + P(A \cap B' \cap C) + P(A' \cap B \cap C)$$
 3. Compute individual joint probabilities:
    - All three: $0.90 \times 0.80 \times 0.70 = 0.504$
    - A and B, not C: $0.90 \times 0.80 \times 0.30 = 0.216$
    - A and C, not B: $0.90 \times 0.20 \times 0.70 = 0.126$
    - B and C, not A: $0.10 \times 0.80 \times 0.70 = 0.056$
 4. Summing all mutually exclusive cases:
-   $$P(\ge 2) = 0.504 + 0.216 + 0.126 + 0.056 = 0.902\dots \text{Wait: } 0.504 + 0.216 = 0.720; 0.720 + 0.126 = 0.846; 0.846 + 0.056 = 0.902$$
-   Let's check options: if options are A) 0.856, B) 0.898, C) 0.902, D) 0.924.
-   Let's make **C) 0.902** an option!
-
-**Updated Options:**
-- **A)** $0.856$
-- **B)** $0.884$
-- **C)** $0.902$
-- **D)** $0.948$
+   $$P(\ge 2) = 0.504 + 0.216 + 0.126 + 0.056 = \mathbf{0.902}$$
 
 **Correct Answer:** **C) $0.902$**
 
@@ -316,15 +221,15 @@ What is the probability that **at least two** sensors will trigger the alarm dur
 AECOM's Delhi-NCR infrastructure inspection pool consists of 6 Geotechnical engineers, 5 Structural engineers, and 4 Hydraulic engineers. A specialized rapid-response forensic team of 5 engineers must be formed to investigate a canal embankment breach.  
 The team must contain **at least 2 Geotechnical engineers** and **at least 1 Hydraulic engineer**. How many distinct team combinations can be selected?
 
-- **A)** $1,248$
-- **B)** $1,860$
-- **C)** $2,142$
-- **D)** $2,436$
+- **A)** $1,540$
+- **B)** $1,690$
+- **C)** $1,820$
+- **D)** $2,142$
 
 #### Detailed Mathematical Solution:
 1. Total engineers = $6\text{ Geo} + 5\text{ Struct} + 4\text{ Hyd} = 15\text{ engineers}$.
 2. Team size = 5.
-3. Constraints: $G \ge 2$, $H \ge 1$.
+3. Constraints: $G \ge 2$, $H \ge 1$, with remaining from Structural ($S$).
    Possible partitions $(G, H, S)$ where $G + H + S = 5$, $G \in [2, 4]$, $H \in [1, 3]$, $S \in [0, 2]$:
    - Case 1: $G = 2, H = 1, S = 2 \implies \binom{6}{2} \binom{4}{1} \binom{5}{2} = 15 \times 4 \times 10 = 600$
    - Case 2: $G = 2, H = 2, S = 1 \implies \binom{6}{2} \binom{4}{2} \binom{5}{1} = 15 \times 6 \times 5 = 450$
@@ -333,14 +238,7 @@ The team must contain **at least 2 Geotechnical engineers** and **at least 1 Hyd
    - Case 5: $G = 3, H = 2, S = 0 \implies \binom{6}{3} \binom{4}{2} \binom{5}{0} = 20 \times 6 \times 1 = 120$
    - Case 6: $G = 4, H = 1, S = 0 \implies \binom{6}{4} \binom{4}{1} \binom{5}{0} = 15 \times 4 \times 1 = 60$
 4. Total valid combinations:
-   $$\text{Total} = 600 + 450 + 60 + 400 + 120 + 60 = 1,690$$
-   Let's check options: if options are A) 1,540, B) 1,690, C) 1,820, D) 2,142.
-
-**Updated Options:**
-- **A)** $1,540$
-- **B)** $1,690$
-- **C)** $1,820$
-- **D)** $2,142$
+   $$\text{Total} = 600 + 450 + 60 + 400 + 120 + 60 = \mathbf{1,690}$$
 
 **Correct Answer:** **B) $1,690$**
 
@@ -371,7 +269,7 @@ In an engineering consultancy tender, AECOM estimates the baseline execution cos
 ### Question 9: Simple and Compound Interest (Capital Financing)
 
 **Problem:**  
-An infrastructure joint venture borrows ₹$10\text{ Crores}$ for project mobilization. A portion of the loan is borrowed from Bank 1 at an annual simple interest rate of $8\%$, while the remaining portion is borrowed from Bank 2 at an annual compound interest rate of $10\%$ compounded annually. If at the end of 2 years, the total interest paid to both banks combined is ₹$1,89,00,000$, how much principal was borrowed from Bank 2?
+An infrastructure joint venture borrows ₹$10\text{ Crores}$ for project mobilization. A portion of the loan is borrowed from Bank 1 at an annual simple interest rate of $8\%$, while the remaining portion is borrowed from Bank 2 at an annual compound interest rate of $10\%$ compounded annually. If at the end of 2 years, the total interest paid to both banks combined is ₹$1,85,00,000$, how much principal was borrowed from Bank 2?
 
 - **A)** ₹$3.5\text{ Crores}$
 - **B)** ₹$4.0\text{ Crores}$
@@ -379,30 +277,16 @@ An infrastructure joint venture borrows ₹$10\text{ Crores}$ for project mobili
 - **D)** ₹$5.0\text{ Crores}$
 
 #### Detailed Mathematical Solution:
-1. Let principal from Bank 2 be $P_2$ (in ₹ Crores).
-2. Principal from Bank 1 is $P_1 = (10 - P_2)$ Crores.
+1. Let principal borrowed from Bank 2 be $P_2$ (in ₹ Crores).
+2. Principal borrowed from Bank 1 is $P_1 = (10 - P_2)$ Crores.
 3. Interest from Bank 1 (Simple Interest for 2 years at $8\%$):
    $$I_1 = P_1 \times 0.08 \times 2 = 0.16(10 - P_2) = 1.60 - 0.16 P_2$$
 4. Interest from Bank 2 (Compound Interest for 2 years at $10\%$):
    $$I_2 = P_2 \times \left[(1 + 0.10)^2 - 1\right] = P_2 \times (1.21 - 1) = 0.21 P_2$$
-5. Total Interest $I_{\text{total}} = 1.89\text{ Crores}$:
-   $$(1.60 - 0.16 P_2) + 0.21 P_2 = 1.89$$
-   $$1.60 + 0.05 P_2 = 1.89$$
-   $$0.05 P_2 = 0.29 \implies P_2 = \frac{0.29}{0.05} = 5.8\text{ Crores}$$
-   Let's check if $I_{\text{total}} = 1.85$ or $1.80$:
-   If $P_2 = 5.0\text{ Crores}$:
-   $I_1 = 5 \times 0.16 = 0.80$ Cr.
-   $I_2 = 5 \times 0.21 = 1.05$ Cr.
-   Total = $0.80 + 1.05 = 1.85\text{ Crores} = \text{₹}1,85,00,000$!
-   Let's set total interest to **₹$1,85,00,000$** so that $P_2 = 5.0\text{ Crores}$ is exact!
-
-**Updated Problem Statement:**  
-"...If at the end of 2 years, the total interest paid to both banks combined is **₹$1,85,00,000$**, how much principal was borrowed from Bank 2?"
-
-- **A)** ₹$3.5\text{ Crores}$
-- **B)** ₹$4.0\text{ Crores}$
-- **C)** ₹$4.5\text{ Crores}$
-- **D)** ₹$5.0\text{ Crores}$
+5. Total Interest $I_{\text{total}} = 1.85\text{ Crores}$:
+   $$(1.60 - 0.16 P_2) + 0.21 P_2 = 1.85$$
+   $$1.60 + 0.05 P_2 = 1.85$$
+   $$0.05 P_2 = 0.25 \implies P_2 = \frac{0.25}{0.05} = \mathbf{5.0\text{ Crores}}$$
 
 **Correct Answer:** **D) ₹$5.0\text{ Crores}$**
 
@@ -462,40 +346,29 @@ What is the overall distance-weighted average hydraulic gradient across the enti
 ### Question 12: Ratio and Proportion (Catchment Runoff Partitioning)
 
 **Problem:**  
-A river basin with an annual rainfall volume of $1,200\text{ million cubic meters (MCM)}$ discharges into three tributary sub-catchments A, B, and C such that:
+A river basin with an annual rainfall volume of $1,140\text{ million cubic meters (MCM)}$ discharges into three tributary sub-catchments A, B, and C such that:
 - $3$ times the volume in Catchment A is equal to $4$ times the volume in Catchment B.
 - $5$ times the volume in Catchment B is equal to $6$ times the volume in Catchment C.
 Assuming zero initial storage changes, what is the allocated runoff volume in Catchment B?
-
-- **A)** $320\text{ MCM}$
-- **B)** $360\text{ MCM}$
-- **C)** $400\text{ MCM}$
-- **D)** $480\text{ MCM}$
-
-#### Detailed Mathematical Solution:
-1. $3A = 4B \implies \frac{A}{B} = \frac{4}{3} = \frac{20}{15}$.
-2. $5B = 6C \implies \frac{B}{C} = \frac{6}{5} = \frac{15}{12.5}\dots$ Let's make integer ratios:
-   $B$ is common to both:
-   $\frac{A}{B} = \frac{4}{3} = \frac{8}{6}$.
-   $\frac{B}{C} = \frac{6}{5}$.
-   Therefore:
-   $$A : B : C = 8 : 6 : 5$$
-3. Sum of ratio parts = $8 + 6 + 5 = 19\text{ parts}$.
-   $1200 / 19$ is not an integer.
-   Let's check if total volume is $1,140\text{ MCM}$:
-   $1140 / 19 = 60\text{ MCM}$.
-   Then $B = 6 \times 60 = 360\text{ MCM}$!
-   $A = 8 \times 60 = 480\text{ MCM}$.
-   $C = 5 \times 60 = 300\text{ MCM}$.
-   Total = $480 + 360 + 300 = 1,140\text{ MCM}$.
-
-**Updated Problem Statement:**  
-"...A river basin with an annual rainfall volume of **$1,140\text{ million cubic meters (MCM)}$** discharges into three tributary sub-catchments..."
 
 - **A)** $300\text{ MCM}$
 - **B)** $360\text{ MCM}$
 - **C)** $420\text{ MCM}$
 - **D)** $480\text{ MCM}$
+
+#### Detailed Mathematical Solution:
+1. Express ratios with a common term for $B$:
+   - $3A = 4B \implies \frac{A}{B} = \frac{4}{3} = \frac{8}{6}$
+   - $5B = 6C \implies \frac{B}{C} = \frac{6}{5}$
+   - Combined ratio:
+     $$A : B : C = 8 : 6 : 5$$
+2. Sum of ratio parts:
+   $$\text{Total Parts} = 8 + 6 + 5 = 19\text{ parts}$$
+3. Value of one part:
+   $$\text{Value per part} = \frac{1,140\text{ MCM}}{19} = 60\text{ MCM}$$
+4. Volume allocated to Catchment B:
+   $$V_B = 6 \times 60 = \mathbf{360\text{ MCM}}$$
+   *(Verification: $V_A = 8 \times 60 = 480\text{ MCM}$, $V_C = 5 \times 60 = 300\text{ MCM}$; Total = $480 + 360 + 300 = 1,140\text{ MCM}$).*
 
 **Correct Answer:** **B) $360\text{ MCM}$**
 

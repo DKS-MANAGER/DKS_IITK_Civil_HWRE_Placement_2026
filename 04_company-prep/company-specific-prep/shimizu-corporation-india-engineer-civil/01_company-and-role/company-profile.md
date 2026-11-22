@@ -1,9 +1,9 @@
-# Corporate Profile & Business Model: Shimizu Corporation India
+﻿# Corporate Profile & Business Model: Shimizu Corporation India
 ## Strategic Positioning, Japanese EPC Contracting & Industrial Engineering
 
 [![Company](https://img.shields.io/badge/Company-Shimizu%20Corporation%20India-blue.svg)](https://www.shimz-global.com/in/)
-[![Entity](https://img.shields.io/badge/CIN-U45400KA2011FTC207862-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md)
-[![Verification](https://img.shields.io/badge/Verification-Official%20Filings-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
+[![Entity](https://img.shields.io/badge/CIN-U45400KA2011FTC207862-orange.svg)](./shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md)
+[![Verification](https://img.shields.io/badge/Verification-Official%20Filings-green.svg)](./shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
 
 ---
 

@@ -4,7 +4,7 @@
 > **Target Assessment**: Online Assessment (Aptitude & Verbal Sections) & Cognitive Screening  
 > **Evidence Provenance & Platform Reality**:
 > - `[OFFICIAL CONFIRMATION]`: IIT Kanpur Placement Office job notification verifies role title (*Analyst - AI & Analytics / Deloitte USI*) and recruitment workflow.
-> - `[CANDIDATE-REPORTED]`: Recent on-campus assessments (e.g. Sept 2024 IIT/NIT campus drives reported by Ayush Kumar on Medium and Reddit candidate debriefs) indicate online assessments frequently administered via the **HirePro** platform (~90 minutes, 67 total questions across Quantitative, Logical Reasoning, Verbal Ability, Technical/CS Fundamentals, and 2 Coding questions).
+> - `[PREPARATION BENCHMARK / INFERENCE]`: Recent on-campus assessments (e.g. Sept 2024 IIT/NIT campus drives reported across engineering campus debriefs (Medium and Reddit) [PREPARATION BENCHMARK / INFERENCE]) indicate online assessments frequently administered via the **HirePro** platform (~90 minutes, 67 total questions across Quantitative, Logical Reasoning, Verbal Ability, Technical/CS Fundamentals, and 2 Coding questions).
 > - `[GENERAL PRACTICE RESOURCE]`: Historical recruitment benchmarks, section divisions, and sample papers from IndiaBIX (paper #6820 AMCAT legacy pattern: Quant 20m, Logic 15m, Verbal 15m), PrepInsta (90m assessment blueprint), PlacementPreparation.io, and 4Achievers.
 > - `[UNKNOWN / UNVERIFIED]`: Deloitte does not officially publish vendor contracts, sectional cutoffs, or fixed syllabus blueprints in advance; test platforms and exact section breakdowns may vary across campuses and hiring cycles.
 > - **Module Structure**:

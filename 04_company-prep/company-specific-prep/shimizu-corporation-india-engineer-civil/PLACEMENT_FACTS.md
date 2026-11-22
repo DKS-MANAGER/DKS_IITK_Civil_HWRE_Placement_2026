@@ -1,8 +1,8 @@
-# Official Placement Facts & Compensation Analysis
+ï»¿# Official Placement Facts & Compensation Analysis
 ## Shimizu Corporation India Private Limited - Engineer (Civil)
 
-[![Source](https://img.shields.io/badge/Source-Placement%20Office%20Proforma%20%5BPROFORMA%5D-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/ROLE.md)
-[![Verification](https://img.shields.io/badge/Data%20Integrity-Preserved%20Exact-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
+[![Source](https://img.shields.io/badge/Source-Placement%20Office%20Proforma%20%5BPROFORMA%5D-blue.svg)](./shimizu-corporation-india-engineer-civil/ROLE.md)
+[![Verification](https://img.shields.io/badge/Data%20Integrity-Preserved%20Exact-green.svg)](./shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
 
 ---
 
@@ -50,8 +50,8 @@ For employees posted directly at project construction sites (factory and plant p
 
 ### Insurance & Health Coverage
 * **Group Mediclaim Insurance:** Covers the employee, spouse, and up to two dependent children.
-* **Group Personal Accident (GPA) Policy:** Coverage up to **60× monthly gross salary** (~?33,00,000).
-* **Group Term Life Insurance (GTLI):** Coverage up to **36× monthly gross salary** (~?19,80,000).
+* **Group Personal Accident (GPA) Policy:** Coverage up to **60ï¿½ monthly gross salary** (~?33,00,000).
+* **Group Term Life Insurance (GTLI):** Coverage up to **36ï¿½ monthly gross salary** (~?19,80,000).
 
 ---
 

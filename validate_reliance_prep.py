@@ -28,6 +28,9 @@ EXPECTED_FILES = [
     "STANDARDS_AND_CODES.md",
     "SOURCES_AND_VERIFICATION.md",
     "UPGRADE_CHANGELOG.md",
+    # 00 Audit
+    "00_AUDIT/TECHNICAL_DEPTH_AUDIT.md",
+    "00_AUDIT/FINAL_TECHNICAL_QUALITY_REPORT.md",
     # 01 Transmission Fundamentals
     "01_transmission-fundamentals/transmission-line-basics.md",
     "01_transmission-fundamentals/tower-types-and-configurations.md",
@@ -59,9 +62,11 @@ EXPECTED_FILES = [
     "07_boq-and-vendor-review/boq-and-quantity-takeoff.md",
     "07_boq-and-vendor-review/material-takeoff.md",
     "07_boq-and-vendor-review/vendor-submission-review.md",
+    "07_boq-and-vendor-review/construction-execution-and-qa-qc.md",
     # 08 Codes and Regulations
     "08_codes-and-regulations/is-802.md",
     "08_codes-and-regulations/is-5613.md",
+    "08_codes-and-regulations/is-4091.md",
     "08_codes-and-regulations/is-456.md",
     "08_codes-and-regulations/is-800.md",
     "08_codes-and-regulations/cea-guidelines.md",
@@ -104,8 +109,10 @@ EVIDENCE_TAGS = [
 
 FORBIDDEN_NAME_PATTERNS = [
     # Verify zero personal names or roll numbers appear in text
-    re.compile(r"\b(?:divyansh|kashyap)\b", re.IGNORECASE),
+    re.compile(r"\b(?:divya|divyansh|kashyap)\b", re.IGNORECASE),
     re.compile(r"\b221050\d{2}\b"),
+    re.compile(r"\bvnit\b", re.IGNORECASE),
+    re.compile(r"\bbridgerisk\b", re.IGNORECASE),
 ]
 
 def run_validation():

@@ -1,9 +1,9 @@
-# Case Study 5: Site Safety & Job Hazard Analysis (JHA)
+﻿# Case Study 5: Site Safety & Job Hazard Analysis (JHA)
 ## Deep Trench Excavation & Crane Tandem Lift: JHA, 4-Round KYT & Tool Box Meeting
 
-[![Case Study](https://img.shields.io/badge/Case%20Study-05-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/09_case-studies/safety-jha.md)
-[![Focus](https://img.shields.io/badge/Focus-Job%20Hazard%20Analysis%20%7C%20KYT-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/04_quality-and-safety/construction-safety.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-3-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Case Study](https://img.shields.io/badge/Case%20Study-05-blue.svg)](./shimizu-corporation-india-engineer-civil/09_case-studies/safety-jha.md)
+[![Focus](https://img.shields.io/badge/Focus-Job%20Hazard%20Analysis%20%7C%20KYT-orange.svg)](./shimizu-corporation-india-engineer-civil/04_quality-and-safety/construction-safety.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-3-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 

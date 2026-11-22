@@ -1,9 +1,9 @@
-# Company Research & Strategic Profile: Shimizu Corporation
+ï»¿# Company Research & Strategic Profile: Shimizu Corporation
 ## Global Heritage, Indian Operations, Industrial Capabilities & Engineering Culture
 
 [![Company](https://img.shields.io/badge/Company-Shimizu%20Corporation-orange.svg)](https://www.shimz.co.jp/en/)
 [![India Entity](https://img.shields.io/badge/Entity-Shimizu%20Corporation%20India%20Pvt.%20Ltd.-blue.svg)](https://www.shimz-global.com/in/)
-[![Verification](https://img.shields.io/badge/Verification-Verified%20Official-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
+[![Verification](https://img.shields.io/badge/Verification-Verified%20Official-green.svg)](./shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
 
 ---
 
@@ -113,6 +113,6 @@ The system mandates proactive risk assessments before every work package, contin
 1. **"What do you understand by Shimizu's founding philosophy of 'The Analects and the Abacus'?"**
    * *Model Answer Focus:* Explain that it represents the synthesis of high Confucian ethical standards (moral responsibility, safety, craftsmanship) with fair economic business activity (abacus). It means Shimizu does not cut corners on structural safety or contractor welfare to maximize commercial profit.
 2. **"Why do Japanese industrial clients prefer Shimizu Corporation for plant construction in India over local contractors?"**
-   * *Model Answer Focus:* Highlight Shimizu's integrated EPC capability, cultural understanding of Japanese manufacturing standards (*Monozukuri*), strict adherence to machine foundation tolerances (±1 mm anchor bolts), super-flat floor execution (TR34), and disciplined site safety systems (5S, KYT).
+   * *Model Answer Focus:* Highlight Shimizu's integrated EPC capability, cultural understanding of Japanese manufacturing standards (*Monozukuri*), strict adherence to machine foundation tolerances (ï¿½1 mm anchor bolts), super-flat floor execution (TR34), and disciplined site safety systems (5S, KYT).
 3. **"How would you implement the 5S methodology on an active Indian factory construction site?"**
    * *Model Answer Focus:* Walk through concrete site applications: designated rebar scrap bins (Sort), organized formwork staging yards (Set in order), vacuum cleaning / compressed air cleaning of foundation pockets before casting (Shine), visual barricades and walkways (Standardize), and daily morning TBM briefings to instill habits in workers (Sustain).

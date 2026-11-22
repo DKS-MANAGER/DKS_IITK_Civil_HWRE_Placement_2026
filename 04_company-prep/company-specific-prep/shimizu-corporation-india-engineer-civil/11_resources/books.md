@@ -1,8 +1,8 @@
-# Recommended Authoritative Textbooks & Literature
+﻿# Recommended Authoritative Textbooks & Literature
 ## Classical Civil Engineering References with Chapter-Level Study Recommendations
 
-[![Books](https://img.shields.io/badge/Literature-Curated%20Textbooks-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/books.md)
-[![Verification](https://img.shields.io/badge/Source-Academic%20Authorities-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
+[![Books](https://img.shields.io/badge/Literature-Curated%20Textbooks-blue.svg)](./shimizu-corporation-india-engineer-civil/11_resources/books.md)
+[![Verification](https://img.shields.io/badge/Source-Academic%20Authorities-green.svg)](./shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
 
 ---
 

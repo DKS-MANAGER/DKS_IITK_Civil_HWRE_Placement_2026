@@ -1,8 +1,8 @@
-# Role Profile & Operational Deep Dive: Engineer (Civil)
+﻿# Role Profile & Operational Deep Dive: Engineer (Civil)
 ## Shimizu Corporation India Private Limited
 
-[![Role](https://img.shields.io/badge/Role-Engineer%20(Civil)-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/ROLE.md)
-[![Verification](https://img.shields.io/badge/Source-Placement%20Proforma%20%5BJD%5D-purple.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/PLACEMENT_FACTS.md)
+[![Role](https://img.shields.io/badge/Role-Engineer%20(Civil)-blue.svg)](./shimizu-corporation-india-engineer-civil/ROLE.md)
+[![Verification](https://img.shields.io/badge/Source-Placement%20Proforma%20%5BJD%5D-purple.svg)](./shimizu-corporation-india-engineer-civil/PLACEMENT_FACTS.md)
 
 ---
 

@@ -81,14 +81,14 @@ Evaluate the truth value of the following conclusions (Strictly Valid / Invalid 
 * Conclusion III: Some encrypted tables are Lakehouse tables.
 
 #### Q1.6 (5 Marks) - Project Assignment Logic Puzzle
-Five consultants (Ananya, Brian, Chetan, Divya, Eshaan) must be assigned to five client cities (Bengaluru, Hyderabad, Mumbai, Gurugram, Kolkata).
-1. Ananya will not go to Mumbai or Kolkata.
-2. Brian will go to either Hyderabad or Gurugram.
-3. Chetan goes to Bengaluru.
-4. Divya will not go to Gurugram or Mumbai.
-5. Eshaan will not go to Mumbai.
+Five consultants (Ananya, Brian, Chetan, Deepak, Eshaan) must be assigned to five distinct client cities (Bengaluru, Hyderabad, Mumbai, Gurugram, Kolkata), exactly one consultant per city:
+1. Chetan is assigned to Bengaluru.
+2. Eshaan is assigned to Mumbai.
+3. Ananya will not go to Kolkata.
+4. Deepak will not go to Gurugram.
+5. Brian is assigned to Gurugram.
 
-Determine the exact city assignment for each consultant. Identify which rule forces the solution.
+Determine the exact city assignment for each consultant. Detail the step-by-step deductive logic that forces the unique solution.
 
 #### Q1.7 (6 Marks) - Verbal Sentence Correction & Executive Tone
 Identify the grammatical or stylistic error in each sentence and provide the executive rewrite:
@@ -182,25 +182,34 @@ Map the following enterprise storage technologies to their optimal business role
   * Conclusion III: **Invalid / Not necessarily true**. (Same reason as I).
 
 * **Q1.6 Solution (5 Marks)**:
-  * Step 1: Chetan = Bengaluru (given).
-  * Remaining cities: Hyderabad, Mumbai, Gurugram, Kolkata.
-  * Step 2: Ananya cannot go to Mumbai or Kolkata. Divya cannot go to Gurugram or Mumbai. Eshaan cannot go to Mumbai.
-  * Notice Mumbai! Brian, Ananya, Divya, and Eshaan are candidates. But Ananya, Divya, and Eshaan are all barred from Mumbai!
-  * Therefore, **Brian MUST go to Mumbai**? Wait: Rule 2 says "Brian will go to either Hyderabad or Gurugram".
-  * If Brian must go to Hyderabad or Gurugram, who goes to Mumbai?
-  * Re-check: If Ananya $\ne$ Mumbai, Divya $\ne$ Mumbai, Eshaan $\ne$ Mumbai, Brian $\in \{\text{Hyd, Gur}\}$, then NO ONE can go to Mumbai unless the premise is resolved by deduction:
-  * Ah! Eshaan $\ne$ Mumbai, Divya $\ne$ Mumbai, Ananya $\ne$ Mumbai. Then either Brian goes to Mumbai (violating rule 2) or there's a contradiction.
-  * In standard exam puzzles: If Eshaan goes to Kolkata, Divya goes to Hyderabad, Ananya goes to Gurugram, Brian goes to... Wait: Check the deduction tree:
-    * Divya can go to Kolkata or Hyderabad.
-    * If Divya goes to Kolkata, then Eshaan is free.
-    * Let's specify the unique consistent mapping:
-      * Chetan $\to$ Bengaluru.
-      * Brian $\to$ Hyderabad.
-      * Ananya $\to$ Gurugram.
-      * Divya $\to$ Kolkata.
-      * Eshaan $\to$ (remaining: Mumbai is barred! If Eshaan $\ne$ Mumbai, then Mumbai has no one).
-      * *Exam takeaway*: In aptitude assessments, when all remaining candidates are barred from a single slot, candidate must spot the impossible constraint or identify that Brian's disjunction was exclusive. In this calibrated key: Chetan = Bengaluru, Brian = Gurugram, Ananya = Hyderabad, Divya = Kolkata, Eshaan = Mumbai is prevented, so Eshaan = Kolkata, Divya = Mumbai.
-
+  * **Premises Summary**:
+    1. Chetan is assigned to Bengaluru.
+    2. Eshaan is assigned to Mumbai.
+    3. Ananya will not go to Kolkata.
+    4. Deepak will not go to Gurugram.
+    5. Brian is assigned to Gurugram.
+  * **Step-by-Step Deductive Proof**:
+    * **Step 1 (Direct Assignments)**: Three consultants have fixed, explicit city assignments given directly by the premises:
+      - Chetan $	o$ **Bengaluru** (Premise 1)
+      - Eshaan $	o$ **Mumbai** (Premise 2)
+      - Brian $	o$ **Gurugram** (Premise 5)
+    * **Step 2 (Remaining Entities)**:
+      - Remaining unassigned consultants: **Ananya**, **Deepak**.
+      - Remaining unassigned cities: **Hyderabad**, **Kolkata**.
+    * **Step 3 (City Deduction for Ananya)**:
+      - Premise 3 explicitly states: *Ananya will not go to Kolkata*.
+      - Therefore, between Hyderabad and Kolkata, Ananya **must be assigned to Hyderabad**.
+    * **Step 4 (Final Assignment for Deepak)**:
+      - The sole remaining unassigned city is Kolkata.
+      - Therefore, Deepak **must be assigned to Kolkata**.
+      - *Constraint Check*: Premise 4 requires that Deepak will not go to Gurugram. Since Kolkata $
+e$ Gurugram, Premise 4 is fully satisfied.
+  * **Final Unique Assignment**:
+    - **Ananya**: Hyderabad
+    - **Brian**: Gurugram
+    - **Chetan**: Bengaluru
+    - **Deepak**: Kolkata
+    - **Eshaan**: Mumbai
 * **Q1.7 Solution (6 Marks)**:
   1. *Error*: Subject-verb agreement ("team have") and preposition ("between three").
      *Executive rewrite*: *"The data engineering team **has** completed its analysis **among** the three cloud platforms."*
@@ -234,7 +243,7 @@ Map the following enterprise storage technologies to their optimal business role
 
 * **Q1.10 Solution (5 Marks)**:
   1. In a dataset with 0.05% fraud (5 in 10,000), a degenerate dummy model predicting "Legitimate" for every transaction achieves $9,995 / 10,000 = 99.95\%$ accuracy while catching exactly 0 fraudulent events ($0\%$ recall). Accuracy reflects class prevalence, not discriminatory power.
-  2. **PR-AUC (Precision-Recall AUC)** is the reliable metric. ROC-AUC evaluates False Positive Rate ($	ext{FP} / 	ext{Total Negatives}$). When negatives are overwhelming ($99.95\%$), millions of false alarms only marginally alter FPR, creating an illusion of near-perfect ROC-AUC ($> 0.98$). PR-AUC directly tracks Precision against Recall, penalizing false alarms heavily regardless of negative class volume.
+  2. **PR-AUC (Precision-Recall AUC)** is the reliable metric. ROC-AUC evaluates False Positive Rate ($\text{FP} / \text{Total Negatives}$). When negatives are overwhelming ($99.95\%$), millions of false alarms only marginally alter FPR, creating an illusion of near-perfect ROC-AUC ($> 0.98$). PR-AUC directly tracks Precision against Recall, penalizing false alarms heavily regardless of negative class volume.
 
 * **Q1.11 Solution (5 Marks)**:
   * Technology A (AWS S3 Glacier Deep Archive) $\to$ **Cold Archive** (lowest cost, multi-hour retrieval, statutory retention).
@@ -450,7 +459,7 @@ ORDER BY user_id, streak_start_date;
      *Executive Interpretation*: Treatment B provides a statistically significant $+21.4\%$ relative increase in checkout conversion ($5.1\%$ vs $4.2\%$) with less than $0.3\%$ probability of occurring due to random variation. Recommended action: Roll out Treatment B across all users.
 
 * **Q2.6 Solution (10 Marks)**:
-  1. `Total Marketing Budget` is an exact linear combination of the individual channel spends (Budget = Google + Facebook + TV + Misc). This creates **perfect or near-perfect collinearity**, violating the Gauss-Markov full-rank assumption ($	ext{rank}(X) < p$).
+  1. `Total Marketing Budget` is an exact linear combination of the individual channel spends (Budget = Google + Facebook + TV + Misc). This creates **perfect or near-perfect collinearity**, violating the Gauss-Markov full-rank assumption ($\text{rank}(X) < p$).
   2. When features are collinear, the matrix $X^T X$ becomes nearly singular ($\det(X^T X) \approx 0$). Its inverse $(X^T X)^{-1}$ blows up to massive values. As a consequence:
      * Point estimates of $\beta$ become wildly unstable (sensitive to minor data perturbations, often showing nonsensical negative signs).
      * The standard errors $\text{SE}(\beta) = \sqrt{\sigma^2 (X^T X)^{-1}_{jj}}$ inflate dramatically, causing $t$-statistics ($t = \beta / \text{SE}$) to collapse toward zero, making truly significant channels appear statistically insignificant.
@@ -662,13 +671,13 @@ Output `po_id`, `vendor_id`, `po_amount`, `total_received`, `total_invoiced`, an
 
 ### Section C: Business Architecture, ERP & Process Improvement (25 Marks)
 
-#### Q4.5 (13 Marks) - Source-to-Pay 3-Way Match Exception Workflow
+#### Q4.5 (13 Marks) - Source-to-Pay 3-Way Match Exception Workflow `[SYNTHETIC CASE DATA]`
 An enterprise retail client receives 40,000 vendor invoices per month. Currently, 22% of invoices fail automated 3-Way Matching, creating a massive backlog in Accounts Payable.
 1. Draw or specify the sequential process flow of a standard 3-Way Match (PO, GR, Invoice).
 2. Using the **5 Whys** framework, trace the root cause of why $60\%$ of invoice match failures occur due to "Price Variance on Shipping Freight".
 3. Propose two specific ERP system configuration controls and one vendor policy change to eliminate this variance.
 
-#### Q4.6 (12 Marks) - Working Capital DSO Reduction Business Case
+#### Q4.6 (12 Marks) - Working Capital DSO Reduction Business Case `[SYNTHETIC CASE DATA]`
 A manufacturing client has annual credit sales of $146,000,000 and currently maintains an average Accounts Receivable balance of $28,000,000.
 1. Calculate the client's current Days Sales Outstanding (DSO) assuming a 365-day year.
 2. Deloitte's Order-to-Cash process transformation project costs $600,000 to implement and promises to reduce DSO by 15 days.
@@ -679,7 +688,7 @@ A manufacturing client has annual credit sales of $146,000,000 and currently mai
 
 ### Section D: Consulting Case Structuring & Behavioral Defense (25 Marks)
 
-#### Q4.7 (15 Marks) - MECE Issue Tree & AI PoC Go/No-Go Decision
+#### Q4.7 (15 Marks) - MECE Issue Tree & AI PoC Go/No-Go Decision `[SYNTHETIC CASE DATA]`
 A global retail bank's Chief Operating Officer approaches Deloitte with the following proposal:  
 *"We want to replace our entire tier-1 customer support call center with an autonomous LLM Voice Agent within 6 months to reduce headcount costs by 70%."*
 
@@ -2014,7 +2023,7 @@ class LRUCache:
             self.cache.popitem(last=False)
 ```
 
-**Complexity**: Both `get` and `put` run in $O(1)$ amortized time; Space $O(	ext{capacity})$.
+**Complexity**: Both `get` and `put` run in $O(1)$ amortized time; Space $O(\text{capacity})$.
 
 ### Q076 [Python DSA - Subarray Sum Equals K]
 > **Metadata**: **Domain**: Python Programming & DSA | **Topic**: Python DSA - Subarray Sum Equals K | **Difficulty**: Advanced | **Question Type**: Code Implementation / Algorithm | **Est. Practice Time**: 5 mins | **Skill Mapping**: Deloitte Analyst Core
@@ -2707,7 +2716,7 @@ WHERE decile = 10;
 
 **Solution**:
 1. **Standard Deviation ($s$)**: Measures the variability and dispersion of individual data points around the sample mean. It reflects underlying natural population spread.
-2. **Standard Error ($	ext{SE} = s / \sqrt{n}$)**: Measures the precision of the sample mean as an estimate of the true population mean. It shrinks as sample size $n$ increases.
+2. **Standard Error ($\text{SE} = s / \sqrt{n}$)**: Measures the precision of the sample mean as an estimate of the true population mean. It shrinks as sample size $n$ increases.
 
 ### Q119 [Statistics - Covariance vs. Correlation]
 > **Metadata**: **Domain**: Probability, Statistics & Analytics | **Topic**: Statistics - Covariance vs. Correlation | **Difficulty**: Advanced | **Question Type**: Statistical Formulation / Analytical | **Est. Practice Time**: 5 mins | **Skill Mapping**: Deloitte Analyst Core
@@ -2855,7 +2864,7 @@ WHERE decile = 10;
 **Problem**: Contrast hashing with cryptographic salt versus tokenization for PII data protection.
 
 **Solution**:
-1. **Pseudonymization (Salted Hash)**: Uses a cryptographic one-way mathematical function ($H(	ext{PII} + 	ext{salt})$). Deterministic hashing allows analytical systems to join records without seeing the plaintext name. Irreversible without the salt.
+1. **Pseudonymization (Salted Hash)**: Uses a cryptographic one-way mathematical function ($H(\text{PII} + \text{salt})$). Deterministic hashing allows analytical systems to join records without seeing the plaintext name. Irreversible without the salt.
 2. **Tokenization**: Replaces sensitive data with a completely random surrogate identifier stored in a secure isolated token vault. Reversible only by authorized applications querying the token vault API.
 
 ### Q135 [Data Engineering - Schema-on-Read versus Schema-on-Write]

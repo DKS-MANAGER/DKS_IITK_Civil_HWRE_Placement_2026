@@ -26,10 +26,10 @@ Follow this sequence to ensure concepts build progressively from screening filte
 │   [04_AI_MACHINE_LEARNING] ────────► ML, GenAI, RAG & Agentic Systems       │
 │               │                                                             │
 │               ▼                                                             │
-│   [05_CONSULTING_INTERVIEW] ───────► ERP, 7 Business Cases & STAR Fit       │
+│   [05_CONSULTING_INTERVIEW] ───────► ERP, 8 Business Cases & STAR Fit       │
 │               │                                                             │
 │               ▼                                                             │
-│   [06_MOCK_TESTS_QUESTION_BANK] ───► 4 Timed Mocks, 200 Qs & Rapid Revision │
+│   [06_MOCK_TESTS_QUESTION_BANK] ───► 4 Timed Mocks (31 items), 200 Question Bank (231 total items) & Rapid Revision │
 │                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -59,7 +59,7 @@ Follow this sequence to ensure concepts build progressively from screening filte
 ### Track B: 14-Day Accelerated Sprint
 * **Days 1–4**: Modules 01 (Aptitude & English) and 02 (Python DSA & Vibe Coding).
 * **Days 5–8**: Modules 03 (SQL & Statistics) and 04 (AI/ML & RAG).
-* **Days 9–11**: Module 05 (ERP, 7 Business Cases & STAR behavioral).
+* **Days 9–11**: Module 05 (ERP, 8 Business Cases & STAR behavioral).
 * **Days 12–14**: Mock 02, Mock 04, and even-numbered questions from Module 06.
 
 ### Track C: 72-Hour Rapid Cram
@@ -67,4 +67,4 @@ Follow this sequence to ensure concepts build progressively from screening filte
   1. [`06_MOCK_TESTS_QUESTION_BANK_AND_REVISION.md`](06_MOCK_TESTS_QUESTION_BANK_AND_REVISION.md) (Section C: Formula Sheet & Top SQL).
   2. [`03_DATA_SQL_AND_ANALYTICS.md`](03_DATA_SQL_AND_ANALYTICS.md) (Section A: 15 Master SQL Queries).
   3. [`02_CODING_DSA_AND_SOFTWARE_ENGINEERING.md`](02_CODING_DSA_AND_SOFTWARE_ENGINEERING.md) (Binary Search, Paint House DP & Vibe Coding solutions).
-  4. [`05_CONSULTING_BUSINESS_AND_INTERVIEW_PREP.md`](05_CONSULTING_BUSINESS_AND_INTERVIEW_PREP.md) (7 Business Cases & 90s Elevator Pitch).
+  4. [`05_CONSULTING_BUSINESS_AND_INTERVIEW_PREP.md`](05_CONSULTING_BUSINESS_AND_INTERVIEW_PREP.md) (8 Business Cases & 90s Elevator Pitch).

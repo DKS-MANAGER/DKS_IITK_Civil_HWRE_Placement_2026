@@ -1,8 +1,8 @@
-# Technical Guide: Engineering Software for Site & MIS Controls
+﻿# Technical Guide: Engineering Software for Site & MIS Controls
 ## Excel for Project Controls, MS Project / Primavera P6 & AutoCAD Review
 
-[![Software](https://img.shields.io/badge/Software-Excel%20%7C%20MSP%20%7C%20AutoCAD-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/software-resources.md)
-[![Practical](https://img.shields.io/badge/Hands--on-Field%20Automation-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/mis-and-dashboard.md)
+[![Software](https://img.shields.io/badge/Software-Excel%20%7C%20MSP%20%7C%20AutoCAD-blue.svg)](./shimizu-corporation-india-engineer-civil/11_resources/software-resources.md)
+[![Practical](https://img.shields.io/badge/Hands--on-Field%20Automation-orange.svg)](./shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/mis-and-dashboard.md)
 
 ---
 

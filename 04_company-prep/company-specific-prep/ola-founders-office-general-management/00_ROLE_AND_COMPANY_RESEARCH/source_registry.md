@@ -1,4 +1,4 @@
-# Source Registry & Repository Evidence Index
+﻿# Source Registry & Repository Evidence Index
 
 > **Standard:** Complete evidence index linking all strategic, financial, and technical statements to credible primary sources.
 
@@ -23,5 +23,5 @@
 
 ## 3. Placement Candidate Profile Baseline
 - Candidate: Postgraduate in Civil Engineering (Hydraulics & Water Resources Engineering), IIT Kanpur.
-- Research: OpenFOAM CFD, Navier-Stokes RANS modeling, BridgeRisk predictive analytics (Python, XGBoost, SHAP).
+- Research: OpenFOAM CFD, Navier-Stokes RANS modeling, Academic Bridge Deterioration Model predictive analytics (Python, XGBoost, SHAP).
 - Transferable Core: First-principles physics, dynamic flow network modeling, extreme event statistical simulation.

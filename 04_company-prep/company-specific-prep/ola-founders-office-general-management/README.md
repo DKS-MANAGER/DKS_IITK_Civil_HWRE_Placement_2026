@@ -39,7 +39,7 @@
 \widctlpar\wrapdefault\aspalpha\aspnum\faauto\adjustright\rin0\lin0\itap0 \rtlch\fcs1 \af31507\afs24\alang1025 \ltrch\fcs0 \f31506\fs24\lang16393\langfe1033\kerning2\cgrid\langnp16393\langfenp1033 \snext11 \ssemihidden \sunhideused Normal Table;}{
 \s15\ql \li0\ri0\widctlpar\wrapdefault\aspalpha\aspnum\faauto\adjustright\rin0\lin0\itap0 \rtlch\fcs1 \af31507\afs21\alang1025 \ltrch\fcs0 \f45\fs21\lang16393\langfe1033\kerning2\cgrid\langnp16393\langfenp1033 
 \sbasedon0 \snext15 \slink16 \sunhideused \styrsid734871 Plain Text;}{\*\cs16 \additive \rtlch\fcs1 \af0\afs21 \ltrch\fcs0 \f45\fs21 \sbasedon10 \slink15 \styrsid734871 Plain Text Char;}}{\*\rsidtbl \rsid157446\rsid734871\rsid3359752\rsid5268256
-\rsid5470081}{\mmathPr\mmathFont34\mbrkBin0\mbrkBinSub0\msmallFrac0\mdispDef1\mlMargin0\mrMargin0\mdefJc1\mwrapIndent1440\mintLim0\mnaryLim1}{\info{\author DIVYANSH KUMAR SINGH}{\operator DIVYANSH KUMAR SINGH}{\creatim\yr2026\mo11\dy19\hr23\min16}
+\rsid5470081}{\mmathPr\mmathFont34\mbrkBin0\mbrkBinSub0\msmallFrac0\mdispDef1\mlMargin0\mrMargin0\mdefJc1\mwrapIndent1440\mintLim0\mnaryLim1}{\info{\author The Candidate}{\operator The Candidate}{\creatim\yr2026\mo11\dy19\hr23\min16}
 {\revtim\yr2026\mo11\dy19\hr23\min16}{\version2}{\edmins0}{\nofpages2}{\nofwords3132}{\nofchars17855}{\nofcharsws20946}{\vern27}}{\*\xmlnstbl {\xmlns1 http://schemas.microsoft.com/office/word/2003/wordml}}
 \paperw11906\paperh16838\margl1334\margr1335\margt1440\margb1440\gutter0\ltrsect 
 \widowctrl\ftnbj\aenddoc\trackmoves0\trackformatting1\donotembedsysfont1\relyonvml0\donotembedlingdata0\grfdocevents0\validatexml1\showplaceholdtext0\ignoremixedcontent0\saveinvalidxml0\showxmlerrors1\noxlattoyen
@@ -154,7 +154,7 @@ rned by the **3Vs (Velocity, Vertical Integration, and Vision)**, the role deman
 \par | **EV Unit Economics & BOM** | **P0 (Critical)** | Case Interview / Leadership Round | Battery cost/kWh, S1 Pro BOM decomposition, CTP integration |
 \par | **Operations & Queueing (OEE)**| **P0 (Critical)** | Case Interview / Leadership Round | Line balancing, Takt time, M/M/c service queueing models |
 \par | **First-Principles Thinking** | **P0 (Critical)** | All Rounds (Core Evaluation) | Rejecting analogy, MECE issue trees, hypothesis testing |
-\par | **Candidate-Fit & Technical Bridge** | **P0 (Critical)** | Leadership / Founder Round | Translating OpenFOAM CFD & BridgeRisk to operations |
+\par | **Candidate-Fit & Technical Bridge** | **P0 (Critical)** | Leadership / Founder Round | Translating OpenFOAM CFD & Academic Bridge Deterioration Model to operations |
 \par | **Quantitative Aptitude & DI** | **P1 (High)** | Online Assessment (Stage 2) | Mental math, cohort table analysis, break-even volumes |
 \par | **Group Discussion Topics** | **P1 (High)** | Group Discussion (Stage 3) | EV subsidies, sovereign AI, high-velocity work culture |
 \par | **Corporate Finance & DCF** | **P2 (Medium)** | Case Interview | 3-statement linking, negative working capital, DCF capex |

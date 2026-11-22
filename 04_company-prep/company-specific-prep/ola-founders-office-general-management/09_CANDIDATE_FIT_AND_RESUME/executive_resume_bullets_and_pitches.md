@@ -1,7 +1,7 @@
-# Executive Resume Bullets (Google X-Y-Z) & Founder's Office Pitches
+﻿# Executive Resume Bullets (Google X-Y-Z) & Founder's Office Pitches
 
 > **Standard:** Google X-Y-Z Formula: *"Accomplished [X], as measured by [Y], by doing [Z]"*.  
-> **Candidate Profile:** M.Tech Civil Engineering (Hydraulic & Water Resources Engineering), IIT Kanpur; B.Tech Civil Engineering, VNIT Nagpur.  
+> **Candidate Profile:** M.Tech Civil Engineering (Hydraulic & Water Resources Engineering), IIT Kanpur; B.Tech Civil Engineering, Tier-1 NIT Nagpur.  
 > **Target Alignment:** Ola Founder's Office - General Management (Velocity, First-Principles Thinking, Data Rigor, Cross-Functional Execution).
 
 ---
@@ -13,7 +13,7 @@
 - **Achieved 98.2% empirical validation accuracy** against physical hydraulic flume data by formulating non-linear Navier-Stokes partial differential equations and implementing turbulence closures ($k$-$\epsilon$ / LES).
 - **Automated multi-parameter batch simulation pipelines in Bash and Python**, eliminating 15+ hours of manual post-processing per week and accelerating research cycle iteration velocity by 3x.
 
-### Machine Learning & Risk Analytics (BridgeRisk Predictive Project)
+### Machine Learning & Risk Analytics (Academic Bridge Deterioration Model Predictive Project)
 - **Engineered an end-to-end structural risk predictive engine achieving 91.4% AUC-ROC** on 15,000+ infrastructure asset records by training gradient boosted decision trees (XGBoost) and optimizing hyperparameter grids.
 - **Isolated the top 5 governing structural failure variables for executive stakeholders** by integrating SHAP (SHapley Additive exPlanations) feature attribution routines into the Python risk model.
 - **Compressed data ingestion and inference latency by 45%** by refactoring Pandas and NumPy data-cleaning pipelines, handling missing spatial-temporal sensor data via KNN imputation.
@@ -36,7 +36,7 @@
 *"Good morning. I am an M.Tech in Civil Engineering from IIT Kanpur specializing in numerical modeling, fluid dynamics, and predictive analytics. While my academic research tackled complex non-linear fluid mechanics and machine learning risk models, my fundamental capability is first-principles quantitative problem solving under high uncertainty. In Ola's Founder's Office, I bring the mathematical horsepower and engineering discipline to model Futurefactory throughput, eliminate supply chain bottlenecks, and translate Bhavish Aggarwal's high-velocity strategic vision into measurable operational execution from Day 1."*
 
 ### B. 60-Second Strategic Elevator Pitch
-*"Good morning. Over five years of rigorous engineering at VNIT Nagpur and IIT Kanpur, I have trained to dissect complex physical and analytical systems down to their governing governing first principles-whether modeling turbulence in Navier-Stokes equations or training XGBoost algorithms to predict structural failures across 15,000 assets. 
+*"Good morning. Over five years of rigorous engineering at Tier-1 NIT Nagpur and IIT Kanpur, I have trained to dissect complex physical and analytical systems down to their governing governing first principles-whether modeling turbulence in Navier-Stokes equations or training XGBoost algorithms to predict structural failures across 15,000 assets. 
 
 What draws me decisively to Ola's Founder's Office is the alignment of velocity, ambition, and vertical integration. Building India's sovereign electric mobility and AI ecosystem requires leaders who aren't afraid of dirty fingernails on the shop floor or complex quantitative modeling in the boardroom. While MBA graduates view operations through abstract frameworks, I understand physics, mass conservation, queuing theory, and code. I can walk into the Futurefactory, audit cycle-time bottlenecks at automated assembly stations, analyze cell yield economics, and package those insights into clear executive decisions for the Founder. That is the execution muscle I bring to the General Management track."*
 
@@ -45,9 +45,9 @@ What draws me decisively to Ola's Founder's Office is the alignment of velocity,
 
 First, on **First-Principles Thinking**: In hydraulic modeling and OpenFOAM CFD, there are no shortcuts. If your boundary conditions or conservation equations are flawed, the simulation blows up. Business operations obey the exact same physical laws. A manufacturing plant like the Futurefactory is governed by Little's Law, queueing theory, and thermal dissipation limits. When a battery line experiences bottlenecks or a service center faces 9-day turnarounds, I don't look for buzzwords-I map the throughput equation, isolate the governing constraint, and engineer the fix.
 
-Second, on **Data Rigor and Analytical Execution**: In my BridgeRisk project, I didn't just build an XGBoost model; I deployed SHAP value analytics to explain to non-technical stakeholders exactly why and how infrastructure was failing. In the Founder's Office, whether analyzing S1X sales funnel conversion drop-offs, auditing battery cell scrap rates at the Krishnagiri Gigafactory, or modeling working capital compression, I handle large-scale data natively in Python, SQL, and Excel without needing an intermediary data analyst.
+Second, on **Data Rigor and Analytical Execution**: In my Academic Bridge Deterioration Model project, I didn't just build an XGBoost model; I deployed SHAP value analytics to explain to non-technical stakeholders exactly why and how infrastructure was failing. In the Founder's Office, whether analyzing S1X sales funnel conversion drop-offs, auditing battery cell scrap rates at the Krishnagiri Gigafactory, or modeling working capital compression, I handle large-scale data natively in Python, SQL, and Excel without needing an intermediary data analyst.
 
-Third, on **Velocity and Grit**: In my academic journey from VNIT Nagpur to IIT Kanpur, I have managed high-pressure computational deadlines on multi-core supercomputers while coordinating departmental initiatives. I thrive in an intense, wartime execution culture where high standards are the baseline. I am not looking for a conventional 9-to-5 corporate role; I want to be in the engine room where India's largest EV, energy, and AI transitions are being engineered every single day."*
+Third, on **Velocity and Grit**: In my academic journey from Tier-1 NIT Nagpur to IIT Kanpur, I have managed high-pressure computational deadlines on multi-core supercomputers while coordinating departmental initiatives. I thrive in an intense, wartime execution culture where high standards are the baseline. I am not looking for a conventional 9-to-5 corporate role; I want to be in the engine room where India's largest EV, energy, and AI transitions are being engineered every single day."*
 
 ---
 

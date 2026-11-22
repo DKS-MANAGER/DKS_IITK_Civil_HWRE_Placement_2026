@@ -1,24 +1,24 @@
-# Technical Guide: 15 Fully Worked Civil Numerical Problems
+ï»¿# Technical Guide: 15 Fully Worked Civil Numerical Problems
 ## Step-by-Step Engineering Solutions for Written Assessments & Technical Interviews
 
-[![Module](https://img.shields.io/badge/Module-Numerical%20Problems-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/numerical-problems.md)
-[![Calculations](https://img.shields.io/badge/Problems-15%20Worked%20Solutions-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/mock-test-01.md)
+[![Module](https://img.shields.io/badge/Module-Numerical%20Problems-blue.svg)](./shimizu-corporation-india-engineer-civil/07_assessments/numerical-problems.md)
+[![Calculations](https://img.shields.io/badge/Problems-15%20Worked%20Solutions-orange.svg)](./shimizu-corporation-india-engineer-civil/07_assessments/mock-test-01.md)
 
 ---
 
 ## Numerical Problem 1: Concrete Mix Water & Cement Content (IS 10262)
-**Problem Statement:** Design a standard concrete mix for M30 grade. The target mean strength is $38.25 \text{ N/mm²}$. Based on durability under severe exposure, maximum water-cement ratio is $0.45$. Nominal maximum aggregate size is 20 mm, and target slump is 125 mm. Water content for 50 mm slump is $186 \text{ L/m³}$. Superplasticizer reduces water demand by $20\%$. Calculate the required cement content.
+**Problem Statement:** Design a standard concrete mix for M30 grade. The target mean strength is $38.25 \text{ N/mmï¿½}$. Based on durability under severe exposure, maximum water-cement ratio is $0.45$. Nominal maximum aggregate size is 20 mm, and target slump is 125 mm. Water content for 50 mm slump is $186 \text{ L/mï¿½}$. Superplasticizer reduces water demand by $20\%$. Calculate the required cement content.
 
 **Solution:**
 1. Slump adjustment: Increase water by 3% for every 25 mm slump above 50 mm.
    $$\text{Slump increase} = 125 - 50 = 75 \text{ mm} \implies 3 \times 3\% = +9\%$$
-   $$\text{Adjusted water} = 186 \times 1.09 = 202.74 \text{ L/m³}$$
+   $$\text{Adjusted water} = 186 \times 1.09 = 202.74 \text{ L/mï¿½}$$
 2. Admixture reduction: With 20% reduction:
-   $$\text{Final water content } W = 202.74 \times (1 - 0.20) = \mathbf{162.2 \text{ L/m³}}$$
+   $$\text{Final water content } W = 202.74 \times (1 - 0.20) = \mathbf{162.2 \text{ L/mï¿½}}$$
 3. Cement content calculation:
-   $$W/C = 0.45 \implies C = \frac{162.2}{0.45} = \mathbf{360.4 \text{ kg/m³}}$$
-4. Check against IS 456 Table 5: Severe exposure minimum cement content is $320 \text{ kg/m³}$.
-   $360.4 \text{ kg/m³} > 320 \text{ kg/m³}$ $\implies$ **O.K. Adopt 361 kg/m³.**
+   $$W/C = 0.45 \implies C = \frac{162.2}{0.45} = \mathbf{360.4 \text{ kg/mï¿½}}$$
+4. Check against IS 456 Table 5: Severe exposure minimum cement content is $320 \text{ kg/mï¿½}$.
+   $360.4 \text{ kg/mï¿½} > 320 \text{ kg/mï¿½}$ $\implies$ **O.K. Adopt 361 kg/mï¿½.**
 
 ---
 
@@ -27,14 +27,14 @@
 
 **Solution:**
 1. Depth of excavation $H = 100.00 - 97.00 = 3.0$ m.
-2. Area of top surface $A_1 = 30.0 \times 20.0 = 600.0 \text{ m²}$.
-3. Area of bottom surface $A_2 = 24.0 \times 14.0 = 336.0 \text{ m²}$.
+2. Area of top surface $A_1 = 30.0 \times 20.0 = 600.0 \text{ mï¿½}$.
+3. Area of bottom surface $A_2 = 24.0 \times 14.0 = 336.0 \text{ mï¿½}$.
 4. Mid-section dimensions:
    $$L_m = \frac{30.0 + 24.0}{2} = 27.0 \text{ m}, \quad B_m = \frac{20.0 + 14.0}{2} = 17.0 \text{ m}$$
-   $$\text{Area of mid-section } A_m = 27.0 \times 17.0 = 459.0 \text{ m²}$$
+   $$\text{Area of mid-section } A_m = 27.0 \times 17.0 = 459.0 \text{ mï¿½}$$
 5. Prismoidal formula:
    $$V = \frac{H}{6} [A_1 + 4 A_m + A_2] = \frac{3.0}{6} [600.0 + 4(459.0) + 336.0]$$
-   $$V = 0.5 \times [600.0 + 1836.0 + 336.0] = 0.5 \times 2772.0 = \mathbf{1,386.0 \text{ m³}}$$
+   $$V = 0.5 \times [600.0 + 1836.0 + 336.0] = 0.5 \times 2772.0 = \mathbf{1,386.0 \text{ mï¿½}}$$
 
 ---
 
@@ -105,18 +105,18 @@ Calculate project duration, critical path, and Total Float of Activity E.
 - Internal diameter of cutter = 100 mm, Height = 130 mm.
 - Mass of empty cutter = 1,020 g.
 - Mass of cutter + wet soil = 3,010 g.
-- Laboratory MDD = $1.82 \text{ g/cm³}$, OMC = $14.5\%$.
+- Laboratory MDD = $1.82 \text{ g/cmï¿½}$, OMC = $14.5\%$.
 - Moisture content sample: Wet soil mass = 25.0 g, Dry soil mass after oven drying = 21.8 g.
 Calculate dry density and check if 95% compaction is achieved.
 
 **Solution:**
-1. Volume of cutter $V_c = \pi \times (5.0)^2 \times 13.0 = 1021.0 \text{ cm³}$.
+1. Volume of cutter $V_c = \pi \times (5.0)^2 \times 13.0 = 1021.0 \text{ cmï¿½}$.
 2. Mass of wet soil $W_s = 3010 - 1020 = 1990$ g.
-3. Bulk density $\rho = 1990 / 1021.0 = 1.949 \text{ g/cm³}$.
+3. Bulk density $\rho = 1990 / 1021.0 = 1.949 \text{ g/cmï¿½}$.
 4. Field moisture content $w$:
    $$w = \frac{25.0 - 21.8}{21.8} = \frac{3.2}{21.8} = 0.1468 = 14.68\%$$
 5. Field dry density $\rho_d$:
-   $$\rho_d = \frac{\rho}{1 + w} = \frac{1.949}{1 + 0.1468} = \frac{1.949}{1.1468} = \mathbf{1.699 \text{ g/cm³}}$$
+   $$\rho_d = \frac{\rho}{1 + w} = \frac{1.949}{1 + 0.1468} = \frac{1.949}{1.1468} = \mathbf{1.699 \text{ g/cmï¿½}}$$
 6. Relative Compaction:
    $$\text{Compaction } (\%) = \left(\frac{1.699}{1.820}\right) \times 100 = \mathbf{93.35\%}$$
 7. Check: $93.35\% < 95.0\%$. **FAILED. Compaction must be rejected. Reroll with 2 additional roller passes.**
@@ -124,31 +124,31 @@ Calculate dry density and check if 95% compaction is achieved.
 ---
 
 ## Numerical Problem 7: Rate Analysis for Plain Cement Concrete (PCC 1:4:8)
-**Problem Statement:** Calculate the rate per 1.0 m³ of PCC (1 cement : 4 coarse sand : 8 stone aggregate 40 mm nominal size), given:
-- Dry volume factor = 1.52 (i.e., 1.52 m³ dry materials yield 1.0 m³ wet concrete).
-- Cement cost = ?350 / 50 kg bag (?7.0/kg); Sand = ?1,200/m³; Aggregate = ?1,300/m³.
-- Labor & equipment per m³ = ?750.
+**Problem Statement:** Calculate the rate per 1.0 mï¿½ of PCC (1 cement : 4 coarse sand : 8 stone aggregate 40 mm nominal size), given:
+- Dry volume factor = 1.52 (i.e., 1.52 mï¿½ dry materials yield 1.0 mï¿½ wet concrete).
+- Cement cost = ?350 / 50 kg bag (?7.0/kg); Sand = ?1,200/mï¿½; Aggregate = ?1,300/mï¿½.
+- Labor & equipment per mï¿½ = ?750.
 - Water & electric charges = 1%; Contractor profit & overheads = 15%.
 
 **Solution:**
 1. Total parts of mix = $1 + 4 + 8 = 13$ parts.
-2. Cement volume = $(1 / 13) \times 1.52 = 0.1169 \text{ m³}$.
-   Cement mass = $0.1169 \times 1440 \text{ kg/m³} = 168.37$ kg = **3.37 bags**.
+2. Cement volume = $(1 / 13) \times 1.52 = 0.1169 \text{ mï¿½}$.
+   Cement mass = $0.1169 \times 1440 \text{ kg/mï¿½} = 168.37$ kg = **3.37 bags**.
    Cement cost = $3.37 \times 350 = \text{?}1,179.50$.
-3. Sand volume = $(4 / 13) \times 1.52 = 0.4677 \text{ m³}$.
+3. Sand volume = $(4 / 13) \times 1.52 = 0.4677 \text{ mï¿½}$.
    Sand cost = $0.4677 \times 1200 = \text{?}561.24$.
-4. Aggregate volume = $(8 / 13) \times 1.52 = 0.9354 \text{ m³}$.
+4. Aggregate volume = $(8 / 13) \times 1.52 = 0.9354 \text{ mï¿½}$.
    Aggregate cost = $0.9354 \times 1300 = \text{?}1,216.02$.
 5. Total Material Cost = $1179.50 + 561.24 + 1216.02 = \text{?}2,956.76$.
 6. Prime Cost = Materials + Labor = $2956.76 + 750.00 = \text{?}3,706.76$.
 7. Add 1% Water/Power = ?37.07. Subtotal = ?3,743.83.
 8. Add 15% CP & OH = $0.15 \times 3743.83 = \text{?}561.57$.
-9. **Total Rate per m³ (excluding GST)** = $3743.83 + 561.57 = \mathbf{?4,305.40}$.
+9. **Total Rate per mï¿½ (excluding GST)** = $3743.83 + 561.57 = \mathbf{?4,305.40}$.
 
 ---
 
 ## Numerical Problem 8: Anchor Bolt Tensile Capacity Check
-**Problem Statement:** An equipment baseplate is anchored by 4 Grade 8.8 bolts of diameter $d = 24 \text{ mm}$. Ultimate tensile strength $f_{ub} = 800 \text{ N/mm²}$ and yield strength $f_{yb} = 640 \text{ N/mm²}$. The net tensile stress area $A_n = 353 \text{ mm²}$. Under overturning wind load, the maximum factored tensile pullout force on the bolt group is $180 \text{ kN}$. Check structural adequacy according to IS 800:2007.
+**Problem Statement:** An equipment baseplate is anchored by 4 Grade 8.8 bolts of diameter $d = 24 \text{ mm}$. Ultimate tensile strength $f_{ub} = 800 \text{ N/mmï¿½}$ and yield strength $f_{yb} = 640 \text{ N/mmï¿½}$. The net tensile stress area $A_n = 353 \text{ mmï¿½}$. Under overturning wind load, the maximum factored tensile pullout force on the bolt group is $180 \text{ kN}$. Check structural adequacy according to IS 800:2007.
 
 **Solution:**
 1. Tensile capacity of a single bolt (IS 800 Clause 10.3.5):
@@ -181,7 +181,7 @@ Calculate:
 ---
 
 ## Numerical Problem 10: Stormwater Pipe Drainage Capacity (Manning's Equation)
-**Problem Statement:** An industrial plant site has a peak rainfall runoff discharge of $Q = 0.45 \text{ m³/s}$. An underground circular concrete stormwater pipe ($n = 0.013$) is laid at a longitudinal slope of $1 \text{ in } 500$ ($S = 0.002$). Calculate the required pipe diameter $D$ assuming the pipe runs full under gravity flow.
+**Problem Statement:** An industrial plant site has a peak rainfall runoff discharge of $Q = 0.45 \text{ mï¿½/s}$. An underground circular concrete stormwater pipe ($n = 0.013$) is laid at a longitudinal slope of $1 \text{ in } 500$ ($S = 0.002$). Calculate the required pipe diameter $D$ assuming the pipe runs full under gravity flow.
 
 **Solution:**
 1. Manning's equation for pipe running full:
@@ -216,29 +216,29 @@ Calculate:
 
 **Solution:**
 1. Grout volume under baseplate per column:
-   $$V_1 = 0.80 \times 0.80 \times 0.050 = 0.032 \text{ m³}$$
+   $$V_1 = 0.80 \times 0.80 \times 0.050 = 0.032 \text{ mï¿½}$$
 2. Grout volume inside 4 bolt pockets:
-   $$V_2 = 4 \times (0.15 \times 0.15 \times 0.40) = 4 \times 0.009 = 0.036 \text{ m³}$$
-3. Net grout per pedestal = $V_1 + V_2 = 0.032 + 0.036 = 0.068 \text{ m³}$.
-4. Total net grout for 24 pedestals = $24 \times 0.068 = 1.632 \text{ m³}$.
+   $$V_2 = 4 \times (0.15 \times 0.15 \times 0.40) = 4 \times 0.009 = 0.036 \text{ mï¿½}$$
+3. Net grout per pedestal = $V_1 + V_2 = 0.032 + 0.036 = 0.068 \text{ mï¿½}$.
+4. Total net grout for 24 pedestals = $24 \times 0.068 = 1.632 \text{ mï¿½}$.
 5. Adding 10% allowance for spillage and pocket overbreak:
-   $$\text{Total Grout} = 1.632 \times 1.10 = \mathbf{1.795 \text{ m³}} \approx \mathbf{1.80 \text{ m³}}$$
+   $$\text{Total Grout} = 1.632 \times 1.10 = \mathbf{1.795 \text{ mï¿½}} \approx \mathbf{1.80 \text{ mï¿½}}$$
 
 ---
 
 ## Numerical Problem 13: Concrete Pump Productivity & Pour Duration
-**Problem Statement:** A raft foundation requires pouring $420 \text{ m³}$ of M35 concrete. A stationary concrete pump with an effective field placing capacity of $35 \text{ m³/hr}$ is deployed, supplied by 6 transit mixers of $7 \text{ m³}$ capacity each. The round-trip turnaround time of each transit mixer (including washing, traffic, and discharge) is 70 minutes.
+**Problem Statement:** A raft foundation requires pouring $420 \text{ mï¿½}$ of M35 concrete. A stationary concrete pump with an effective field placing capacity of $35 \text{ mï¿½/hr}$ is deployed, supplied by 6 transit mixers of $7 \text{ mï¿½}$ capacity each. The round-trip turnaround time of each transit mixer (including washing, traffic, and discharge) is 70 minutes.
 1. Determine whether the transit mixers can maintain continuous pump operation without pump starving.
 2. Calculate total pour time.
 
 **Solution:**
-1. Continuous supply rate required by pump = $35 \text{ m³/hr}$.
+1. Continuous supply rate required by pump = $35 \text{ mï¿½/hr}$.
 2. Transit mixer fleet delivery capacity:
-   - Each mixer delivers 7 m³ every 70 minutes ($1.167$ hours).
-   - Delivery rate per mixer = $7 / 1.167 = 6.0 \text{ m³/hr}$.
-   - Total delivery rate of 6 mixers = $6 \times 6.0 = \mathbf{36.0 \text{ m³/hr}}$.
-3. Check: Delivery rate ($36.0 \text{ m³/hr}$) $>$ Pump capacity ($35.0 \text{ m³/hr}$). **Continuous pouring is assured.**
-4. Total pour time = $420 \text{ m³} / 35 \text{ m³/hr} = \mathbf{12.0 \text{ hours}}$.
+   - Each mixer delivers 7 mï¿½ every 70 minutes ($1.167$ hours).
+   - Delivery rate per mixer = $7 / 1.167 = 6.0 \text{ mï¿½/hr}$.
+   - Total delivery rate of 6 mixers = $6 \times 6.0 = \mathbf{36.0 \text{ mï¿½/hr}}$.
+3. Check: Delivery rate ($36.0 \text{ mï¿½/hr}$) $>$ Pump capacity ($35.0 \text{ mï¿½/hr}$). **Continuous pouring is assured.**
+4. Total pour time = $420 \text{ mï¿½} / 35 \text{ mï¿½/hr} = \mathbf{12.0 \text{ hours}}$.
    Adding 1.0 hour for pipe line setup, priming, and cleanout = **13.0 hours total shift duration.**
 
 ---
@@ -259,9 +259,9 @@ Calculate:
 
 ## Numerical Problem 15: Subcontractor Running Account Bill Net Payable
 **Problem Statement:** A civil subcontractor submits an RA bill with the following certified measurements:
-- Item 1: Soil excavation = 2,500 m³ @ ?140/m³.
-- Item 2: PCC M10 = 180 m³ @ ?4,200/m³.
-- Item 3: RCC M30 Footings = 420 m³ @ ?6,800/m³.
+- Item 1: Soil excavation = 2,500 mï¿½ @ ?140/mï¿½.
+- Item 2: PCC M10 = 180 mï¿½ @ ?4,200/mï¿½.
+- Item 3: RCC M30 Footings = 420 mï¿½ @ ?6,800/mï¿½.
 - Item 4: Rebar cutting and tying = 45 MT @ ?8,500/MT.
 Contractual deductions: Retention Money @ 5%, Mobilization Advance recovery @ 10% of gross bill, TDS @ 2%. Calculate the net payable amount to the subcontractor.
 

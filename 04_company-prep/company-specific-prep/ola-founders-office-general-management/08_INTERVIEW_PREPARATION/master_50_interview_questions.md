@@ -1,4 +1,4 @@
-# Master 50 Interview Questions & First-Principles Answer Frameworks
+ï»¿# Master 50 Interview Questions & First-Principles Answer Frameworks
 
 > **Track:** Founder's Office - General Management (IIT Kanpur Placement 2026-27 Phase 1)  
 > **Target:** Ola (Ola Electric, Ola Consumer, Krutrim) | Locations: Bengaluru; Krishnagiri/Hosur  
@@ -200,7 +200,7 @@ ceil = 40	ext{ stations}$.
 - **Intent:** Tests understanding of battery cell chemistry manufacturing, cleanroom controls, and statistical process control.
 - **Answer Framework:**
   1. **Deconstruct the Coating Defect Taxonomy:** Categorize defects into pinholes, edge burrs, thickness variation (slurry loading), and blistering.
-  2. **Slurry Rheology & Viscosity Control:** Ensure temperature and shear-rate in continuous slurry mixing are tightly controlled (±0.5°C) to avoid agglomeration.
+  2. **Slurry Rheology & Viscosity Control:** Ensure temperature and shear-rate in continuous slurry mixing are tightly controlled (ï¿½0.5ï¿½C) to avoid agglomeration.
   3. **In-Line Laser Beta-Gauge Thickness Scanning:** Install closed-loop beta-gauge thickness scanners that automatically adjust slot-die doctor blade gaps in real time (response time <50 ms).
   4. **Multi-Zone Oven Airflow Balancing:** Optimize drying temperature profiles across 6 zones to prevent surface skinning, which traps solvent and causes blistering.
 - **Pitfall to Avoid:** Blaming the raw materials without analyzing oven temperature profiles and slot-die dynamics.
@@ -431,7 +431,7 @@ rac{	ext{?12,480}}{	ext{?1,25,000}} 	imes 100 = +9.98\% pprox +10.0	ext{ percen
 - **Answer Framework:**
   1. **Elasticity Differential:**
      - Mass 2W buyers in the sub-?1 Lakh segment have high price elasticity (|Ed| > 2.0); a ?5,000 price drop triggers a 25% surge in unit volume.
-     - Premium buyers in the ?1.4 Lakh+ segment are relatively inelastic (|Ed| ˜ 0.8); they prioritize performance, acceleration (0-40 km/h in 2.6s), and touch-screen tech over slight price differences.
+     - Premium buyers in the ?1.4 Lakh+ segment are relatively inelastic (|Ed| ï¿½ 0.8); they prioritize performance, acceleration (0-40 km/h in 2.6s), and touch-screen tech over slight price differences.
   2. **Pricing Architecture:**
      - Price S1 Pro at ?1,34,999 to capture maximum consumer surplus from affluent early adopters.
      - Price S1 Air / S1X at ?79,999 - ?89,999 to aggressively capture volume from legacy ICE two-wheelers.
@@ -555,7 +555,7 @@ rac{	ext{?12,480}}{	ext{?1,25,000}} 	imes 100 = +9.98\% pprox +10.0	ext{ percen
      - In OpenFOAM, I iteratively optimized mesh cells to eliminate numerical dissipation. On the Futurefactory shop floor, I optimize workstation cycle times to eliminate line starvation.
 - **Pitfall to Avoid:** Over-complicating the physics without making the practical business connection clear to the interviewer.
 
-### Q49: In your BridgeRisk project, you utilized XGBoost and SHAP for predictive risk analytics. How would you apply this at Ola?
+### Q49: In your Academic Bridge Deterioration Model project, you utilized XGBoost and SHAP for predictive risk analytics. How would you apply this at Ola?
 - **Intent:** Tests ability to deploy data science and machine learning to solve real automotive business problems.
 - **Answer Framework:**
   1. **Predictive Battery Cell Failure & Warranty Fraud:**
@@ -569,7 +569,7 @@ rac{	ext{?12,480}}{	ext{?1,25,000}} 	imes 100 = +9.98\% pprox +10.0	ext{ percen
 - **Intent:** Complete integration of candidate's specialized hydrology research into enterprise risk management.
 - **Answer Framework:**
   1. **Fat-Tail Risk & Extreme Value Theory:**
-     - Standard supply chain models assume Gaussian normal distribution for demand and lead times. Real-world disruptions (Taiwan semiconductor shortages, Red Sea shipping blockades, monsoon factory flooding) are extreme fat-tail events governed by Gumbel / Fréchet extreme value distributions.
+     - Standard supply chain models assume Gaussian normal distribution for demand and lead times. Real-world disruptions (Taiwan semiconductor shortages, Red Sea shipping blockades, monsoon factory flooding) are extreme fat-tail events governed by Gumbel / Frï¿½chet extreme value distributions.
      - My background in modeling 100-year rainfall return periods using Gumbel distributions allows me to stress-test Ola's supply chain against 3-sigma supply shocks rather than naive linear averages.
   2. **Time-Series Seasonality & Festival Peaks:**
      - Streamflow modeling requires decomposing time-series into trend, cyclical monsoon seasonality, and stochastic noise.

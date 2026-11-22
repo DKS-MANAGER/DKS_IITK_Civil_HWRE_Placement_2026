@@ -50,10 +50,10 @@ Below are **25 fully articulated behavioral questions with candidate-tailored ST
 ## Category 2: Collaborate (Teamwork & Global Delivery)
 
 ### Q5: Describe a time you collaborated with team members from different engineering disciplines.
-- **Situation:** During a comprehensive river crossing infrastructure study, our team comprised structural engineers, geotechnical specialists, and hydraulic modelers.
-- **Task:** Synthesize foundation depth recommendations that balanced hydraulic scour risks with geotechnical bearing capacity.
-- **Action:** The geotechnical team initially recommended shallow spread footings at 4 meters depth to save cost. Utilizing my hydraulic scour calculations (Lacey scour depth reaching 8 meters), I organized a joint review session. I walked them through the hydrodynamic flow contraction beneath the bridge deck during 100-year floods, showing that shallow footings would be undermined within hours. Together, we iterated to a deep drilled pile foundation with an optimized rock riprap blanket.
-- **Result:** The cross-disciplinary design satisfied all geotechnical stability and hydraulic scour criteria while keeping foundation costs within budget.
+- **Situation:** During an interdisciplinary river crossing bridge study at IIT Kanpur, our team brought together postgraduate researchers specializing in structural engineering, geotechnical engineering, and hydraulics/water resources.
+- **Task:** Synthesize foundation depth and scour protection recommendations that balanced geotechnical bearing capacity with hydraulic scour safety margins.
+- **Action:** The geotechnical analysis initially suggested shallow spread footings based purely on allowable soil bearing pressure under static loads. However, applying hydraulic scour calculations under design flood conditions (evaluating both Lacey regime scour depth reaching 8 meters and hydrodynamic flow contraction beneath the bridge deck during overtopping floods), I demonstrated that localized bed erosion would scour beneath the proposed footing level, risking complete foundation undermining. I organized a collaborative review session where I presented the hydrodynamic flow contraction and shear stress distributions. Working together, we iterated the engineering design to recommend deep drilled shaft / caisson foundations embedded well below the maximum scour zone, supplemented by an engineered rock riprap countermeasure apron.
+- **Result:** The cross-disciplinary study successfully integrated geotechnical stability and hydrodynamic scour resilience, demonstrating the vital necessity of interdisciplinary coordination in bridge infrastructure safety.
 
 ### Q6: In AECOM's Global Delivery Center (GDC) model, you will collaborate with lead engineers in London, Dallas, or Sydney across time zones. How will you manage this?
 - **Situation:** Working across multiple time zones with remote teams requires exceptional communication discipline.
@@ -90,7 +90,7 @@ Below are **25 fully articulated behavioral questions with candidate-tailored ST
 - **Situation:** Traditional bridge scour assessments rely on empirical 1D formulas that assume bridge decks are either completely dry or subjected to isolated pier flow, ignoring the complex 3D hydrodynamic vortices that occur during deck submergence.
 - **Task:** Develop a more accurate physical modeling approach using computational fluid mechanics.
 - **Action:** In my M.Tech thesis, I constructed a 3D multi-phase Volume of Fluid (VOF) CFD model in OpenFOAM with Menter $k-\omega$ SST turbulence closure. This revealed the downward jet contraction and vortex shedding dynamics beneath the lower chord that empirical 1D formulas completely miss.
-- **Result:** Proved that flow acceleration beneath the deck increases bed shear stress by up to 3.8×, providing a validated scientific basis for optimizing foundation embedment and riprap protection.
+- **Result:** Quantified how flow constriction beneath the submerged deck accelerates local bed shear stress significantly above the critical threshold, providing a validated hydrodynamic basis for identifying vulnerable scour zones and optimizing protective riprap extents.
 
 ### Q11: Describe a scenario where a standard tool or model failed to produce satisfactory results. How did you innovate?
 - **Situation:** During our flood time-series forecasting, traditional linear ARMA models failed completely during the monsoon season because flash floods represent extreme, non-linear surges that violate Gaussian assumptions.

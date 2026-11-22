@@ -1,8 +1,8 @@
-# Role Analysis & Operational Competencies: Engineer (Civil)
+﻿# Role Analysis & Operational Competencies: Engineer (Civil)
 ## Shimizu Corporation India - Site Civil Engineering
 
-[![Role](https://img.shields.io/badge/Role-Engineer%20(Civil)-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/ROLE.md)
-[![Operational Focus](https://img.shields.io/badge/Focus-Site%20Execution%20%26%20QA--QC-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/03_planning-and-execution/site-execution.md)
+[![Role](https://img.shields.io/badge/Role-Engineer%20(Civil)-blue.svg)](./shimizu-corporation-india-engineer-civil/ROLE.md)
+[![Operational Focus](https://img.shields.io/badge/Focus-Site%20Execution%20%26%20QA--QC-orange.svg)](./shimizu-corporation-india-engineer-civil/03_planning-and-execution/site-execution.md)
 
 ---
 

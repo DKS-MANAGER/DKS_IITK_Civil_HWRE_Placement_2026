@@ -1,29 +1,18 @@
-# Official Regulatory Documentation & Design Guidelines
+# Official Documentation, Regulatory Standards & Software Manuals
 
-> **Scope:** Primary statutory documents, gazettes, and standards catalogues governing high-voltage transmission lines in India `[OFFICIAL]` `[STANDARD]`.
-
----
-
-## 1. Central Electricity Authority (CEA) Publications
-1. **CEA (Measures Relating to Safety and Electric Supply) Regulations, 2010 (as amended 2023):**
-   - Regulations 58 (Ground Clearance), 60 (Building Clearance), 61 (Road/Railway Crossings).
-   - [CEA Official Regulations Repository](https://cea.nic.in/regulations)
-2. **CEA Manual on Transmission Planning Criteria (2023 Revision):**
-   - Transmission reliability criteria, line loading limits, and corridor planning guidelines.
+> **Scope:** Authoritative engineering standard specifications and software manuals `[STANDARD]` `[OFFICIAL]`.
 
 ---
 
-## 2. Bureau of Indian Standards (BIS) Catalogues
-1. **BIS Standards Portal:** [standardsbis.bsbedge.com](https://standardsbis.bsbedge.com)
-   - IS 802 (Part 1/Sec 1 & 2): Structural steel in transmission towers.
-   - IS 5613 (Part 2 & 3): Overhead power line design and installation.
-   - IS 4091: Foundations for transmission towers and poles.
-   - IS 456: Plain and reinforced concrete.
-   - IS 800: General construction in steel.
+## 1. Indian Standard Codes of Practice
+- **IS 802 (Parts 1 to 3):** Use of Structural Steel in Overhead Transmission Line Towers.
+- **IS 5613 (Parts 1 to 3):** Code of Practice for Design of Overhead Power Lines.
+- **IS 4091: 1979:** Code of Practice for Design and Construction of Foundations for Transmission Line Towers.
+- **IS 456: 2000:** Plain and Reinforced Concrete - Code of Practice.
+- **IS 800: 2007:** General Construction in Steel - Code of Practice.
+- **IS 2911 (Parts 1 to 4):** Design and Construction of Pile Foundations.
 
----
-
-## 3. Central Transmission Utility (CTU) / POWERGRID Technical Specifications
-1. **POWERGRID Standard Technical Specifications for EHV Transmission Lines (400 kV & 765 kV):**
-   - Benchmark technical specifications used across Indian private and public transmission developers.
-   - [POWERGRID Tenders & Technical Specifications](https://www.powergrid.in)
+## 2. Regulatory & Industry Publications
+- **Central Electricity Authority (CEA):** Measures Relating to Safety and Electric Supply Regulations, 2010.
+- **Power Grid Corporation of India Limited (POWERGRID):** Technical Specifications for 400 kV and 765 kV Transmission Lines.
+- **Power Line Systems (PLS):** PLS-CADD and PLS-TOWER User Manuals and Technical Notes.

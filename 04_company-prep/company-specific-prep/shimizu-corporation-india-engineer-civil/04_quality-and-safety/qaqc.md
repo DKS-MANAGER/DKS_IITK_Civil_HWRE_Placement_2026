@@ -1,9 +1,9 @@
-# Technical Guide: Quality Assurance & Quality Control (QA/QC)
+﻿# Technical Guide: Quality Assurance & Quality Control (QA/QC)
 ## Project Quality Plan, ITPs, Hold Points, NCR Workflow & Root Cause Analysis
 
-[![Module](https://img.shields.io/badge/Module-QA%2FQC%20Systems-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/04_quality-and-safety/qaqc.md)
-[![Standards](https://img.shields.io/badge/Standards-ISO%209001%20%7C%20IS%20456-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-3%2C%205%2C%2013-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-QA%2FQC%20Systems-blue.svg)](./shimizu-corporation-india-engineer-civil/04_quality-and-safety/qaqc.md)
+[![Standards](https://img.shields.io/badge/Standards-ISO%209001%20%7C%20IS%20456-orange.svg)](./shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-3%2C%205%2C%2013-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 

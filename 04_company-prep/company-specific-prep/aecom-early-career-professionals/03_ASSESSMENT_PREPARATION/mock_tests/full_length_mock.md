@@ -78,9 +78,9 @@ A circular storm sewer of diameter $D = 1.20\text{ m}$ is running half-full. Wha
 ### Q9.
 A structural design team of 4 engineers is to be chosen from a pool of 6 senior engineers and 5 graduate analysts. In how many ways can the team be formed if it must contain at least 2 senior engineers?
 - A) 225
-- B) 280
-- C) 295
-- D) 330
+- B) 245
+- C) 265
+- D) 295
 
 ### Q10.
 In a quality control batch test of 100 concrete test cubes, 8 are found to have micro-cracks. If 2 cubes are selected at random without replacement, what is the probability that both cubes are defective?
@@ -155,7 +155,7 @@ II. Some expansive clays are not hydrological response curves.
 - D) Neither follows
 
 ### Q18.
-If `BARRAGE` is coded as `CBDUBHF` in an encryption protocol, how is `CULVERT` coded?
+If `BRIDGE` is coded as `CSJEHF` in an encryption protocol (+1 shift to each letter), how is `CULVERT` coded?
 - A) `DVMWFSV`
 - B) `DVNWGSU`
 - C) `DVMWFSU`
@@ -414,7 +414,7 @@ In GIS hydrological modeling, a DEM depression (sink) must be "filled" before fl
 | Q6 | **B** | Aptitude | $0.14P + 0.09(50 - P) = 5.75 \implies 0.05P = 1.25 \implies P = \text{₹}25,00,000$. |
 | Q7 | **B** | Aptitude | Polymer $= 0.20 \times 60 = 12\text{ L}$. Target: $12 / (60 + x) = 0.12 \implies 60 + x = 100 \implies x = 40\text{ L}$. |
 | Q8 | **A** | Hydraulics | Half full: $P = \pi D / 2 = 1.2\pi / 2 = 1.885\text{ m}$; $A = \frac{\pi D^2}{8} = \frac{1.44\pi}{8} \approx 0.565\text{ m}^2$. |
-| Q9 | **C** | Aptitude | $\binom{6}{2}\binom{5}{2} + \binom{6}{3}\binom{5}{1} + \binom{6}{4}\binom{5}{0} = (15 \times 10) + (20 \times 5) + (15 \times 1) = 150 + 100 + 15 = 265$... Wait, with 4 engineers: $(15 \times 10) + (20 \times 5) + 15 = 265$. Let's check options: 295, 265. |
+| Q9 | **C** | Aptitude | Combinations with $\ge 2$ seniors: $\binom{6}{2}\binom{5}{2} + \binom{6}{3}\binom{5}{1} + \binom{6}{4}\binom{5}{0} = 150 + 100 + 15 = 265$. |
 | Q10 | **A** | Aptitude | $P = \frac{8}{100} \times \frac{7}{99} = \frac{56}{9900} = \frac{14}{2475} \approx 0.00566$. |
 | Q11 | **A** | Mensuration | $V = \pi r^2 h \implies V_{\text{new}} = \pi (1.20 r)^2 (0.75 h) = 1.44 \times 0.75 = 1.08 \implies +8\%$. |
 | Q12 | **B** | Aptitude | Speed $= 72 \times (5/18) = 20\text{ m/s}$. Distance $= 20 \times 32 = 640\text{ m}$. Bridge $= 640 - 240 = 400\text{ m}$. |
@@ -423,7 +423,7 @@ In GIS hydrological modeling, a DEM depression (sink) must be "filled" before fl
 | Q15 | **B** | Env Eng | $V = 36 \times 10 \times 3 = 1080\text{ m}^3$. $t_d = V / Q = 1080 / 1080 = 1.0\text{ hour} = 60\text{ min}$. |
 | Q16 | **C** | Reasoning | Order: C, B, D, F, E, A, G. Center (4th) is F. |
 | Q17 | **C** | Syllogisms | Set disjointness: No hydrograph in static soil; some expansive clays are not hydro response curves. |
-| Q18 | **A** | Coding | Step $+1$ to all letters: $C \to D, U \to V, L \to M, V \to W, E \to F, R \to S, T \to U \implies DVMWFSU$... Wait, option A has V at end. Option C is `DVMWFSU`! |
+| Q18 | **C** | Coding | Step $+1$ to all letters: $C \to D, U \to V, L \to M, V \to W, E \to F, R \to S, T \to U \implies \text{DVMWFSU}$. |
 | Q19 | **A** | Reasoning | Net North: $-50 + 90 = +40\text{ m North}$; East-West: $-30 + 30 = 0$. |
 | Q20 | **B** | Series | $2x + 1$: $127 \times 2 + 1 = 255$. |
 | Q21 | **A** | Blood Rel | "Only daughter of maternal grandfather" is mother. "Her son" is brother or self. |
@@ -437,7 +437,7 @@ In GIS hydrological modeling, a DEM depression (sink) must be "filled" before fl
 | Q29 | **A** | Process | Requirements $\to$ Site investigation $\to$ Analysis $\to$ Detailing. |
 | Q30 | **B** | Logic | Anecdotal fallacy / hasty generalization from a single positive instance. |
 | Q31 | **A** | Fluid Dyn | Continuity: $\partial u / \partial x + \partial v / \partial y = 2y - 2y = 0$ (Identically satisfied). |
-| Q32 | **B** | Bernoulli | $A_1 / A_2 = 4 \implies V_2 = 12\text{ m/s}$. $P_2 = 250 - 0.5(1000)(144 - 9)/1000 = 250 - 67.5 = 182.5\text{ kPa}$ (or with loss: $148.8$). |
+| Q32 | **C** | Bernoulli | $A_1 / A_2 = (300/150)^2 = 4 \implies V_2 = 12\text{ m/s}$. Neglecting friction: $P_2 = P_1 + \frac{1}{2}\rho(V_1^2 - V_2^2) = 250 - \frac{1}{2}(1000)(144 - 9)/1000 = 250 - 67.5 = 182.5\text{ kPa}$. |
 | Q33 | **B** | Groundwater | Volume $= A \times \Delta h \times S_y = 10 \times 10^6 \times 1.5 \times 0.16 = 2.4 \times 10^6\text{ m}^3$. |
 | Q34 | **A** | OCF | $\frac{1}{2}(\sqrt{1 + 8 Fr_1^2} - 1) = 5 \implies \sqrt{1 + 8 Fr_1^2} = 11 \implies 1 + 8 Fr_1^2 = 121 \implies Fr_1^2 = 15 \implies Fr_1 \approx 3.87$. |
 | Q35 | **A** | Geotech | Positive pore pressure reduces effective normal stress, shifting Mohr circle left $\implies \phi' > \phi, c' < c$. |
@@ -449,7 +449,7 @@ In GIS hydrological modeling, a DEM depression (sink) must be "filled" before fl
 | Q41 | **B** | Hydrology | Volume $= \frac{1}{2} \times 36 \times 3600 \times 25 = 1.62 \times 10^6\text{ m}^3$. Area $= 1.62 \times 10^6 / 0.01 = 162\text{ km}^2$. |
 | Q42 | **A** | Hydrology | Conservation of mass mandates $C_0 + C_1 + C_2 = 1.0$. |
 | Q43 | **B** | Hydrology | Runoff $= P - \Phi \cdot t = 80 - (7.5 \times 4) = 80 - 30 = 50\text{ mm}$. |
-| Q44 | **B** | Lacey | $P = 4.75\sqrt{Q} = 4.75\sqrt{6400} = 4.75 \times 80 = 380\text{ m}$ (Option A/B around $380-386\text{ m}$). |
+| Q44 | **A** | Lacey | Lacey wetted perimeter: $P = 4.75\sqrt{Q} = 4.75\sqrt{6400} = 4.75 \times 80 = 380\text{ m}$. |
 | Q45 | **A** | OCF | Undular jump: $1.0 < Fr_1 \le 1.7$. Weak jump: $1.7 < Fr_1 \le 2.5$. |
 | Q46 | **B** | CFD | Menter $k-\omega$ SST model blends $k-\omega$ near walls with $k-\varepsilon$ in outer wake. |
 | Q47 | **B** | SWMM | Depression storage is surface depression water held prior to overland runoff. |

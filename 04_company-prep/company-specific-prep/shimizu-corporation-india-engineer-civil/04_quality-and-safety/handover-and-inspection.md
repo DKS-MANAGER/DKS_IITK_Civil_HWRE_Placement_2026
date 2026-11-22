@@ -1,9 +1,9 @@
-# Site Quality Inspection & Handover Documentation Systems
+ï»¿# Site Quality Inspection & Handover Documentation Systems
 ## Formal Work Inspection Requests (WIR), Defect Notice & Project Handover Dossier Index
 
-[![Document Type](https://img.shields.io/badge/System-QA%2FQC%20Handover-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/04_quality-and-safety/handover-and-inspection.md)
-[![Standards](https://img.shields.io/badge/Standards-ISO%209001%20%7C%20IS%20456-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-3%2C%205%2C%2013-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Document Type](https://img.shields.io/badge/System-QA%2FQC%20Handover-blue.svg)](./shimizu-corporation-india-engineer-civil/04_quality-and-safety/handover-and-inspection.md)
+[![Standards](https://img.shields.io/badge/Standards-ISO%209001%20%7C%20IS%20456-orange.svg)](./shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-3%2C%205%2C%2013-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -106,8 +106,8 @@ Upon physical completion of an industrial factory or plant package, Shimizu comp
 #### Volume 06: Compressive Strength Statistical Acceptance Dossier `[STANDARD]`
 - Chronological register of all concrete cube crushings (7-day and 28-day).
 - Group statistical evaluation of all 28-day results grouped into batches of 4 consecutive non-overlapping tests, validating:
-  1. Mean of 4 tests $\ge f_{ck} + 0.825\sigma$ (or $f_{ck} + 3$ N/mm²).
-  2. Individual test $\ge f_{ck} - 3$ N/mm².
+  1. Mean of 4 tests $\ge f_{ck} + 0.825\sigma$ (or $f_{ck} + 3$ N/mmï¿½).
+  2. Individual test $\ge f_{ck} - 3$ N/mmï¿½.
 - Standard deviation calculation proving quality control consistency.
 
 #### Volume 08: Non-Conformance & CAPA Audit Trail `[JD Resp 5]`

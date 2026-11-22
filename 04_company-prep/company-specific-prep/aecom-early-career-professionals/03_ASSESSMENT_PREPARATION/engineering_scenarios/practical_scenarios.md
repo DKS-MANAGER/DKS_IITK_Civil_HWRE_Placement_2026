@@ -17,7 +17,7 @@ This module provides **10 comprehensive real-world engineering scenarios**.
 
 ---
 
-### Scenario 1: Highway Cross-Drainage Box Culvert Hydraulic Sizing (IRC:SP:13)
+### Scenario 1: Culvert Hydraulic Rating & Cross-Drainage Box Sizing (IRC:SP:13 / FHWA HDS-5)
 
 #### 1. Client Context & Background
 AECOM has been awarded the detailed design consultancy for a 45 km, 6-lane access-controlled greenfield expressway package in Haryana. At Chainage km 28+450, the expressway alignment intersects a natural ephemeral seasonal drainage swale draining an upstream agricultural watershed of area $A = 4.2\text{ km}^2$.
@@ -107,7 +107,7 @@ Design an engineered rock riprap protection blanket around an existing circular 
 
 ---
 
-### Scenario 3: Urban Stormwater Attenuation Basin & SuDS Retrofit
+### Scenario 3: Drainage Impact Assessment (DIA) & Urban Stormwater Attenuation (CIRIA C753 / SuDS)
 
 #### 1. Client Context & Background
 A multi-national tech campus in Whitefield, Bengaluru, is expanding its built-up footprint by $40,000\text{ m}^2$, converting open grass fields into asphalt parking lots and multi-story office blocks. The local municipal corporation (BBMP) mandates a "zero-runoff-increase" policy: the peak 10-year post-development discharge into the municipal drain must not exceed pre-development peak flow.
@@ -302,7 +302,7 @@ A pharmaceutical and chemical processing zone in Gujarat generates $Q = 2,500\te
 
 ---
 
-### Scenario 9: 2D Hydrodynamic Flood Inundation Modeling & Risk Evacuation Zoning
+### Scenario 9: Flood Risk Assessment (FRA) & 2D Hydrodynamic Inundation Modeling
 
 #### 1. Context & Objective
 Following severe urban flooding in the Chennai coastal basin, AECOM is retained by the state disaster management authority to establish an operational, real-time 2D hydrodynamic flood forecasting model using HEC-RAS 2D.
@@ -329,7 +329,7 @@ Following severe urban flooding in the Chennai coastal basin, AECOM is retained 
 
 ---
 
-### Scenario 10: Transit-Oriented Development (TOD) Sustainable Drainage & Groundwater Recharge
+### Scenario 10: Stormwater Drainage Master Plan for Transit-Oriented Development (TOD / WSUD)
 
 #### 1. Context & Sustainable Legacies Mandate
 At a major transit interchange hub along the Delhi-Meerut Regional Rapid Transit System (RRTS), a 15-hectare multi-modal depot and commercial hub is being master-planned. The regional aquifer in this part of Western UP is critically over-exploited, with the static water table declining at $> 1.2\text{ m/year}$.

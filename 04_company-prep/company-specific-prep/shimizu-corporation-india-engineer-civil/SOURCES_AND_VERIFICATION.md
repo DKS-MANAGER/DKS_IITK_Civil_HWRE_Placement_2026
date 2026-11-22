@@ -1,8 +1,8 @@
-# Sources, Verification Registry & Citations
+﻿# Sources, Verification Registry & Citations
 ## Shimizu Corporation India - Engineer (Civil)
 
-[![Registry](https://img.shields.io/badge/Registry-Evidence%20Master-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
-[![Integrity](https://img.shields.io/badge/Integrity-Zero%20Fabrication-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
+[![Registry](https://img.shields.io/badge/Registry-Evidence%20Master-blue.svg)](./shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
+[![Integrity](https://img.shields.io/badge/Integrity-Zero%20Fabrication-green.svg)](./shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
 
 ---
 

@@ -1,8 +1,8 @@
-# Curated Courses & Video Lecture Series
+﻿# Curated Courses & Video Lecture Series
 ## Verified NPTEL, IIT Lecture Series & Technical Channels
 
-[![Courses](https://img.shields.io/badge/Courses-NPTEL%20%7C%20IIT%20Lectures-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/courses-and-videos.md)
-[![Status](https://img.shields.io/badge/Verification-Checked%20Online-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
+[![Courses](https://img.shields.io/badge/Courses-NPTEL%20%7C%20IIT%20Lectures-blue.svg)](./shimizu-corporation-india-engineer-civil/11_resources/courses-and-videos.md)
+[![Status](https://img.shields.io/badge/Verification-Checked%20Online-green.svg)](./shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
 
 ---
 

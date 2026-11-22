@@ -1,9 +1,9 @@
-# Technical Guide: Contracts, BOQ & Commercial Governance
+﻿# Technical Guide: Contracts, BOQ & Commercial Governance
 ## Client EPC Contract vs Subcontractor Agreements, Scope Boundaries & Billing
 
-[![Module](https://img.shields.io/badge/Module-Contracts%20%26%20BOQ-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contracts-and-boq.md)
-[![Standards](https://img.shields.io/badge/Standards-CPWD%20GCC%20%7C%20FIDIC-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/books.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-7-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Contracts%20%26%20BOQ-blue.svg)](./shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contracts-and-boq.md)
+[![Standards](https://img.shields.io/badge/Standards-CPWD%20GCC%20%7C%20FIDIC-orange.svg)](./shimizu-corporation-india-engineer-civil/11_resources/books.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-7-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 

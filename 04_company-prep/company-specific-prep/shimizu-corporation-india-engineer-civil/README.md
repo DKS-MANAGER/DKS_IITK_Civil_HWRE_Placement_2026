@@ -1,10 +1,10 @@
-# Shimizu Corporation India - Engineer (Civil) Preparation Hub
+ï»¿# Shimizu Corporation India - Engineer (Civil) Preparation Hub
 ## Placement Season 2026-27 | Comprehensive Site Engineering & Project Execution Guide
 
-[![Role](https://img.shields.io/badge/Role-Engineer%20(Civil)-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/ROLE.md)
-[![Company](https://img.shields.io/badge/Company-Shimizu%20Corporation%20India-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md)
-[![CTC](https://img.shields.io/badge/CTC-%E2%82%B98%2C90%2C700-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/PLACEMENT_FACTS.md)
-[![Verification](https://img.shields.io/badge/Verification-Evidence--Based-purple.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
+[![Role](https://img.shields.io/badge/Role-Engineer%20(Civil)-blue.svg)](./shimizu-corporation-india-engineer-civil/ROLE.md)
+[![Company](https://img.shields.io/badge/Company-Shimizu%20Corporation%20India-orange.svg)](./shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md)
+[![CTC](https://img.shields.io/badge/CTC-%E2%82%B98%2C90%2C700-green.svg)](./shimizu-corporation-india-engineer-civil/PLACEMENT_FACTS.md)
+[![Verification](https://img.shields.io/badge/Verification-Evidence--Based-purple.svg)](./shimizu-corporation-india-engineer-civil/SOURCES_AND_VERIFICATION.md)
 
 ---
 
@@ -61,7 +61,7 @@ The preparation module is organized into 11 dedicated functional subdirectories 
 
 ```text
 shimizu-corporation-india-engineer-civil/
-¦
+ï¿½
 +-- README.md                      # This master document
 +-- ROLE.md                        # Exhaustive breakdown of the 14 JD responsibilities
 +-- COMPANY_RESEARCH.md            # Verified Shimizu history, projects, values & tech
@@ -71,74 +71,74 @@ shimizu-corporation-india-engineer-civil/
 +-- READINESS_SCORECARD.md         # 13-competency readiness self-assessment rubric
 +-- SOURCES_AND_VERIFICATION.md    # Source links, verification tags & citations
 +-- UPGRADE_CHANGELOG.md           # Detailed record of all files and updates
-¦
+ï¿½
 +-- 01_company-and-role/           # Corporate footprint & JD traceability
-¦   +-- company-profile.md         # Corporate structure, Japanese Monozukuri & clients
-¦   +-- role-analysis.md           # Life of a Site Engineer, duties & authorities
-¦   +-- jd-to-preparation-matrix.md# Traceability mapping all 14 JD items
-¦
+ï¿½   +-- company-profile.md         # Corporate structure, Japanese Monozukuri & clients
+ï¿½   +-- role-analysis.md           # Life of a Site Engineer, duties & authorities
+ï¿½   +-- jd-to-preparation-matrix.md# Traceability mapping all 14 JD items
+ï¿½
 +-- 02_civil-technical/            # Core technical site engineering
-¦   +-- drawing-interpretation.md  # Architectural, structural, BBS & MEP clash detection
-¦   +-- concrete-and-rcc.md        # IS 456, mix design, batching, curing & pour cards
-¦   +-- geotechnical-and-foundations.md # Soils, compaction, dewatering & deep foundations
-¦   +-- industrial-civil-construction.md # Machine foundations, anchor bolts, super-flat floors
-¦   +-- quantity-estimation.md     # IS 1200 measurement, BOQ takeoff & calculations
-¦
+ï¿½   +-- drawing-interpretation.md  # Architectural, structural, BBS & MEP clash detection
+ï¿½   +-- concrete-and-rcc.md        # IS 456, mix design, batching, curing & pour cards
+ï¿½   +-- geotechnical-and-foundations.md # Soils, compaction, dewatering & deep foundations
+ï¿½   +-- industrial-civil-construction.md # Machine foundations, anchor bolts, super-flat floors
+ï¿½   +-- quantity-estimation.md     # IS 1200 measurement, BOQ takeoff & calculations
+ï¿½
 +-- 03_planning-and-execution/     # Scheduling and construction execution
-¦   +-- construction-planning.md   # WBS, CPM/PERT, critical path & float
-¦   +-- milestone-scheduling.md    # Look-ahead schedules, S-curves & delay recovery
-¦   +-- construction-sequencing.md # Factory construction sequencing from earthwork to handover
-¦   +-- site-execution.md          # Daily site supervision, subcontractor & plant coordination
-¦
+ï¿½   +-- construction-planning.md   # WBS, CPM/PERT, critical path & float
+ï¿½   +-- milestone-scheduling.md    # Look-ahead schedules, S-curves & delay recovery
+ï¿½   +-- construction-sequencing.md # Factory construction sequencing from earthwork to handover
+ï¿½   +-- site-execution.md          # Daily site supervision, subcontractor & plant coordination
+ï¿½
 +-- 04_quality-and-safety/         # Site QA/QC and Japanese safety standards
-¦   +-- qaqc.md                    # PQP, ITP, WIR, MIR, NCR workflow & root cause analysis
-¦   +-- inspection-and-testing.md  # Concrete, compaction, rebar & structural steel testing
-¦   +-- construction-safety.md     # Shimizu KYT, 5S, PTW, work at height & BOCW Act
-¦   +-- site-documentation.md      # Site order book, pour cards, MTCs & registers
-¦
+ï¿½   +-- qaqc.md                    # PQP, ITP, WIR, MIR, NCR workflow & root cause analysis
+ï¿½   +-- inspection-and-testing.md  # Concrete, compaction, rebar & structural steel testing
+ï¿½   +-- construction-safety.md     # Shimizu KYT, 5S, PTW, work at height & BOCW Act
+ï¿½   +-- site-documentation.md      # Site order book, pour cards, MTCs & registers
+ï¿½
 +-- 05_contracts-and-commercial/   # Commercial contracts and subcontractor governance
-¦   +-- contracts-and-boq.md       # Client EPC vs Subcontractor agreements & BOQ items
-¦   +-- contractor-management.md   # Contractor prequalification, labor deployment & dispute mgmt
-¦   +-- work-orders-and-negotiation.md # W.O. preparation, rates, retention & commercial tactics
-¦   +-- variations-and-claims.md   # Extra items, rate analysis (CPWD/FIDIC), EOT & LDs
-¦
+ï¿½   +-- contracts-and-boq.md       # Client EPC vs Subcontractor agreements & BOQ items
+ï¿½   +-- contractor-management.md   # Contractor prequalification, labor deployment & dispute mgmt
+ï¿½   +-- work-orders-and-negotiation.md # W.O. preparation, rates, retention & commercial tactics
+ï¿½   +-- variations-and-claims.md   # Extra items, rate analysis (CPWD/FIDIC), EOT & LDs
+ï¿½
 +-- 06_project-controls-and-mis/   # MIS, dashboards and communication
-¦   +-- project-reporting.md       # DPR, WPR, MPR structures & stakeholder updates
-¦   +-- progress-monitoring.md     # Planned vs actual, SPI/CPI, labor productivity tracking
-¦   +-- mis-and-dashboard.md       # Project controls dashboard & KPI tracking
-¦
+ï¿½   +-- project-reporting.md       # DPR, WPR, MPR structures & stakeholder updates
+ï¿½   +-- progress-monitoring.md     # Planned vs actual, SPI/CPI, labor productivity tracking
+ï¿½   +-- mis-and-dashboard.md       # Project controls dashboard & KPI tracking
+ï¿½
 +-- 07_assessments/                # Written technical test preparation
-¦   +-- technical-question-bank.md # 50+ solved MCQs mapped to JD responsibilities
-¦   +-- numerical-problems.md      # 15 step-by-step worked engineering calculations
-¦   +-- mock-test-01.md            # 60-min Mock Test 1 (Materials, RCC & Geotech)
-¦   +-- mock-test-02.md            # 60-min Mock Test 2 (Surveying, Scheduling & Commercials)
-¦   +-- mock-test-03.md            # 60-min Mock Test 3 (Industrial Sites, QA/QC & Scenarios)
-¦
+ï¿½   +-- technical-question-bank.md # 50+ solved MCQs mapped to JD responsibilities
+ï¿½   +-- numerical-problems.md      # 15 step-by-step worked engineering calculations
+ï¿½   +-- mock-test-01.md            # 60-min Mock Test 1 (Materials, RCC & Geotech)
+ï¿½   +-- mock-test-02.md            # 60-min Mock Test 2 (Surveying, Scheduling & Commercials)
+ï¿½   +-- mock-test-03.md            # 60-min Mock Test 3 (Industrial Sites, QA/QC & Scenarios)
+ï¿½
 +-- 08_interviews/                 # Interview preparation
-¦   +-- technical-interview.md     # 30 technical interview Q&As with structured responses
-¦   +-- scenario-based-interview.md# 8 complex site dilemma scenarios & standard solutions
-¦   +-- group-discussion.md        # 10 engineering GD topics, balanced views & scoring rubric
-¦   +-- hr-interview.md            # Behavioral questions tailored to IITK HWRE / VNIT profile
-¦
+ï¿½   +-- technical-interview.md     # 30 technical interview Q&As with structured responses
+ï¿½   +-- scenario-based-interview.md# 8 complex site dilemma scenarios & standard solutions
+ï¿½   +-- group-discussion.md        # 10 engineering GD topics, balanced views & scoring rubric
+ï¿½   +-- hr-interview.md            # Behavioral questions tailored to IITK HWRE / Tier-1 NIT profile
+ï¿½
 +-- 09_case-studies/               # Practical synthetic project case studies
-¦   +-- industrial-foundation.md   # Case 1: Stamping Press Foundation & Anchor Bolt Precision
-¦   +-- schedule-delay.md          # Case 2: Schedule Delay Recovery in Factory Construction
-¦   +-- qaqc-ncr.md                # Case 3: Major Concrete Honeycombing NCR & Remediation
-¦   +-- contractor-and-variation.md# Case 4: Subcontractor Variation Claim & Rate Analysis
-¦   +-- safety-jha.md              # Case 5: Job Hazard Analysis (JHA) for Deep Trench & Crane Lift
-¦   +-- project-mis.md             # Case 6: Site MIS Dashboard & Monthly Management Report
-¦
+ï¿½   +-- industrial-foundation.md   # Case 1: Stamping Press Foundation & Anchor Bolt Precision
+ï¿½   +-- schedule-delay.md          # Case 2: Schedule Delay Recovery in Factory Construction
+ï¿½   +-- qaqc-ncr.md                # Case 3: Major Concrete Honeycombing NCR & Remediation
+ï¿½   +-- contractor-and-variation.md# Case 4: Subcontractor Variation Claim & Rate Analysis
+ï¿½   +-- safety-jha.md              # Case 5: Job Hazard Analysis (JHA) for Deep Trench & Crane Lift
+ï¿½   +-- project-mis.md             # Case 6: Site MIS Dashboard & Monthly Management Report
+ï¿½
 +-- 10_candidate-fit/              # Candidate positioning and gap defense
-¦   +-- candidate-role-fit.md      # M.Tech HWRE IITK / B.Tech VNIT alignment with Shimizu
-¦   +-- transferable-skills.md     # Transferring hydraulics, numerical CFD & data skills to site
-¦   +-- gap-analysis.md            # Addressing site execution & contractor management gaps
-¦
+ï¿½   +-- candidate-role-fit.md      # M.Tech HWRE IITK / B.Tech Tier-1 NIT alignment with Shimizu
+ï¿½   +-- transferable-skills.md     # Transferring hydraulics, numerical CFD & data skills to site
+ï¿½   +-- gap-analysis.md            # Addressing site execution & contractor management gaps
+ï¿½
 +-- 11_resources/                  # Curated study resources & standards
-¦   +-- indian-standards.md        # Summary & clauses of IS 456, 800, 1200, 2720, 2974, etc.
-¦   +-- books.md                   # Textbooks by Punmia, Shetty, Rangwala & Peurifoy
-¦   +-- courses-and-videos.md      # NPTEL & IIT video lectures verified links
-¦   +-- software-resources.md      # MS Project, Primavera P6, AutoCAD & Excel guide
-¦
+ï¿½   +-- indian-standards.md        # Summary & clauses of IS 456, 800, 1200, 2720, 2974, etc.
+ï¿½   +-- books.md                   # Textbooks by Punmia, Shetty, Rangwala & Peurifoy
+ï¿½   +-- courses-and-videos.md      # NPTEL & IIT video lectures verified links
+ï¿½   +-- software-resources.md      # MS Project, Primavera P6, AutoCAD & Excel guide
+ï¿½
 +-- templates/                     # Field-ready engineering templates
     +-- daily-progress-report.md   # Standard site DPR template
     +-- inspection-checklist.md    # Pre-pour RCC, formwork, excavation & rebar checklists
@@ -170,7 +170,7 @@ Throughout this preparation repository, every factual assertion, standard, and r
 
 ## 5. Candidate Alignment & Positioning
 
-The prospective candidate holds an **M.Tech in Civil Engineering (Hydraulics and Water Resources Engineering) from IIT Kanpur** and a **B.Tech in Civil Engineering from VNIT Nagpur**, with technical research in numerical simulation (OpenFOAM / CFD / ParaView) of scour around hydraulic structures, bridge risk modeling, and hydrological data analysis.
+The prospective candidate holds an **M.Tech in Civil Engineering (Hydraulics and Water Resources Engineering) from IIT Kanpur** and a **B.Tech in Civil Engineering from Tier-1 NIT Nagpur**, with technical research in numerical simulation (OpenFOAM / CFD / ParaView) of scour around hydraulic structures, bridge risk modeling, and hydrological data analysis.
 
 **Transferable Strengths:**
 1. **Mathematical & Geometrical Precision:** Rigorous fluid/solid mechanics foundation directly translates to understanding soil mechanics, foundation stability, anchor-bolt tolerance verification, and precision leveling.
@@ -185,13 +185,13 @@ The prospective candidate holds an **M.Tech in Civil Engineering (Hydraulics and
 ## 6. How to Begin Preparation
 
 1. **Immediate Focus (Days 1-3):**
-   - Read [ROLE.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/ROLE.md) and [COMPANY_RESEARCH.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md).
-   - Review [jd-to-preparation-matrix.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md) to understand how every JD point will be evaluated.
+   - Read [ROLE.md](./shimizu-corporation-india-engineer-civil/ROLE.md) and [COMPANY_RESEARCH.md](./shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md).
+   - Review [jd-to-preparation-matrix.md](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md) to understand how every JD point will be evaluated.
 2. **Technical Mastery (Days 4-7):**
-   - Study Module 02 ([Drawing Interpretation](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/drawing-interpretation.md), [Concrete & RCC](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/concrete-and-rcc.md), and [Industrial Civil Construction](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/industrial-civil-construction.md)).
-   - Solve [numerical-problems.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/numerical-problems.md).
+   - Study Module 02 ([Drawing Interpretation](./shimizu-corporation-india-engineer-civil/02_civil-technical/drawing-interpretation.md), [Concrete & RCC](./shimizu-corporation-india-engineer-civil/02_civil-technical/concrete-and-rcc.md), and [Industrial Civil Construction](./shimizu-corporation-india-engineer-civil/02_civil-technical/industrial-civil-construction.md)).
+   - Solve [numerical-problems.md](./shimizu-corporation-india-engineer-civil/07_assessments/numerical-problems.md).
 3. **Execution & Commercials (Days 8-10):**
-   - Master Module 03 ([Planning](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/03_planning-and-execution/construction-planning.md)), Module 04 ([QA/QC & Safety](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/04_quality-and-safety/qaqc.md)), and Module 05 ([Contracts & Commercials](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contracts-and-boq.md)).
+   - Master Module 03 ([Planning](./shimizu-corporation-india-engineer-civil/03_planning-and-execution/construction-planning.md)), Module 04 ([QA/QC & Safety](./shimizu-corporation-india-engineer-civil/04_quality-and-safety/qaqc.md)), and Module 05 ([Contracts & Commercials](./shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contracts-and-boq.md)).
 4. **Mock Testing & Interview Rehearsal (Days 11-14):**
-   - Take [mock-test-01.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/mock-test-01.md) through [mock-test-03.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/mock-test-03.md).
-   - Rehearse the 8 scenario responses in [scenario-based-interview.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/scenario-based-interview.md) and candidate defense in [gap-analysis.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/10_candidate-fit/gap-analysis.md).
+   - Take [mock-test-01.md](./shimizu-corporation-india-engineer-civil/07_assessments/mock-test-01.md) through [mock-test-03.md](./shimizu-corporation-india-engineer-civil/07_assessments/mock-test-03.md).
+   - Rehearse the 8 scenario responses in [scenario-based-interview.md](./shimizu-corporation-india-engineer-civil/08_interviews/scenario-based-interview.md) and candidate defense in [gap-analysis.md](./shimizu-corporation-india-engineer-civil/10_candidate-fit/gap-analysis.md).

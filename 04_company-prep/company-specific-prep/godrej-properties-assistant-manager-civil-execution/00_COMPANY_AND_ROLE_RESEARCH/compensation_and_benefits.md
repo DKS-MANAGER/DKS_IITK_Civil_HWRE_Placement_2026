@@ -1,19 +1,22 @@
 # Compensation, Benefits & Financial Analysis
 ## Structural Breakdown of Rs. 18 LPA CTC Package for Assistant Manager (Civil Execution)
 
-> **Primary Sources:** Summersault 2027 Operations JD (Page 6) and placement_data.csv (Row 166).
+> **Primary Sources:** Summersault 2027 Operations JD (Page 6), IIT Kanpur Placement Proforma, and placement_data.csv (Row 166).
 
 ---
 
-## 1. Confirmed Compensation Parameters
+## 1. Confirmed Compensation Parameters vs Historical Records
 
-| Compensation Component | Stated Amount | Evidence Level | Notes |
+| Compensation Component | Stated Amount | Evidence Tag | Source Reference & Status |
 |---|---|---|---|
-| **Annual Fixed Cost-to-Company (CTC)** | **Rs. 18,00,000 (INR 18 Lacs)** | [PRIMARY-CONFIRMED] | Summersault 2027 JD (Page 6) & Placement Proforma |
-| **Joining Bonus** | **Rs. 3,00,000** | [HISTORICAL-CSV] | Payable after completion of 6 months of active service |
-| **Retention Bonus** | **Rs. 3,00,000** | [HISTORICAL-CSV] | Payable after completion of 24 months of active service |
-| **Total 2-Year Gross Compensation** | **Rs. 24,00,000 (avg Rs. 12 LPA equivalent + base)** | [CALCULATED] | Sum of fixed CTC over 2 years + Rs. 6L in bonuses |
-| **Internship Stipend (Distinct Track)** | **Rs. 25,000 / month** | [PRIMARY-CONFIRMED] | Summersault Intern Role (2 months duration); NOT full-time |
+| **Annual Fixed Cost-to-Company (CTC)** | **Rs. 18,00,000 (INR 18 Lacs)** | `[PROFORMA]` | Summersault 2027 JD (Page 6) & IITK Placement Proforma (Confirmed) |
+| **Joining Bonus** | **Rs. 3,00,000** | `[HISTORICAL CSV RECORD - UNCONFIRMED FOR 2026]` | `placement_data.csv` Row 166 (Payable after 6 months; historical data only) |
+| **Retention Bonus** | **Rs. 3,00,000** | `[HISTORICAL CSV RECORD - UNCONFIRMED FOR 2026]` | `placement_data.csv` Row 166 (Payable after 24 months; historical data only) |
+| **Base 2-Year CTC (Confirmed)** | **Rs. 36,00,000 (Rs. 18 LPA x 2)** | `[PROFORMA]` | Confirmed fixed CTC over 2 years (exclusive of unconfirmed bonuses) |
+| **Internship Stipend (Distinct Track)** | **Rs. 25,000 / month** | `[PRIMARY-CONFIRMED]` | Summersault Intern Role (2 months duration); NOT full-time |
+
+> **Audit Reconciliation Note:**
+> The confirmed recruitment package for Season 2026-27 is **Rs. 18,00,000 CTC per annum** `[PROFORMA]`. Historical bonuses (Rs. 3 Lakh joining + Rs. 3 Lakh retention) appear in historical placement records (`placement_data.csv`, Row 166) from previous recruitment cycles. They are NOT confirmed components of the current placement package and must remain strictly disentangled from the confirmed CTC.
 
 ---
 

@@ -1,9 +1,9 @@
-# Technical Guide: Construction Safety & Japanese Site Culture
+ï»¿# Technical Guide: Construction Safety & Japanese Site Culture
 ## Shimizu KYT, 5S Methodology, Permit-to-Work, Job Safety Analysis (JSA) & BOCW Act
 
-[![Module](https://img.shields.io/badge/Module-Construction%20Safety-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/04_quality-and-safety/construction-safety.md)
-[![Safety Philosophy](https://img.shields.io/badge/Culture-Anzen%20Dai%20Ichi%20%7C%20COHSMS-red.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-3-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Construction%20Safety-blue.svg)](./shimizu-corporation-india-engineer-civil/04_quality-and-safety/construction-safety.md)
+[![Safety Philosophy](https://img.shields.io/badge/Culture-Anzen%20Dai%20Ichi%20%7C%20COHSMS-red.svg)](./shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-3-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -89,7 +89,7 @@ A **Permit-to-Work (PTW)** is a mandatory written authorization for high-risk co
 |---|---|:---:|---|
 | 1. Crane Setup | Outrigger ground punch-through | Critical | Spreader timber mats under outriggers; soil compaction verification; level bubble check. |
 | 2. Rigging & Slings | Sling rupture; dropped load | Critical | Inspect slings for broken wires; SWL tagged; qualified rigger; shackle pins seized. |
-| 3. Lifting & Slewing | Load collision with adjacent plant structures | High | Barricade 360° slew radius; two synthetic rope taglines; radio communication on dedicated channel. |
+| 3. Lifting & Slewing | Load collision with adjacent plant structures | High | Barricade 360ï¿½ slew radius; two synthetic rope taglines; radio communication on dedicated channel. |
 | 4. Wind Gusts | Uncontrolled load swing (>30 km/h wind) | High | Anemometer monitoring; stop lifting if wind speed exceeds 10 m/s (36 km/h). |
 
 ---
@@ -134,6 +134,6 @@ The **Building and Other Construction Workers (Regulation of Employment and Cond
 - Mandatory appointment of certified Safety Officers for sites employing $>500$ workers.
 - Formation of a Joint Site Safety Committee with worker representation.
 - Free provision of certified PPE (IS 2925 helmets, IS 15298 safety boots, IS 3521 harnesses).
-- Clean drinking water, hygienic toilets (separate for men and women), washing facilities, and crèches where $>50$ female workers are employed.
+- Clean drinking water, hygienic toilets (separate for men and women), washing facilities, and crï¿½ches where $>50$ female workers are employed.
 - Mandatory incident reporting to the Regional Labour Commissioner within 12 hours for fatal accidents or injuries disabling workers for $>48$ hours.
 

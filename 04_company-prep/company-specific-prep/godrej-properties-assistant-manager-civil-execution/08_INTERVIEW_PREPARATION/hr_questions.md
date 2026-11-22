@@ -16,12 +16,12 @@ Total Questions: 25
 ---
 
 ### Q3. [Physical Resilience & Stamina] Construction execution frequently demands long working hours (10-12 hours/day), night shifts during major concrete pours, and weekend commitments. How will you cope with this demanding lifestyle?
-**Recommended HR Response:** I am fully prepared for this reality. During my B.Tech at VNIT Nagpur and M.Tech at IIT Kanpur, I routinely conducted 14-hour physical flume experiments and overnight computational simulations. I understand that concrete pouring in dense metropolitan centers must often occur at night due to municipal transit mixer restrictions. I maintain strong physical fitness and mental stamina, and I am energized by milestone achievements. I view these demanding cycles as an integral part of high-rise project execution.
+**Recommended HR Response:** I am fully prepared for this reality. During my B.Tech at a premier Tier-1 NIT and M.Tech at IIT Kanpur, I routinely conducted 14-hour physical flume experiments and overnight computational simulations. I understand that concrete pouring in dense metropolitan centers must often occur at night due to municipal transit mixer restrictions. I maintain strong physical fitness and mental stamina, and I am energized by milestone achievements. I view these demanding cycles as an integral part of high-rise project execution.
 **Underlying Candidate Signal:** Physical stamina, proven work ethic, and realistic understanding of site demands.
 ---
 
 ### Q4. [Academic Specialization Pivot] Your M.Tech specialization is in Hydraulics and Water Resources Engineering. Why are you transitioning into building construction execution instead of continuing in water resources or PhD research?
-**Recommended HR Response:** My foundational training is in Civil Engineering from VNIT Nagpur, which covered structural design, concrete technology, geotechnical engineering, and project management. My M.Tech at IIT Kanpur enhanced my analytical problem-solving, numerical modeling, and research ownership skills. However, my long-term career ambition has always been to lead large-scale physical infrastructure and real estate execution. Furthermore, high-rise buildings have critical water interfaces--such as deep basement dewatering, multi-tier stormwater drainage, rainwater harvesting, and multi-stage plumbing and pumping systems--where my hydraulics background provides unique engineering value.
+**Recommended HR Response:** My foundational training is in Civil Engineering from a premier National Institute of Technology (Tier-1 NIT), which covered structural design, concrete technology, geotechnical engineering, and project management. My M.Tech at IIT Kanpur enhanced my analytical problem-solving, numerical modeling, and research ownership skills. However, my long-term career ambition has always been to lead large-scale physical infrastructure and real estate execution. Furthermore, high-rise buildings have critical water interfaces--such as deep basement dewatering, multi-tier stormwater drainage, rainwater harvesting, and multi-stage plumbing and pumping systems--where my hydraulics background provides unique engineering value.
 **Underlying Candidate Signal:** Thoughtful, credible bridge from hydraulics research to physical building execution.
 ---
 
@@ -106,7 +106,7 @@ Total Questions: 25
 ---
 
 ### Q21. [Family Support & Stability] How will your family react to your relocation across different Indian cities and the demanding site schedule?
-**Recommended HR Response:** My family fully supports my career ambition to become a premier construction execution leader. Having already lived away from home during my undergraduate studies at VNIT Nagpur and postgraduate studies at IIT Kanpur, I am completely independent, self-reliant, and adaptable to new cities and demanding professional schedules.
+**Recommended HR Response:** My family fully supports my career ambition to become a premier construction execution leader. Having already lived away from home during my undergraduate studies at a premier Tier-1 NIT and postgraduate studies at IIT Kanpur, I am completely independent, self-reliant, and adaptable to new cities and demanding professional schedules.
 **Underlying Candidate Signal:** Unencumbered personal stability and full family backing.
 ---
 

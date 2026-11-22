@@ -1,8 +1,8 @@
-# Readiness Scorecard & Measurable Competency Rubric
+﻿# Readiness Scorecard & Measurable Competency Rubric
 ## Shimizu Corporation India - Engineer (Civil)
 
-[![Scorecard](https://img.shields.io/badge/Competency-13%20Pillars-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/READINESS_SCORECARD.md)
-[![Status](https://img.shields.io/badge/Readiness-Evaluated-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/READINESS_SCORECARD.md)
+[![Scorecard](https://img.shields.io/badge/Competency-13%20Pillars-blue.svg)](./shimizu-corporation-india-engineer-civil/READINESS_SCORECARD.md)
+[![Status](https://img.shields.io/badge/Readiness-Evaluated-orange.svg)](./shimizu-corporation-india-engineer-civil/READINESS_SCORECARD.md)
 
 ---
 
@@ -44,8 +44,8 @@ Each of the **13 core competency areas** below is evaluated on a **0 to 5 scale*
 
 To mark a competency as **"Cleared (Level 4 or 5)"**, the candidate must produce verified physical evidence:
 
-1. **Drawing Interpretation Gate:** Complete the sample equipment foundation quantity takeoff and BBS exercise in [09_case-studies/industrial-foundation.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/09_case-studies/industrial-foundation.md) without error.
-2. **Scheduling Gate:** Calculate the critical path, free float, and crashing cost slope in [07_assessments/numerical-problems.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/numerical-problems.md).
+1. **Drawing Interpretation Gate:** Complete the sample equipment foundation quantity takeoff and BBS exercise in [09_case-studies/industrial-foundation.md](./shimizu-corporation-india-engineer-civil/09_case-studies/industrial-foundation.md) without error.
+2. **Scheduling Gate:** Calculate the critical path, free float, and crashing cost slope in [07_assessments/numerical-problems.md](./shimizu-corporation-india-engineer-civil/07_assessments/numerical-problems.md).
 3. **Quality & Safety Gate:** Draft a mock Non-Conformance Report (NCR) for concrete honeycombing and formulate a 4-round KYT hazard prediction drill for heavy lifting.
 4. **Commercial Gate:** Calculate the rate analysis for M25 grade concrete including labor, materials, water, mixer machinery, contractor profit (15%), and GST.
-5. **Interview Gate:** Verbally articulate structured engineering answers (Facts -> Investigation -> Technical Action -> Coordination -> Prevention) for all 8 scenarios in [08_interviews/scenario-based-interview.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/scenario-based-interview.md).
+5. **Interview Gate:** Verbally articulate structured engineering answers (Facts -> Investigation -> Technical Action -> Coordination -> Prevention) for all 8 scenarios in [08_interviews/scenario-based-interview.md](./shimizu-corporation-india-engineer-civil/08_interviews/scenario-based-interview.md).

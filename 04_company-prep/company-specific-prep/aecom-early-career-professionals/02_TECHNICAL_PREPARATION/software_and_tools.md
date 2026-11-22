@@ -94,6 +94,21 @@ $$\frac{\partial \alpha}{\partial t} + \nabla \cdot (\alpha \mathbf{U}) + \nabla
   $$y^+ = \frac{u_\tau y}{\nu}, \quad u_\tau = \sqrt{\frac{\tau_w}{\rho}}$$
   - Low-Re mesh: First cell height sized to $y^+ \le 1$ to resolve the viscous sublayer without empirical wall functions.
 
+
+### 3.4 Comparative Matrix: OpenFOAM vs HEC-RAS vs EPA-SWMM
+
+A critical technical interview competency at AECOM is distinguishing between hydraulic modeling tools based on their governing physics, dimensional formulations, numerical discretization schemes, and appropriate consultancy application domains:
+
+| Technical Parameter | OpenFOAM (3D CFD) | HEC-RAS (1D / 2D Hydrodynamics) | EPA-SWMM (1D Dynamic Wave) |
+|---|---|---|---|
+| **Governing Equations** | 3D incompressible Reynolds-Averaged Navier-Stokes (RANS) & Continuity equations | 1D Energy / Momentum; 2D depth-averaged Shallow Water Equations (Saint-Venant equations) | 1D Saint-Venant equations (Dynamic Wave, Diffusive Wave, or Kinematic Wave) |
+| **Pressure Assumption** | **Non-hydrostatic:** Solves full 3D dynamic pressure field Poisson equation; captures vertical accelerations | **Hydrostatic:** Vertical accelerations neglected ($\\partial p / \\partial z = -\\rho g$); valid when $L_{\\text{wave}} \\gg H$ | **Hydrostatic:** Cross-sectional hydrostatic pressure; handles pipe surcharging via Preissmann slot or iterative head balance |
+| **Spatial Dimensionality** | Full 3-Dimensional $(x, y, z)$ | 1D cross-sectional reaches or 2D depth-averaged planform $(x, y)$ | 1D link-node network (1D conduits connected at junction nodes) |
+| **Turbulence Modeling** | Advanced closure models ($k-\\omega$ SST, Realizable $k-\\epsilon$, Large Eddy Simulation LES) resolving eddy viscosity | Depth-averaged parabolic or algebraic eddy viscosity; Smagorinsky turbulence model in 2D | Neglected or lumped into empirical Manning's $n$ friction factors |
+| **Numerical Method** | **Finite Volume Method (FVM)** on 3D unstructured polyhedral meshes; PIMPLE / PISO pressure-velocity coupling | 1D: Implicit 4-point Preissmann finite difference; 2D: Subgrid bathymetry Finite Volume Method | Iterative explicit / Picard link-node finite difference solution for continuity and momentum |
+| **Key Physical Strengths** | Resolves flow separation, 3D vortex shedding, vertical velocity jets, and localized scour beneath structures | Long-reach river routing, backwater profiles ($M_1, M_2$), regional floodplain inundation, bridge afflux | Complex looped pipe networks, storm sewer surcharging, retention basins, Low Impact Development (LID) controls |
+| **Computational Scale** | High computational cost: minutes to hours of physical time require parallel HPC cores | Low to moderate cost: multi-kilometer river basins simulated in minutes to hours on desktop workstation | Very fast: extensive city-wide networks simulated across multi-day storm events in seconds to minutes |
+| **Typical AECOM Consulting Use** | Complex hydraulic structures, spillway cavitation, bridge deck scour, drop shafts, pump intakes | Flood Risk Assessments (FRA), river training works, dam breach inundation, culvert/bridge rating curves | Urban Stormwater Drainage Master Plans, highway drainage networks, SuDS design, city stormwater compliance |
 ---
 
 ## 4. CAD, Civil 3D & Building Information Modeling (BIM)

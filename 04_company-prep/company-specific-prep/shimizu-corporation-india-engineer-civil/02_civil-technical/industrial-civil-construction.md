@@ -1,9 +1,9 @@
-# Technical Guide: Industrial Factory & Plant Civil Construction
+ï»¿# Technical Guide: Industrial Factory & Plant Civil Construction
 ## Machine Foundations, Anchor Bolt Precision, Super-Flat Floors & Trenches
 
-[![Module](https://img.shields.io/badge/Module-Industrial%20Civil%20Works-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/industrial-civil-construction.md)
-[![Standards](https://img.shields.io/badge/Standards-IS%202974%20%7C%20TR34%20FM2-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-4%20%26%2013-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Industrial%20Civil%20Works-blue.svg)](./shimizu-corporation-india-engineer-civil/02_civil-technical/industrial-civil-construction.md)
+[![Standards](https://img.shields.io/badge/Standards-IS%202974%20%7C%20TR34%20FM2-orange.svg)](./shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-4%20%26%2013-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -60,8 +60,8 @@ High-bay manufacturing and warehousing facilities demand super-flat floors to en
 
 ### Execution Process
 1. **Vapor Barrier:** 250-micron virgin LDPE film with 300 mm taped laps.
-2. **Reinforcement:** Welded wire mesh or macro-synthetic / hooked-end steel fibers ($25-40$ kg/m³).
+2. **Reinforcement:** Welded wire mesh or macro-synthetic / hooked-end steel fibers ($25-40$ kg/mï¿½).
 3. **Laser Screeding:** Automated laser-guided screed machines establishing level to within $\pm 2$ mm.
-4. **Dry-Shake Hardener:** Metallic / corundum synthetic aggregate hardener broadcast at $4.5-5.0$ kg/m² using mechanical spreaders.
+4. **Dry-Shake Hardener:** Metallic / corundum synthetic aggregate hardener broadcast at $4.5-5.0$ kg/mï¿½ using mechanical spreaders.
 5. **Power Trowelling:** Power floats with finish blades creating a mirror-dense, dust-proof surface.
 6. **Contraction Saw Cuts:** Induced joints sawn to $1/4$ slab depth within 18-24 hours of casting in $6 \times 6$ m bays.

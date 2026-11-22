@@ -251,105 +251,105 @@
 
 ### Q36. [Aptitude & Math] [Percentages] A cement supplier increases the price of 50kg OPC bags by 12% in January due to freight hikes, and then reduces it by 10% in February. If the initial price was Rs. 380 per bag, what is the final net price and net percentage change?
 **Correct Option:** `Rs. 383.04 (Net increase of 0.80%)`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Successive Percentage Change Formula: $\Delta\% = a + b + \frac{ab}{100}$
 **Detailed Solution:** Net percentage change = +12 - 10 + (12 * -10)/100 = 2 - 1.2 = +0.80%. Final price = 380 * (1 + 0.008) = 380 * 1.008 = Rs. 383.04.
 **Site Application:** Tracking monthly raw material cost escalations across supplier contracts.
 ---
 
 ### Q37. [Aptitude & Math] [General Aptitude] In a high-rise residential tower project with a total budget of Rs. 45 Crores, 62% is allocated to civil structural execution, 24% to MEP and finishing services, and the remainder to preliminary enabling works. What is the preliminary budget in INR?
 **Correct Option:** `Rs. 6.30 Crores (14%)`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Percentage Budget Allocation: Remainder = $100\% - \sum \text{allocated}\%$
 **Detailed Solution:** Preliminary percentage = 100% - 62% - 24% = 14%. Budget = 45 Cr * 0.14 = Rs. 6.30 Crores.
 **Site Application:** High-level capital expenditure tracking across project WBS work packages.
 ---
 
 ### Q38. [Aptitude & Math] [General Aptitude] A concrete supplier delivers 850 cu.m of RMC. During quality audit, 51 cu.m is rejected due to excessive transit delay and slump loss. What percentage of the poured volume was accepted?
 **Correct Option:** `94.0%`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Material Acceptance Ratio: Acceptance $\% = \frac{\text{Accepted Volume}}{\text{Total Volume}} \times 100\%$
 **Detailed Solution:** Accepted concrete = 850 - 51 = 799 cu.m. Acceptance rate = (799 / 850) * 100% = 94.0% (Rejection rate = 6.0%).
 **Site Application:** Monitoring ready-mix batch plant vendor quality acceptance KPIs.
 ---
 
 ### Q39. [Aptitude & Math] [Ratios & Proportions] Concrete mix proportions by dry weight for M20 are 1 : 1.5 : 3 (Cement : Sand : Coarse Aggregate). If 12 Metric Tonnes of sand are used, how many MT of cement and coarse aggregate are required?
 **Correct Option:** `8 MT Cement and 24 MT Aggregate`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Proportional Multiplier Method for Concrete Batches
 **Detailed Solution:** Let ratio multiplier be x. Sand = 1.5x = 12 MT -> x = 8 MT. Cement = 1x = 8 MT. Coarse Aggregate = 3x = 24 MT.
 **Site Application:** Batching plant dry material proportioning audit.
 ---
 
 ### Q40. [Aptitude & Math] [General Aptitude] The ratio of masons to helpers on a blockwork package is 2 : 5. If the site currently deploys 42 total workers in this gang, how many are skilled masons?
 **Correct Option:** `12 masons`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Ratio Decomposition: Part Value = $\frac{\text{Total}}{\sum \text{Ratio Components}}$
 **Detailed Solution:** Total parts = 2 + 5 = 7. Value of one part = 42 / 7 = 6. Masons = 2 * 6 = 12 masons (Helpers = 5 * 6 = 30).
 **Site Application:** Verifying subcontractor trade labor gang composition for optimal productivity.
 ---
 
 ### Q41. [Aptitude & Math] [General Aptitude] Three contractors A, B, and C share an earthwork package of 120,000 cu.m in the ratio 3 : 4 : 5. If contractor B charges Rs. 140 per cu.m, what is Contractor B's total contract value?
 **Correct Option:** `Rs. 56,00,000 (Rs. 56 Lakhs)`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Pro-rata Contract Volume Apportionment
 **Detailed Solution:** Total parts = 3 + 4 + 5 = 12. Contractor B's volume = (4 / 12) * 120,000 = 40,000 cu.m. Contract value = 40,000 * Rs. 140 = Rs. 56,00,000.
 **Site Application:** Multi-package procurement volume allocation.
 ---
 
 ### Q42. [Aptitude & Math] [Averages] A contractor's daily formwork shuttering output over 6 consecutive days was 140, 155, 160, 135, 170, and 180 sq.m. What target must be achieved on Day 7 to attain a 7-day average of 160 sq.m/day?
 **Correct Option:** `180 sq.m`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Arithmetic Mean & Target Sum Formulation
 **Detailed Solution:** Required 7-day total = 7 * 160 = 1120 sq.m. Sum of first 6 days = 140 + 155 + 160 + 135 + 170 + 180 = 940 sq.m. Day 7 required = 1120 - 940 = 180 sq.m.
 **Site Application:** Look-ahead task tracking to hit weekly milestone commitments.
 ---
 
 ### Q43. [Aptitude & Math] [General Aptitude] The average 28-day compressive strength of 5 concrete cube batches was 38.4 MPa. When a 6th batch result is included, the average drops to 37.5 MPa. What was the compressive strength of the 6th batch?
 **Correct Option:** `33.0 MPa`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Weighted Mean & Cumulative Sum Balance
 **Detailed Solution:** Sum of first 5 batches = 5 * 38.4 = 192.0 MPa. Sum of 6 batches = 6 * 37.5 = 225.0 MPa. 6th batch strength = 225.0 - 192.0 = 33.0 MPa.
 **Site Application:** Statistical cube strength forensics.
 ---
 
 ### Q44. [Aptitude & Math] [General Aptitude] A site employs 20 unskilled helpers at an average wage of Rs. 600/day and 10 skilled masons at an average wage of Rs. 950/day. What is the weighted average daily wage across all 30 workers?
 **Correct Option:** `Rs. 716.67 / day`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Weighted Average Wage: $\bar{w} = \frac{\sum w_i N_i}{\sum N_i}$
 **Detailed Solution:** Total wage = (20 * 600) + (10 * 950) = 12,000 + 9,500 = Rs. 21,500. Weighted average = 21,500 / 30 = Rs. 716.67/day.
 **Site Application:** Labor rate analysis for departmentally executed extra items.
 ---
 
 ### Q45. [Aptitude & Math] [Profit, Loss & Cost] A contractor bids for a civil package with an estimated direct cost of Rs. 1.20 Crores. If the contract is awarded at Rs. 1.44 Crores, what is the contractor's percentage markup on direct cost?
 **Correct Option:** `20.0%`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Commercial Markup vs Profit Margin Principles
 **Detailed Solution:** Markup = (1.44 - 1.20) / 1.20 * 100% = 0.24 / 1.20 * 100% = 20.0% (Note: Profit margin on contract value is 0.24 / 1.44 = 16.67%).
 **Site Application:** Commercial tender analysis and contractor margin evaluation.
 ---
 
 ### Q46. [Aptitude & Math] [General Aptitude] Due to a delay in slab casting, a contractor incurs an equipment idling cost of Rs. 45,000/day for 8 days. If the developer negotiates a 25% settlement discount on the idling claim, what amount is certified?
 **Correct Option:** `Rs. 2,70,000`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Contractual Delay Damage Negotiation & Discount Settlement
 **Detailed Solution:** Gross claim = 8 * 45,000 = Rs. 3,60,000. Certified amount after 25% discount = 3,60,000 * 0.75 = Rs. 2,70,000.
 **Site Application:** Commercial dispute negotiation and delay claim settlement.
 ---
 
 ### Q47. [Aptitude & Math] [General Aptitude] A bulk purchase order of 200 MT of Fe 500D rebar is placed at Rs. 68,000/MT. If a prompt cash payment discount of 2.5% is availed, what is the total cash saving?
 **Correct Option:** `Rs. 3,40,000`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Cash Discount & Bulk Procurement Commercial Terms
 **Detailed Solution:** Total PO value = 200 * 68,000 = Rs. 1.36 Cr. Cash discount = 1,36,00,000 * 0.025 = Rs. 3,40,000.
 **Site Application:** Central procurement cash-flow savings.
 ---
 
 ### Q48. [Aptitude & Math] [Time & Work] Gang A can complete shuttering a high-rise floor plate in 8 days. Gang B can complete the same floor in 12 days. If both gangs work simultaneously on opposite wings of the floor plate, how many days will they take?
 **Correct Option:** `4.8 days`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Work-Rate Aggregation: Combined Rate = $\sum \frac{1}{T_i}$
 **Detailed Solution:** Rate of Gang A = 1/8 floor/day. Rate of Gang B = 1/12 floor/day. Combined rate = 1/8 + 1/12 = (3 + 2)/24 = 5/24 floor/day. Days required = 24 / 5 = 4.8 days.
 **Site Application:** Crash schedule resource allocation across large floor plates.
 ---
 
 ### Q49. [Aptitude & Math] [General Aptitude] 15 masons can lay 900 sq.m of AAC blockwork in 6 days working 8 hours/day. How many masons are required to lay 1200 sq.m in 4 days working 10 hours/day?
 **Correct Option:** `24 masons`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Work-Manpower-Hour Equivalence: $\frac{M_1 D_1 H_1}{W_1} = \frac{M_2 D_2 H_2}{W_2}$
 **Detailed Solution:** Formula: (M1 * D1 * H1) / W1 = (M2 * D2 * H2) / W2. (15 * 6 * 8) / 900 = (M2 * 4 * 10) / 1200. 720 / 900 = 40*M2 / 1200 -> 0.8 = M2 / 30 -> M2 = 24 masons.
 **Site Application:** Subcontractor labor mobilization planning to recover schedule delays.
 ---
 
 ### Q50. [Aptitude & Math] [General Aptitude] A concrete pump can cast a 240 cu.m slab in 6 hours. When an auxiliary booster pump is connected, the combined system finishes in 4 hours. How long would the auxiliary pump take working alone?
 **Correct Option:** `12 hours`
-**Standard / Principle:** IS 456:2000
+**Standard / Principle:** Reciprocal Work Rate Analysis for Equipment Systems
 **Detailed Solution:** 1/4 = 1/6 + 1/T_aux -> 1/T_aux = 1/4 - 1/6 = (3 - 2)/12 = 1/12. Therefore, auxiliary pump takes 12 hours alone (rate = 20 cu.m/hr).
 **Site Application:** Equipment redundancy and productivity analysis.
 ---

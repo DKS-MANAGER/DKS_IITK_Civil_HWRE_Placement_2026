@@ -1,9 +1,9 @@
-# Case Study 6: Integrated Site MIS Dashboard & Monthly Management Report
+ï»¿# Case Study 6: Integrated Site MIS Dashboard & Monthly Management Report
 ## Synthetic Project Dataset, Performance S-Curve, Productivity & Executive Briefing
 
-[![Case Study](https://img.shields.io/badge/Case%20Study-06-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/09_case-studies/project-mis.md)
-[![Focus](https://img.shields.io/badge/Focus-MIS%20Dashboard%20%7C%20Analytics-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/mis-and-dashboard.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%2C%209%2C%2012-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Case Study](https://img.shields.io/badge/Case%20Study-06-blue.svg)](./shimizu-corporation-india-engineer-civil/09_case-studies/project-mis.md)
+[![Focus](https://img.shields.io/badge/Focus-MIS%20Dashboard%20%7C%20Analytics-orange.svg)](./shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/mis-and-dashboard.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%2C%209%2C%2012-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -18,7 +18,7 @@
 | **Financial** | Cumulative Actual Cost ($AC$) | ?15.50 Cr | ?14.10 Cr | +$0.52 Cr (Cost Savings) |
 | **Schedule Index**| Schedule Performance Index ($SPI$) | 1.00 | **0.943** | Behind Schedule |
 | **Cost Index** | Cost Performance Index ($CPI$) | 1.00 | **1.037** | Under Budget |
-| **Concrete** | Cumulative Concrete Poured (RCC) | 2,800 m³ | 2,640 m³ | -160 m³ |
+| **Concrete** | Cumulative Concrete Poured (RCC) | 2,800 mï¿½ | 2,640 mï¿½ | -160 mï¿½ |
 | **Steel** | Cumulative Rebar Tied (TMT) | 320 MT | 308 MT | -12 MT |
 | **Manpower** | Peak Daily Labor Deployment | 160 Men | 135 Men | -25 Men (Shortage) |
 | **Safety** | Man-Hours Worked without LTI | 220,000 hrs | 248,500 hrs | **Zero LTI Achieved** |

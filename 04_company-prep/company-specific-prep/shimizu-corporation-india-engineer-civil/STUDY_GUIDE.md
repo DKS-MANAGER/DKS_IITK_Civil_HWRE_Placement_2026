@@ -1,8 +1,8 @@
-# Study Guide & Preparation Roadmaps
+ï»¿# Study Guide & Preparation Roadmaps
 ## Structured 7-Day, 14-Day & 30-Day Mastery Schedules
 
-[![Guide](https://img.shields.io/badge/Roadmap-7--14--30%20Days-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/STUDY_GUIDE.md)
-[![Tracking](https://img.shields.io/badge/Readiness-Scorecard%20Driven-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/READINESS_SCORECARD.md)
+[![Guide](https://img.shields.io/badge/Roadmap-7--14--30%20Days-blue.svg)](./shimizu-corporation-india-engineer-civil/STUDY_GUIDE.md)
+[![Tracking](https://img.shields.io/badge/Readiness-Scorecard%20Driven-green.svg)](./shimizu-corporation-india-engineer-civil/READINESS_SCORECARD.md)
 
 ---
 
@@ -30,27 +30,27 @@ Preparation for **Shimizu Corporation India - Engineer (Civil)** must balance th
 Designed for candidates with 1 week before the written test and interviews:
 
 * **Day 1: Role, Company & Drawing Interpretation**
-  - Read [ROLE.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/ROLE.md) and [COMPANY_RESEARCH.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md).
-  - Study [02_civil-technical/drawing-interpretation.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/drawing-interpretation.md).
+  - Read [ROLE.md](./shimizu-corporation-india-engineer-civil/ROLE.md) and [COMPANY_RESEARCH.md](./shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md).
+  - Study [02_civil-technical/drawing-interpretation.md](./shimizu-corporation-india-engineer-civil/02_civil-technical/drawing-interpretation.md).
   - Practice Bar Bending Schedule (BBS) calculations and RFI drafting.
 * **Day 2: Concrete Technology & RCC Site Execution**
-  - Study [02_civil-technical/concrete-and-rcc.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/concrete-and-rcc.md).
+  - Study [02_civil-technical/concrete-and-rcc.md](./shimizu-corporation-india-engineer-civil/02_civil-technical/concrete-and-rcc.md).
   - Review IS 456 clauses: cover, development length ($L_d$), lap lengths, cube acceptance criteria (Table 11), cold joints, and honeycombing repairs.
 * **Day 3: Industrial Plant Civil Works & Foundations**
-  - Study [02_civil-technical/industrial-civil-construction.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/industrial-civil-construction.md).
+  - Study [02_civil-technical/industrial-civil-construction.md](./shimizu-corporation-india-engineer-civil/02_civil-technical/industrial-civil-construction.md).
   - Learn machine foundation principles (IS 2974), anchor bolt tolerances, and TR34 industrial floor hardeners.
 * **Day 4: Planning, Scheduling & Progress Monitoring**
-  - Study [03_planning-and-execution/construction-planning.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/03_planning-and-execution/construction-planning.md) and [milestone-scheduling.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/03_planning-and-execution/milestone-scheduling.md).
+  - Study [03_planning-and-execution/construction-planning.md](./shimizu-corporation-india-engineer-civil/03_planning-and-execution/construction-planning.md) and [milestone-scheduling.md](./shimizu-corporation-india-engineer-civil/03_planning-and-execution/milestone-scheduling.md).
   - Calculate CPM critical paths, total float, and 3-week look-ahead delay recovery.
 * **Day 5: QA/QC, Safety & Japanese Site Culture**
-  - Study [04_quality-and-safety/qaqc.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/04_quality-and-safety/qaqc.md) and [construction-safety.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/04_quality-and-safety/construction-safety.md).
+  - Study [04_quality-and-safety/qaqc.md](./shimizu-corporation-india-engineer-civil/04_quality-and-safety/qaqc.md) and [construction-safety.md](./shimizu-corporation-india-engineer-civil/04_quality-and-safety/construction-safety.md).
   - Master Shimizu KYT (Hazard Prediction), 5S, Permit-to-Work (PTW) rules, and NCR drafting.
 * **Day 6: Contracts, Commercials & Subcontractor Management**
-  - Study [05_contracts-and-commercial/contracts-and-boq.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contracts-and-boq.md) and [variations-and-claims.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/variations-and-claims.md).
+  - Study [05_contracts-and-commercial/contracts-and-boq.md](./shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contracts-and-boq.md) and [variations-and-claims.md](./shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/variations-and-claims.md).
   - Solve extra item rate analysis and RA bill measurement checks.
 * **Day 7: Full Mock Tests & Interview Rehearsal**
-  - Take [07_assessments/mock-test-01.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/mock-test-01.md) and [mock-test-02.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/mock-test-02.md).
-  - Rehearse the 8 critical scenarios in [08_interviews/scenario-based-interview.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/scenario-based-interview.md) and candidate gap defense in [10_candidate-fit/gap-analysis.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/10_candidate-fit/gap-analysis.md).
+  - Take [07_assessments/mock-test-01.md](./shimizu-corporation-india-engineer-civil/07_assessments/mock-test-01.md) and [mock-test-02.md](./shimizu-corporation-india-engineer-civil/07_assessments/mock-test-02.md).
+  - Rehearse the 8 critical scenarios in [08_interviews/scenario-based-interview.md](./shimizu-corporation-india-engineer-civil/08_interviews/scenario-based-interview.md) and candidate gap defense in [10_candidate-fit/gap-analysis.md](./shimizu-corporation-india-engineer-civil/10_candidate-fit/gap-analysis.md).
 
 ---
 
@@ -58,13 +58,13 @@ Designed for candidates with 1 week before the written test and interviews:
 
 | Days | Theme | Core Modules & Deliverables | Daily Commitment |
 |---|---|---|:---:|
-| **Days 1-2** | Corporate & JD Mapping | [ROLE.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/ROLE.md), [COMPANY_RESEARCH.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md), [jd-to-preparation-matrix.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md) | 3 Hours |
-| **Days 3-4** | Civil Technical Deep Dive | [drawing-interpretation.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/drawing-interpretation.md), [concrete-and-rcc.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/concrete-and-rcc.md), IS 456 clauses | 4 Hours |
-| **Days 5-6** | Geotechnical & Industrial Works | [geotechnical-and-foundations.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/geotechnical-and-foundations.md), [industrial-civil-construction.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/industrial-civil-construction.md) | 4 Hours |
-| **Days 7-8** | Planning, CPM & Sequencing | [construction-planning.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/03_planning-and-execution/construction-planning.md), [milestone-scheduling.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/03_planning-and-execution/milestone-scheduling.md), [construction-sequencing.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/03_planning-and-execution/construction-sequencing.md) | 4 Hours |
-| **Days 9-10** | QA/QC, Safety & MIS Reporting | [qaqc.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/04_quality-and-safety/qaqc.md), [construction-safety.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/04_quality-and-safety/construction-safety.md), [project-reporting.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/project-reporting.md) | 4 Hours |
-| **Days 11-12**| Contracts, Commercials & Cases | [contracts-and-boq.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contracts-and-boq.md), Case Studies 1 through 6 | 4 Hours |
-| **Days 13-14**| Assessments, GD & Interviews | Mock Tests 1, 2, 3; [technical-interview.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/technical-interview.md), [hr-interview.md](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/hr-interview.md) | 5 Hours |
+| **Days 1-2** | Corporate & JD Mapping | [ROLE.md](./shimizu-corporation-india-engineer-civil/ROLE.md), [COMPANY_RESEARCH.md](./shimizu-corporation-india-engineer-civil/COMPANY_RESEARCH.md), [jd-to-preparation-matrix.md](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md) | 3 Hours |
+| **Days 3-4** | Civil Technical Deep Dive | [drawing-interpretation.md](./shimizu-corporation-india-engineer-civil/02_civil-technical/drawing-interpretation.md), [concrete-and-rcc.md](./shimizu-corporation-india-engineer-civil/02_civil-technical/concrete-and-rcc.md), IS 456 clauses | 4 Hours |
+| **Days 5-6** | Geotechnical & Industrial Works | [geotechnical-and-foundations.md](./shimizu-corporation-india-engineer-civil/02_civil-technical/geotechnical-and-foundations.md), [industrial-civil-construction.md](./shimizu-corporation-india-engineer-civil/02_civil-technical/industrial-civil-construction.md) | 4 Hours |
+| **Days 7-8** | Planning, CPM & Sequencing | [construction-planning.md](./shimizu-corporation-india-engineer-civil/03_planning-and-execution/construction-planning.md), [milestone-scheduling.md](./shimizu-corporation-india-engineer-civil/03_planning-and-execution/milestone-scheduling.md), [construction-sequencing.md](./shimizu-corporation-india-engineer-civil/03_planning-and-execution/construction-sequencing.md) | 4 Hours |
+| **Days 9-10** | QA/QC, Safety & MIS Reporting | [qaqc.md](./shimizu-corporation-india-engineer-civil/04_quality-and-safety/qaqc.md), [construction-safety.md](./shimizu-corporation-india-engineer-civil/04_quality-and-safety/construction-safety.md), [project-reporting.md](./shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/project-reporting.md) | 4 Hours |
+| **Days 11-12**| Contracts, Commercials & Cases | [contracts-and-boq.md](./shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contracts-and-boq.md), Case Studies 1 through 6 | 4 Hours |
+| **Days 13-14**| Assessments, GD & Interviews | Mock Tests 1, 2, 3; [technical-interview.md](./shimizu-corporation-india-engineer-civil/08_interviews/technical-interview.md), [hr-interview.md](./shimizu-corporation-india-engineer-civil/08_interviews/hr-interview.md) | 5 Hours |
 
 ---
 
@@ -108,8 +108,8 @@ Designed for candidates with 1 week before the written test and interviews:
 ### Concrete & Reinforced Concrete (IS 456:2000)
 - **Target Mean Compressive Strength:** $f_{target} = f_{ck} + 1.65 \times \sigma$
   *(Standard deviation $\sigma = 3.5$ for M10-M15; $4.0$ for M20-M25; $5.0$ for M30-M60).*
-- **Modulus of Elasticity of Concrete:** $E_c = 5000\sqrt{f_{ck}}$ N/mm².
-- **Tensile Flexural Strength (Modulus of Rupture):** $f_{cr} = 0.7\sqrt{f_{ck}}$ N/mm².
+- **Modulus of Elasticity of Concrete:** $E_c = 5000\sqrt{f_{ck}}$ N/mmï¿½.
+- **Tensile Flexural Strength (Modulus of Rupture):** $f_{cr} = 0.7\sqrt{f_{ck}}$ N/mmï¿½.
 - **Development Length:** $L_d = \frac{\phi \cdot \sigma_s}{4 \cdot \tau_{bd}}$
   *(where $\sigma_s = 0.87 f_y$; for deformed bars in tension, increase $\tau_{bd}$ by 60%; in compression, increase by 25%).*
 - **Minimum Tension Reinforcement in Beams:** $\frac{A_s}{b \cdot d} \ge \frac{0.85}{f_y}$.
@@ -126,7 +126,7 @@ Designed for candidates with 1 week before the written test and interviews:
 ### Hydraulics & Industrial Drainage
 - **Manning Gravity Flow Equation:** $Q = \frac{1}{n} A R^{2/3} S^{1/2}$ ($A$ = cross-sectional flow area, $R = A/P$ hydraulic radius, $S$ = longitudinal hydraulic bed slope, $n$ = Manning roughness coefficient).
 - **Full-Flow Circular Pipe Hydraulics:** $A = \frac{\pi D^2}{4}$, $P = \pi D$, $R = \frac{D}{4}$.
-- **Rational Runoff Method for Stormwater:** $Q = \frac{C \cdot I \cdot A}{360}$ ($Q$ in m³/s, $C$ runoff coefficient, $I$ rainfall intensity in mm/hr, $A$ catchment area in hectares).
+- **Rational Runoff Method for Stormwater:** $Q = \frac{C \cdot I \cdot A}{360}$ ($Q$ in mï¿½/s, $C$ runoff coefficient, $I$ rainfall intensity in mm/hr, $A$ catchment area in hectares).
 
 ### Dynamic Machine Foundation Engineering (IS 2974)
 - **Natural Circular Frequency:** $\omega_n = \sqrt{\frac{K_z}{M_{total}}}$ rad/s.
@@ -148,7 +148,7 @@ Designed for candidates with 1 week before the written test and interviews:
 - [ ] **Calibration Status:** Batching plant load cells, total stations, auto levels, cube compression machines, and curing tanks have active third-party calibration certificates within validity.
 - [ ] **Joint Pre-Pour Sign-off:** Shuttering dimensions, centerline offsets, rebar layout, cover blocks, MEP sleeves, and anchor bolt coordinates joint-checked and signed on Pour Card.
 - [ ] **Fresh Concrete Quality:** Slump tested at point of discharge ($125 \pm 25$ mm for pumped mix); concrete temperature $\le 32^\circ$C recorded.
-- [ ] **Sampling Protocol:** Concrete test cubes sampled per IS 456 frequency (minimum 1 set of 6 cubes for 1-5 m³, 2 sets for 6-15 m³, 3 sets for 16-30 m³, 4 sets for 31-50 m³, plus 1 set per additional 50 m³).
+- [ ] **Sampling Protocol:** Concrete test cubes sampled per IS 456 frequency (minimum 1 set of 6 cubes for 1-5 mï¿½, 2 sets for 6-15 mï¿½, 3 sets for 16-30 mï¿½, 4 sets for 31-50 mï¿½, plus 1 set per additional 50 mï¿½).
 - [ ] **Curing Verification:** Continuous wet burlap curing maintained for minimum 7 days (OPC) or 10 days (blended cement/mineral admixtures). Curing register signed daily.
 - [ ] **NCR Quarantine:** Defective or non-conforming elements flagged, physically cordoned with caution tape, logged in NCR Register within 24 hours, and root-cause investigated.
 

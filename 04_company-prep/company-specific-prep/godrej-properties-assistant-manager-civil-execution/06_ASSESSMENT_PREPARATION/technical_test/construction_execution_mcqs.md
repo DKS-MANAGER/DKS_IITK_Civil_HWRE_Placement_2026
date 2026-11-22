@@ -261,7 +261,7 @@ Total Questions: 50
 
 ### Q18. What is the standard execution requirement for material used to pack the deflection gap between masonry and beam soffit?
 - [ ] Rich cement mortar
-- [ ] Compressible PU foam
+- [ ] Compressible polyurethane (PU) foam or rockwool
 - [ ] Solid concrete bricks
 - [ ] Timber wedges
 

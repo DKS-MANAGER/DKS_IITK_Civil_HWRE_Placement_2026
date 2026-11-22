@@ -1,16 +1,16 @@
-# Technical Guide: Concrete Technology & RCC Site Execution
+ï»¿# Technical Guide: Concrete Technology & RCC Site Execution
 ## Mix Design, Batching, Placement, Curing, IS 456 Acceptance & Pour Cards
 
-[![Module](https://img.shields.io/badge/Module-Concrete%20%26%20RCC-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/concrete-and-rcc.md)
-[![Standards](https://img.shields.io/badge/Standards-IS%20456%20%7C%20IS%2010262-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%20%26%203-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Concrete%20%26%20RCC-blue.svg)](./shimizu-corporation-india-engineer-civil/02_civil-technical/concrete-and-rcc.md)
+[![Standards](https://img.shields.io/badge/Standards-IS%20456%20%7C%20IS%2010262-orange.svg)](./shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%20%26%203-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
 ## 1. Concrete Mix Design Principles (IS 10262:2019)
 
 Concrete on Shimizu industrial sites is specified by characteristic compressive strength at 28 days ($f_{ck}$):
-- **Lean Concrete (PCC):** M10 ($10$ N/mm²) or M15 for subgrade blinding layers.
+- **Lean Concrete (PCC):** M10 ($10$ N/mmï¿½) or M15 for subgrade blinding layers.
 - **Structural RCC:** M25, M30, M35 for isolated footings, rafts, columns, and grade slabs.
 - **High-Performance Industrial Slabs & Machine Bases:** M40, M50 with steel fibers or silica fume.
 
@@ -28,9 +28,9 @@ Concrete on Shimizu industrial sites is specified by characteristic compressive 
 ```
 
 ### Durability Exposure Conditions (IS 456 Table 5)
-- **Mild:** Sheltered from inclement weather (interior factory superstructures). Min cement: $300$ kg/m³, Max W/C: $0.55$, Min grade: M20.
-- **Moderate:** Sheltered from rain, freezing, buried in ordinary soil. Min cement: $300$ kg/m³, Max W/C: $0.50$, Min grade: M25.
-- **Severe:** Concrete surfaces exposed to severe rain, alternate wetting and drying, corrosive industrial soils. Min cement: $320$ kg/m³, Max W/C: $0.45$, Min grade: M30.
+- **Mild:** Sheltered from inclement weather (interior factory superstructures). Min cement: $300$ kg/mï¿½, Max W/C: $0.55$, Min grade: M20.
+- **Moderate:** Sheltered from rain, freezing, buried in ordinary soil. Min cement: $300$ kg/mï¿½, Max W/C: $0.50$, Min grade: M25.
+- **Severe:** Concrete surfaces exposed to severe rain, alternate wetting and drying, corrosive industrial soils. Min cement: $320$ kg/mï¿½, Max W/C: $0.45$, Min grade: M30.
 
 ---
 
@@ -51,19 +51,19 @@ Concrete on Shimizu industrial sites is specified by characteristic compressive 
 
 ### Cube Sampling Frequency
 For each grade of concrete delivered per day:
-- $1-5$ m³ concrete: 1 sample (minimum 3 test cubes for 28-day testing; additional 3 for 7-day).
-- $6-15$ m³: 2 samples.
-- $16-30$ m³: 3 samples.
-- $31-50$ m³: 4 samples.
-- Above $50$ m³: $4 + 1$ additional sample for each additional $50$ m³ or part thereof.
+- $1-5$ mï¿½ concrete: 1 sample (minimum 3 test cubes for 28-day testing; additional 3 for 7-day).
+- $6-15$ mï¿½: 2 samples.
+- $16-30$ mï¿½: 3 samples.
+- $31-50$ mï¿½: 4 samples.
+- Above $50$ mï¿½: $4 + 1$ additional sample for each additional $50$ mï¿½ or part thereof.
 
 ### Statistical Acceptance Rules (IS 456 Table 11)
 A batch is legally accepted if both criteria are satisfied:
 1. **Mean Strength Criterion:**
-   $$\text{Mean of 4 consecutive non-overlapping test results} \ge f_{ck} + 0.825 \times \sigma \quad (\text{or } f_{ck} + 3 \text{ N/mm²})$$
+   $$\text{Mean of 4 consecutive non-overlapping test results} \ge f_{ck} + 0.825 \times \sigma \quad (\text{or } f_{ck} + 3 \text{ N/mmï¿½})$$
    *(where standard deviation $\sigma$ is assumed as $4.0$ for M20/M25 and $5.0$ for M30-M50).*
 2. **Individual Test Result Criterion:**
-   $$\text{Any individual test result} \ge f_{ck} - 3 \text{ N/mm²}$$
+   $$\text{Any individual test result} \ge f_{ck} - 3 \text{ N/mmï¿½}$$
 
 ---
 
@@ -94,5 +94,5 @@ $$L_d = \frac{\phi \cdot \sigma_s}{4 \cdot \tau_{bd}} = \frac{\phi \cdot (0.87 f
 |---|---|---|---|
 | **Honeycombing** | Inadequate vibration, congested rebar, low slump, leaky formwork | Proper needle vibrator spacing ($1.5 \times$ radius of action), 50 mm cover blocks, form foam seals | Hack loose concrete to solid aggregate, clean with compressed air, apply epoxy bonding agent, pack with non-shrink structural microconcrete |
 | **Cold Joints** | Delay between consecutive concrete lifts exceeding initial setting time | Match batching rate to pour rate; step-pour sequence; install retarders | Water-blast surface before final set to expose aggregate; for hardened cold joint, chip loose matrix, apply epoxy bonding bridge |
-| **Plastic Shrinkage Cracking** | Rapid surface evaporation exceeding $1.0$ kg/m²/hr (hot, windy weather) | Wet burlap covers, aliphatic moisture barriers, fog misting | Apply low-viscosity epoxy injection resin for cracks $>0.2$ mm |
+| **Plastic Shrinkage Cracking** | Rapid surface evaporation exceeding $1.0$ kg/mï¿½/hr (hot, windy weather) | Wet burlap covers, aliphatic moisture barriers, fog misting | Apply low-viscosity epoxy injection resin for cracks $>0.2$ mm |
 | **Segregation & Bleeding** | Free-fall drop $>1.5$ m, excessive water, over-vibration | Use tremie pipes or chutes; optimize sand grading Zone II | Re-vibrate concrete surface before initial set; absorb bleed water with clean vacuum pads |

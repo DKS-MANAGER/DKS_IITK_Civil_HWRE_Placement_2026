@@ -1,9 +1,9 @@
-# Weekly Progress Report (WPR) Template
+ï»¿# Weekly Progress Report (WPR) Template
 ## Shimizu Corporation India Private Limited - Industrial Project Controls
 
-[![Template](https://img.shields.io/badge/Template-Weekly%20Progress%20Report-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/templates/weekly-progress-report.md)
-[![Controls](https://img.shields.io/badge/Controls-MIS%20Dashboard%20%7C%20EVM-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/project-reporting.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%2C%209%2C%2012-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Template](https://img.shields.io/badge/Template-Weekly%20Progress%20Report-blue.svg)](./shimizu-corporation-india-engineer-civil/templates/weekly-progress-report.md)
+[![Controls](https://img.shields.io/badge/Controls-MIS%20Dashboard%20%7C%20EVM-orange.svg)](./shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/project-reporting.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%2C%209%2C%2012-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -30,7 +30,7 @@
 
 ## 3. Major Activities Executed During the Week `[JD Resp 2]`
 
-1. **Machine Foundation Pit B2 Concreting:** Poured 65 m³ of M35 design mix concrete. Slump maintained at $130 \pm 15$ mm; 18 test cubes cast.
+1. **Machine Foundation Pit B2 Concreting:** Poured 65 mï¿½ of M35 design mix concrete. Slump maintained at $130 \pm 15$ mm; 18 test cubes cast.
 2. **Anchor Bolt Assembly Installation:** Completed survey verification and fixing of 48 sets of Grade 8.8 M36 anchor bolts along Grid C. Total Station deviation within $\pm 0.8$ mm.
 3. **PEB Column Pedestals:** Fixed shuttering and placed rebar for 8 pedestals along Grid D; pre-pour inspection passed.
 4. **Underground Cable Trench:** Excavated 60 running meters; cast 100 mm PCC blinding; installed precast invert units.
@@ -44,7 +44,7 @@
 | Concreting of 8 PEB Column Pedestals | 23-Nov-2026 | 25-Nov-2026 | 1 Pump, 3 Transit Mixers, 18 Masons | YES (Critical Path) |
 | Non-shrink grouting under Baseplate C2 | 26-Nov-2026 | 28-Nov-2026 | 40 bags Fosroc GP, 6 Masons | No (Float: 4 days) |
 | Waterproofing membrane on Trench Walls | 29-Nov-2026 | 02-Dec-2026 | Specialist Applicator, 8 Applicators | No (Float: 6 days) |
-| Backfilling & compaction around Pedestals | 01-Dec-2026 | 05-Dec-2026 | 1 Roller, 2 Plate Compactors, 400 m³ soil | YES (Critical Path) |
+| Backfilling & compaction around Pedestals | 01-Dec-2026 | 05-Dec-2026 | 1 Roller, 2 Plate Compactors, 400 mï¿½ soil | YES (Critical Path) |
 
 ---
 

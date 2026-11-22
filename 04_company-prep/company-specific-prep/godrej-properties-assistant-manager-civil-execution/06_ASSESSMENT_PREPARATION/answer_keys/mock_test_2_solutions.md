@@ -172,17 +172,17 @@
 **Site Application:** Used for routine intermediate tests such as aggregate sieve analysis or moisture content checks.
 ---
 
-### Q25. [QA/QC Governance] Under IS 456 Table 11, what is the mandatory sampling frequency for concrete cube testing on a pour of 45 cu.m?
+### Q25. [QA/QC Governance] Under IS 456:2000 Clause 15.2.2, what is the mandatory sampling frequency for concrete cube testing on a pour of 45 cu.m?
 **Correct Option:** `4 samples (12 cubes)`
-**Standard / Principle:** IS 456:2000 Table 11
-**Detailed Solution:** IS 456 Table 11 mandates: 1-5 m3: 1 sample; 6-15 m3: 2 samples; 16-30 m3: 3 samples; 31-50 m3: 4 samples. For a 45 m3 pour, exactly 4 samples are required.
+**Standard / Principle:** IS 456:2000 Clause 15.2.2 (Frequency of Sampling)
+**Detailed Solution:** IS 456 Clause 15.2.2 mandates (Note: Table 11 governs acceptance criteria, while Clause 15.2.2 specifies frequency): 1-5 m3: 1 sample; 6-15 m3: 2 samples; 16-30 m3: 3 samples; 31-50 m3: 4 samples. For a 45 m3 pour, exactly 4 samples are required.
 **Site Application:** Core QC check: the Assistant Manager verifies cube casting frequency on every pour card.
 ---
 
-### Q26. [QA/QC Governance] Under IS 456 Table 11, what is the concrete cube sampling requirement for a large continuous raft pour of 320 cu.m?
+### Q26. [QA/QC Governance] Under IS 456:2000 Clause 15.2.2, what is the concrete cube sampling requirement for a large continuous raft pour of 320 cu.m?
 **Correct Option:** `10 samples (4 for first 50 m3 + 1 for each additional 50 m3 or part thereof)`
-**Standard / Principle:** IS 456:2000 Table 11
-**Detailed Solution:** For pours > 50 m3: 4 samples for first 50 m3 plus 1 additional sample for each additional 50 m3 or part thereof. Excess = 320 - 50 = 270 m3 -> 270 / 50 = 5.4 -> 6 additional samples. Total = 4 + 6 = 10 samples.
+**Standard / Principle:** IS 456:2000 Clause 15.2.2 (Frequency of Sampling)
+**Detailed Solution:** For pours > 50 m3 per Clause 15.2.2: 4 samples for first 50 m3 plus 1 additional sample for each additional 50 m3 or part thereof. Excess = 320 - 50 = 270 m3 -> 270 / 50 = 5.4 -> 6 additional samples. Total = 4 + 6 = 10 samples.
 **Site Application:** Mandatory calculation for mass raft foundation pours and transfer girder casting.
 ---
 

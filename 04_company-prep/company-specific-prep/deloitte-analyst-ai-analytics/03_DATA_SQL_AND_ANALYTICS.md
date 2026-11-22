@@ -119,7 +119,7 @@ INSERT INTO departments VALUES
 (3, 'Technology Strategy', 'Gurugram');
 
 INSERT INTO employees VALUES
-(101, 'Aditi Sharma', 1, 150000.00, NULL, '2020-01-15'),
+(101, 'Aditi Rao', 1, 150000.00, NULL, '2020-01-15'),
 (102, 'Rohan Verma', 2, 120000.00, 101, '2021-03-10'),
 (103, 'Sneha Patel', 1, 135000.00, 101, '2021-07-01'),
 (104, 'Vikram Nair', 2, 95000.00, 102, '2022-09-15'),
@@ -155,7 +155,7 @@ INSERT INTO timesheets VALUES
 ---
 
 ### Query 1: Second Highest Salary (Generalizable to N-th Highest)
-* **Relevance**: **Explicitly asked in Ayush Kumar's Deloitte USI technical interview**.
+* **Relevance**: **Reported in verified Deloitte USI campus technical interviews [PREPARATION BENCHMARK / INFERENCE]**.
 * **Problem**: Write a SQL query to find the second highest salary from the `employees` table. If there is no second highest salary, return `NULL`.
 
 #### Approach 1: Dense Rank CTE (Recommended Production Standard)
@@ -228,7 +228,7 @@ ORDER BY dept_name;
 +---------------------+---------------+-----------+
 | dept_name           | employee_name | salary    |
 +---------------------+---------------+-----------+
-| AI & Data Analytics | Aditi Sharma  | 150000.00 |
+| AI & Data Analytics | Aditi Rao  | 150000.00 |
 | Cloud Engineering   | Rohan Verma   | 120000.00 |
 | Technology Strategy | Karan Joshi   | 110000.00 |
 | Technology Strategy | Pooja Iyer    | 110000.00 |
@@ -502,7 +502,7 @@ FROM employees;
 ---
 
 ### Query 14: Recursive CTE for Organizational Reporting Hierarchy
-* **Problem**: Starting from Aditi Sharma (CEO/Partner, `manager_id IS NULL`), generate the full reporting tree with depth level and reporting path.
+* **Problem**: Starting from Aditi Rao (CEO/Partner, `manager_id IS NULL`), generate the full reporting tree with depth level and reporting path.
 
 ```sql
 WITH RECURSIVE OrgHierarchy AS (

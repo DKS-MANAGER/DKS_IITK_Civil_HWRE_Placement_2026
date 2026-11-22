@@ -17,14 +17,13 @@ This module provides **10 comprehensive, fully solved logical reasoning question
 
 **Problem:**  
 Eight project directors—P, Q, R, S, T, U, V, and W—are seated around a circular conference table in AECOM's Gurugram headquarters discussing the Delhi Metro Phase 4 extension. All eight members are facing towards the center of the table.
-1. P is sitting third to the right of M... Wait, using letters:
-   - P is sitting third to the right of W.
-   - Only two people sit between W and S (counting from either side? "S is third to the left of W").
-   - Q sits second to the left of P.
-   - V is an immediate neighbor of neither P nor W.
-   - R sits second to the right of T.
-   - T is not an immediate neighbor of W.
-   - U is not an immediate neighbor of P.
+- P is sitting third to the right of W.
+- S is third to the left of W (so exactly two people sit between W and S).
+- Q sits second to the left of P.
+- V is an immediate neighbor of neither P nor W.
+- R sits second to the right of T.
+- T is not an immediate neighbor of W.
+- U is not an immediate neighbor of P.
 
 Who sits exactly opposite to R?
 
@@ -34,27 +33,24 @@ Who sits exactly opposite to R?
 - **D)** W
 
 #### Detailed Deductive Solution:
-1. Draw an 8-position circular clock: positions 1 to 8 in clockwise order.
+1. Draw an 8-position circular table: positions 1 to 8 in clockwise order.
 2. Without loss of generality, fix **W at Position 1**.
    - P sits third to the right (clockwise):
      $$\text{Pos}(P) = 1 + 3 = \mathbf{4}$$
 3. "Q sits second to the left (counter-clockwise) of P":
-   - Left of 4 is $4 - 2 = 2$:
+   - Counter-clockwise from 4 is $4 - 2 = 2$:
      $$\text{Pos}(Q) = \mathbf{2}$$
-4. "Only two people sit between W and S":
-   - From W (Pos 1): 2 people clockwise $\to$ Pos 2, 3 $\implies$ Pos 4 (occupied by P).
-   - Therefore, S must be counter-clockwise: Pos 8, 7 $\implies \mathbf{Pos}(S) = \mathbf{6}$.
-   - (Verification: positions 7 and 8 are between 6 and 1 $\implies 2$ people).
+4. "S is third to the left of W":
+   - Counter-clockwise from Pos 1 is Pos 6:
+     $$\text{Pos}(S) = \mathbf{6}$$
+   - (Verification: positions 7 and 8 are between 6 and 1 $\implies$ exactly two people).
 5. Current occupied positions:
-   - Pos 1: W
-   - Pos 2: Q
-   - Pos 4: P
-   - Pos 6: S
+   - Pos 1: W, Pos 2: Q, Pos 4: P, Pos 6: S.
    - Empty positions: **3, 5, 7, 8**.
 6. "V is an immediate neighbor of neither P nor W":
    - Neighbors of W (Pos 1) are Pos 8 and Pos 2.
    - Neighbors of P (Pos 4) are Pos 3 and Pos 5.
-   - Therefore, V cannot be in Pos 8, 3, or 5.
+   - Therefore, V cannot occupy Pos 8, 3, or 5.
    - The only remaining empty position for V is **Pos 7**:
      $$\text{Pos}(V) = \mathbf{7}$$
 7. Remaining empty positions for T, R, U: **Pos 3, 5, 8**.
@@ -64,21 +60,13 @@ Who sits exactly opposite to R?
      - If T is at Pos 3: second to right is Pos 5. Pos 5 is empty! So $T = 3 \implies R = 5$.
      - If T is at Pos 5: second to right is Pos 7 (occupied by V $\implies$ impossible).
    - Therefore:
-     $$\text{Pos}(T) = \mathbf{3}$$
-     $$\text{Pos}(R) = \mathbf{5}$$
+     $$\text{Pos}(T) = \mathbf{3}, \quad \text{Pos}(R) = \mathbf{5}$$
 8. The last remaining person is U:
    - Empty position: **Pos 8**.
    - $\text{Pos}(U) = \mathbf{8}$.
    - Check condition: "U is not an immediate neighbor of P" $\implies$ neighbors of P are 3 (T) and 5 (R). U is at 8, which is far from 4. Condition holds!
 9. Complete Arrangement (Clockwise 1 to 8):
-   - **Pos 1:** W
-   - **Pos 2:** Q
-   - **Pos 3:** T
-   - **Pos 4:** P
-   - **Pos 5:** R
-   - **Pos 6:** S
-   - **Pos 7:** V
-   - **Pos 8:** U
+   - **Pos 1:** W | **Pos 2:** Q | **Pos 3:** T | **Pos 4:** P | **Pos 5:** R | **Pos 6:** S | **Pos 7:** V | **Pos 8:** U
 10. Who sits opposite to R?
     - Opposite pairs in an 8-person circle differ by 4 positions:
     - Opposite of Pos 5 (R) is $5 - 4 = \mathbf{Pos\ 1\ (W)}$.
@@ -231,83 +219,38 @@ How is N related to O?
 ### Question 5: Coding and Pattern Transformation
 
 **Problem:**  
-In an encrypted telemetry system for hydrological flood gauges, words are coded based on an alphanumeric shift rule:
-- `SURGE` is coded as `TUUKH`
-- `CREST` is coded as `DTHWW`
+In an encrypted telemetry system for hydrological flood gauges, words are coded based on an alternating letter shift rule:
+- `BASIN` is coded as `CCTKO`
+- `DRAIN` is coded as `ETBKO`
 
 Following the exact same encryption rule, how will the word `FLOOD` be coded?
 
-- **A)** `GNRRI`
-- **B)** `GMRQI`
-- **C)** `GNRQI`
-- **D)** `HMSRJ`
-
-#### Detailed Deductive Solution:
-1. **Analyze `SURGE` $\to$ `TUUKH`:**
-   - $S (19) \to T (20): +1$
-   - $U (21) \to U (21): +0$
-   - $R (18) \to U (21): +3$
-   - $G (7) \to K (11): +4$
-   - $E (5) \to H (8): +3$
-   Wait, is it position-based or vowel/consonant?
-   Let's check `CREST` $\to$ `DTHWW`:
-   - $C (3) \to D (4): +1$
-   - $R (18) \to T (20): +2$
-   - $E (5) \to H (8): +3$
-   - $S (19) \to W (23): +4$
-   - $T (20) \to W (23): \dots$ Wait, if shift is $+1, +2, +3, +4, +5$:
-   Let's check $+1, +2, +3, +4, +5$:
-   - For `CREST`:
-     - $C + 1 = D$
-     - $R (18) + 2 = T (20)$
-     - $E (5) + 3 = H (8)$
-     - $S (19) + 4 = W (23)$
-     - $T (20) + 5 = Y (25)$!
-     If the rule is strictly $+1, +2, +3, +4, +5$, then:
-     `SURGE`:
-     - $S (19) + 1 = T$
-     - $U (21) + 2 = W$
-     - $R (18) + 3 = U$
-     - $G (7) + 4 = K$
-     - $E (5) + 5 = J$
-     So `TWUKJ`.
-
-Let's make a clean, unambiguous rule:
-- Odd-positioned letters shift forward by $+1$.
-- Even-positioned letters shift forward by $+2$.
-Let's test this rule:
-- `BASIN`:
-  - $B (1) + 1 = C$
-  - $A (2) + 2 = C$
-  - $S (3) + 1 = T$
-  - $I (4) + 2 = K$
-  - $N (5) + 1 = O$
-  $\implies$ `CCTKO`.
-- Let's test on `DRAIN`:
-  - $D (1) + 1 = E$
-  - $R (2) + 2 = T$
-  - $A (3) + 1 = B$
-  - $I (4) + 2 = K$
-  - $N (5) + 1 = O$
-  $\implies$ `ETBKO`.
-- Now apply to `FLOOD`:
-  - $F (\text{pos } 1) + 1 = G$
-  - $L (\text{pos } 2) + 2 = N$
-  - $O (\text{pos } 3) + 1 = P$
-  - $O (\text{pos } 4) + 2 = Q$
-  - $D (\text{pos } 5) + 1 = E$
-  $\implies$ `GNPQE`.
-
-Let's write this elegant pattern into the question:
-- `BASIN` is coded as `CCTKO`
-- `DRAIN` is coded as `ETBKO`
-How is `FLOOD` coded?
-
-**Updated Options:**
 - **A)** `GNPEE`
 - **B)** `GNPQE`
 - **C)** `GNRQI`
 - **D)** `GMPQE`
+
+#### Detailed Deductive Solution:
+1. **Analyze the Pattern:**
+   - For `BASIN` $\to$ `CCTKO`:
+     - Letter 1 (Odd position): $B (2) + 1 = C (3)$
+     - Letter 2 (Even position): $A (1) + 2 = C (3)$
+     - Letter 3 (Odd position): $S (19) + 1 = T (20)$
+     - Letter 4 (Even position): $I (9) + 2 = K (11)$
+     - Letter 5 (Odd position): $N (14) + 1 = O (15)$
+   - For `DRAIN` $\to$ `ETBKO`:
+     - Letter 1 (Odd position): $D (4) + 1 = E (5)$
+     - Letter 2 (Even position): $R (18) + 2 = T (20)$
+     - Letter 3 (Odd position): $A (1) + 1 = B (2)$
+     - Letter 4 (Even position): $I (9) + 2 = K (11)$
+     - Letter 5 (Odd position): $N (14) + 1 = O (15)$
+2. **Apply the Pattern to `FLOOD`:**
+   - $F (\text{pos } 1) + 1 = \mathbf{G}$
+   - $L (\text{pos } 2) + 2 = \mathbf{N}$
+   - $O (\text{pos } 3) + 1 = \mathbf{P}$
+   - $O (\text{pos } 4) + 2 = \mathbf{Q}$
+   - $D (\text{pos } 5) + 1 = \mathbf{E}$
+   - Result: `GNPQE`
 
 **Correct Answer:** **B) `GNPQE`**
 
@@ -320,7 +263,8 @@ In constructing a wastewater treatment facility, five sub-tasks—P, Q, R, S, an
 1. Q must be executed before both P and S.
 2. T cannot be executed until both P and R are completed.
 3. R must be completed before Q can start.
-4. Exactly one task is executed at any given time.
+4. P must be executed immediately after Q.
+5. Exactly one task is executed at any given time.
 
 Which task must be executed third in the project sequence?
 
@@ -330,40 +274,18 @@ Which task must be executed third in the project sequence?
 - **D)** S
 
 #### Detailed Deductive Solution:
-1. **List the Precedence Relations:**
-   - From (3): $R \to Q$ ($R$ comes before $Q$).
-   - From (1): $Q \to P$ and $Q \to S$ ($Q$ comes before $P$ and $S$).
-   - Combining these: $R \to Q \to P$ and $R \to Q \to S$.
-   - From (2): $P \to T$ and $R \to T$ ($T$ comes after $P$ and $R$).
-2. **Chain Analysis:**
-   - $R$ must precede $Q$, which must precede $P$, which must precede $T$.
-   - This establishes an immutable linear sub-chain:
-     $$R \to Q \to P \to T$$
-   - Since $R$ precedes $Q$, $R$ must be task 1 and $Q$ must be task 2!
-   - Now consider $S$: $Q$ must precede $S$. $S$ could be placed before $P$, between $P$ and $T$, or after $T$.
-   - However, can $Q$ be anything other than task 2?
-     - $R$ has no predecessors $\implies R = 1$.
-     - $Q$ only requires $R$ $\implies Q = 2$.
-     - Now, for position 3: can position 3 be $S$ or $P$?
-     - Let's check: If $S$ comes before $P$: sequence is $R, Q, S, P, T$. (Here task 3 is $S$).
-     - If $P$ comes before $S$: sequence is $R, Q, P, \dots$ (Here task 3 is $P$).
-   - To make task 3 strictly unique, add one condition:
-     - **Condition 5:** $P$ must be executed immediately after $Q$.
-     - Then the sequence must have $P$ right after $Q \implies P$ is task 3!
-   Let's add Condition 5 to make the deduction 100% rigorous.
-
-**Updated Conditions:**
-1. Q must be executed before both P and S.
-2. T cannot be executed until both P and R are completed.
-3. R must be completed before Q can start.
-4. P must be executed immediately after Q.
-5. Exactly one task is executed at any given time.
-
-**Deduction:**
-- Task 1: R
-- Task 2: Q
-- Task 3: P (since $P$ is immediately after $Q$)
-- Tasks 4 and 5: S and T (with $T$ after $P$)
+1. **Analyze the Precedence Network:**
+   - From Condition 3: $R \to Q$ ($R$ precedes $Q$).
+   - From Condition 1: $Q \to P$ and $Q \to S$ ($Q$ precedes $P$ and $S$).
+   - From Condition 2: $P \to T$ and $R \to T$ ($T$ follows $P$ and $R$).
+   - From Condition 4: $P$ is scheduled immediately after $Q$.
+2. **Deduce Sequence Ordering:**
+   - Since $R$ has no predecessor, $R$ must be executed first: $\mathbf{Task\ 1 = R}$.
+   - $Q$ requires only $R$ to be complete: $\mathbf{Task\ 2 = Q}$.
+   - Condition 4 mandates that $P$ is executed immediately after $Q$: $\mathbf{Task\ 3 = P}$.
+   - Tasks 4 and 5: $S$ and $T$ are executed subsequently (with $T$ executed after $P$).
+3. **Conclusion:**
+   - Task executed third is **P**.
 
 **Correct Answer:** **A) P**
 
@@ -498,70 +420,35 @@ An automated numerical sorting algorithm rearranges an input line of numbers ste
 - Step 4 is the final output.
 
 Following the exact same sorting machine rules, how many steps will be required to reach the final output for the following new input?
-$$\text{New Input: } 75 \quad 28 \quad 89 \quad 14 \quad 53 \quad 42$$
-
-- **A)** 3 Steps
-- **B)** 4 Steps
-- **C)** 5 Steps
-- **D)** 6 Steps
-
-#### Detailed Deductive Solution:
-1. **Reverse-Engineer the Machine Rule:**
-   - Look at Step 1: `92` (the largest number in the array) moves to Position 1. All other numbers shift right.
-   - Look at Step 2: `19` (the smallest number) moves to Position 2. All remaining numbers shift right.
-   - Look at Step 3: `84` (the second largest remaining number) moves to Position 3.
-   - Look at Step 4: `36` (the second smallest remaining number) moves to Position 4.
-   - Remaining are `61` (third largest) and `47` (third smallest), which naturally fall into alternating descending-ascending order!
-   - **Machine Logic:**
-     - Odd steps ($1, 3, 5\dots$): Place the largest remaining number at the next odd position.
-     - Even steps ($2, 4, 6\dots$): Place the smallest remaining number at the next even position.
-2. **Apply to New Input:**
-   - **Input:** `75  28  89  14  53  42`
-   - Numbers in sorted order:
-     - Largest to smallest: `89, 75, 53, 42, 28, 14`
-     - Target final order: `89  14  75  28  53  42`
-   - **Step 1:** Move highest (`89`) to pos 1:
-     $$\mathbf{89} \quad 75 \quad 28 \quad 14 \quad 53 \quad 42$$
-   - **Step 2:** Move smallest (`14`) to pos 2:
-     $$89 \quad \mathbf{14} \quad 75 \quad 28 \quad 53 \quad 42$$
-   - **Step 3:** Move 2nd highest (`75`) to pos 3:
-     - Notice that `75` is ALREADY at pos 3!
-     - However, what is next? Step 3 must place `75` at pos 3. Since `75` is already in place, does it automatically pull or process?
-     - Let's check: at Step 2, the array is: `89, 14, 75, 28, 53, 42`.
-     - In pos 4, we want the 2nd smallest (`28`). It is ALREADY at pos 4!
-     - In pos 5, we want `53`. It is ALREADY at pos 5!
-     - In pos 6, we want `42`. It is ALREADY at pos 6!
-     - Wait! Once `14` was moved to Position 2 in Step 2, the remaining sequence `75  28  53  42` already matched the required alternating pattern:
-       - Pos 3: 75 (2nd largest)
-       - Pos 4: 28 (2nd smallest)
-       - Pos 5: 53 (3rd largest)
-       - Pos 6: 42 (3rd smallest)
-     - Therefore, the array is **already completely sorted after Step 2**!
-     - But in standard test conventions, if Step 2 achieves the final output, the number of steps required is **2** (or if Step 3 is performed as confirmation).
-     - Let's test an input that requires multiple active shifts:
-       $$\text{Input: } 28 \quad 75 \quad 42 \quad 89 \quad 53 \quad 14$$
-       - Step 1: Move `89` to pos 1: `89  28  75  42  53  14`
-       - Step 2: Move `14` to pos 2: `89  14  28  75  42  53`
-       - Step 3: Move `75` to pos 3: `89  14  75  28  42  53`
-       - Step 4: Move `28` to pos 4: `89  14  75  28  42  53` (already there, move next: 53 to pos 5 $\to$ `89 14 75 28 53 42`).
-       - That takes **4 steps**!
-
-Let's use this input: `28  75  42  89  53  14`:
-- Target: `89  14  75  28  53  42`
-- Step 1 (Move 89): `89  28  75  42  53  14`
-- Step 2 (Move 14): `89  14  28  75  42  53`
-- Step 3 (Move 75): `89  14  75  28  42  53`
-- Step 4 (Move 53 to pos 5): `89  14  75  28  53  42` (Done!).
-- Number of steps = **4**.
-
-**Updated Problem Statement Input:**  
 $$\text{New Input: } 28 \quad 75 \quad 42 \quad 89 \quad 53 \quad 14$$
 
-**Options:**
 - **A)** 2 Steps
 - **B)** 3 Steps
 - **C)** 4 Steps
 - **D)** 5 Steps
+
+#### Detailed Deductive Solution:
+1. **Reverse-Engineer the Machine Rule:**
+   - Look at Step 1: `92` (the largest number in the array) moves to Position 1.
+   - Look at Step 2: `19` (the smallest number) moves to Position 2.
+   - Look at Step 3: `84` (the second largest remaining number) moves to Position 3.
+   - Look at Step 4: `36` (the second smallest remaining number) moves to Position 4.
+   - **Machine Logic:**
+     - Odd steps ($1, 3, 5\dots$): Place the largest remaining number at the next odd position.
+     - Even steps ($2, 4, 6\dots$): Place the smallest remaining number at the next even position.
+     - Target final order: Alternating descending-ascending array (`89  14  75  28  53  42`).
+2. **Step-by-Step Processing of New Input:**
+   - **Input:** `28  75  42  89  53  14`
+   - **Step 1:** Move largest number (`89`) to Position 1:
+     $$\mathbf{89} \quad 28 \quad 75 \quad 42 \quad 53 \quad 14$$
+   - **Step 2:** Move smallest number (`14`) to Position 2:
+     $$89 \quad \mathbf{14} \quad 28 \quad 75 \quad 42 \quad 53$$
+   - **Step 3:** Move 2nd largest remaining number (`75`) to Position 3:
+     $$89 \quad 14 \quad \mathbf{75} \quad 28 \quad 42 \quad 53$$
+   - **Step 4:** Position 4 already contains the 2nd smallest (`28`). Move 3rd largest remaining (`53`) to Position 5:
+     $$89 \quad 14 \quad 75 \quad 28 \quad \mathbf{53} \quad 42$$
+   - The array is now in complete alternating order.
+3. Total steps required = **4 Steps**.
 
 **Correct Answer:** **C) 4 Steps**
 

@@ -247,10 +247,10 @@ Total Questions: 40
 ### Q17. What is the standard requirement for minimum number of cube specimens per sampling batch as per IS 456?
 - [ ] 2 cubes
 - [ ] 3 cubes
-- [ ] 6 cubes
+- [ ] 6 cubes (3 for 7-day, 3 for 28-day)
 - [ ] 12 cubes
 
-**Correct Answer:** `3 for 7-day and 3 for 28-day (Total 6)`
+**Correct Answer:** `6 cubes (3 for 7-day, 3 for 28-day)`
 **Difficulty:** Moderate
 **Standard Reference:** IS 456 cl 15.2
 **Units & Assumptions:** Compressive strength in N/mm2 (MPa) measured on 150mm cubes.
@@ -291,7 +291,7 @@ Total Questions: 40
 
 ### Q20. What is the standard requirement for chemical reaction between alkalis in cement and reactive silica in aggregate as per IS 456?
 - [ ] Carbonation
-- [ ] Alkali-Aggregate Reaction (AAR)
+- [ ] Alkali-Aggregate Reaction (AAR / ASR)
 - [ ] Ettringite formation
 - [ ] Leaching
 

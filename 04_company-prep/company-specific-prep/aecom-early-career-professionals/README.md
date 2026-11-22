@@ -16,18 +16,24 @@ AECOM is the world's trusted infrastructure consulting firm, delivering professi
 
 ### Placement Proforma vs Evidentiary Status
 
-| Parameter | Official Proforma Record `[IITK PLACEMENT SOURCE]` | Evidentiary Status & Verification Note |
+| Parameter | Official Proforma Record | Evidentiary Status & Operational Note |
 |---|---|---|
-| **Company Name** | **AECOM** | Confirmed. Legally operating in India as AECOM India Pvt. Ltd. |
-| **Profile Title** | **Early Career Professionals (ECP)** | Confirmed. AECOM's global brand name for graduate entry-level engineers (0–2 years experience). |
-| **Business Sector** | **Infrastructure, Construction** | Confirmed. Global infrastructure design consultancy & program management. |
-| **Job Locations** | **Bangalore and Gurugram** | Confirmed. Major technical delivery centers in DLF Cyber City (Gurugram) and Prestige Delta / St. Mark's Rd (Bengaluru). |
-| **Cost to Company (CTC)**| **₹8.5 LPA** | Confirmed. Fixed base/variable split unstated on proforma `[UNVERIFIED]`. |
-| **Joining Bonus** | **₹25,000** | Confirmed one-time disbursement upon joining. |
-| **Listed Selection Stages**| **Application** | Confirmed listed stage. Subsequent rounds (Aptitude, Tech Assessment, Tech Interview, HR) are standard campus recruitment stages `[PREPARATION INFERENCE]`. |
-| **Branch Eligibility** | Not specified in proforma | M.Tech Civil (HWRE) / B.Tech Civil actively invited for infrastructure & water tracks `[PREPARATION INFERENCE]`. |
-| **Required Skills** | Not specified in proforma | Civil infrastructure, water resources, hydraulics, CAD/GIS, fluid mechanics `[PREPARATION INFERENCE]`. |
-| **Service Bond / Medical**| Not specified on proforma | `[UNVERIFIED]` pending company pre-placement talk (PPT). |
+| **Company Name** | **AECOM** | `[OFFICIAL PLACEMENT PROFORMA]` Confirmed. Operating as AECOM India Pvt. Ltd. |
+| **Profile Title** | **Early Career Professionals (ECP)** | `[OFFICIAL PLACEMENT PROFORMA]` Confirmed. ECP represents AECOM's corporate title for entry-level graduate engineers (0–2 years experience) `[OFFICIAL CORPORATE SOURCE]`. |
+| **Business Sector** | **Infrastructure, Construction** | `[OFFICIAL PLACEMENT PROFORMA]` Confirmed. Pure-play global infrastructure consulting & design services. |
+| **Job Locations** | **Bangalore and Gurugram** | `[OFFICIAL PLACEMENT PROFORMA]` Confirmed. Specific technical pod allocation (Bengaluru Global Delivery Center vs Gurugram domestic infrastructure) is determined post-hiring `[PREPARATION INFERENCE]`. |
+| **Cost to Company (CTC)**| **₹8.5 LPA** | `[OFFICIAL PLACEMENT PROFORMA]` Confirmed. Fixed base vs variable components unstated on proforma `[UNVERIFIED - PENDING PPT]`. |
+| **Joining Bonus** | **₹25,000** | `[OFFICIAL PLACEMENT PROFORMA]` Confirmed one-time disbursement upon joining. |
+| **Listed Selection Stages**| **Application** | `[OFFICIAL PLACEMENT PROFORMA]` Confirmed listed stage. Subsequent hiring rounds (Online Aptitude/Technical Assessment, Technical Viva, HR Interview) are benchmarked from historical campus hiring patterns `[PREPARATION INFERENCE]`. |
+| **Branch Eligibility** | Not specified on proforma | `[UNVERIFIED - PENDING PPT]` Target cohort actively includes M.Tech Civil (HWRE) and B.Tech Civil `[PREPARATION INFERENCE]`. |
+| **Required Technical Skills** | Not specified on proforma | `[PREPARATION INFERENCE]` Fluid mechanics, hydrology, open-channel flow, soil mechanics, structural analysis, CAD/GIS, and computational modeling. |
+| **Service Bond / Medical**| Not specified on proforma | `[UNVERIFIED - PENDING PPT]` Terms to be confirmed during Pre-Placement Talk (PPT). |
+
+> [!NOTE] **Evidentiary Boundary Notice**
+> This preparation repository maintains a strict boundary between official placement records and preparation inferences:
+> 1. Parameters tagged `[OFFICIAL PLACEMENT PROFORMA]` reflect verified IIT Kanpur recruitment data.
+> 2. Operational contexts tagged `[OFFICIAL CORPORATE SOURCE]` reflect public filings and AECOM official portals.
+> 3. Career ladders, office specialization models, and interview assessment stages tagged `[PREPARATION INFERENCE]` represent expert preparation frameworks derived from industry benchmarks, not binding commitments by AECOM India.
 
 ---
 
@@ -81,7 +87,7 @@ aecom-early-career-professionals/
 - **B.Tech:** Civil Engineering / Infrastructure Engineering from a premier engineering institution.
 
 ### Candidate Value Proposition for AECOM ECP:
-1. **Computational Fluid Dynamics & Hydraulic Structures:** Postgraduate specialization in *Computational Fluid Dynamics & Hydrodynamic Scour Modeling* using **OpenFOAM and ParaView** aligns directly with AECOM's complex bridge hydraulics, hydrodynamic modeling, and scour countermeasure design.
-2. **Machine Learning & Risk Analytics:** Experience developing predictive risk frameworks (XGBoost + TreeSHAP explainability across multi-variate infrastructure inspection records), bridging computational data science with structural and hydraulic risk management.
-3. **Hydrological & Statistical Modeling:** Hands-on experience in *Streamflow Time-Series Modeling (SARIMAX)*, *IDF Curve Derivation*, and *FAO-56 Penman-Monteith Evapotranspiration*, directly applicable to AECOM's urban stormwater drainage, flood risk assessment, and water master planning projects.
-4. **Engineering Consultancy Readiness:** Strong grounding in civil engineering fundamentals (fluid mechanics, open-channel flow, soil mechanics, concrete design, surveying) paired with programming proficiency in Python, MATLAB, C++, and SQL.
+1. **Computational Fluid Dynamics & Hydraulic Structures:** Postgraduate specialization in 3D CFD modeling of geometry-dependent scour beneath submerged bridge decks using **OpenFOAM**, finite volume discretization, $k-\omega$ SST turbulence modeling, and parametric validation against benchmark experimental flume literature. Directly aligns with AECOM's advanced hydrodynamic modeling, bridge waterway rating, and scour countermeasure design.
+2. **Machine Learning & Risk Analytics:** Experience developing predictive risk classification workflows (XGBoost + TreeSHAP explainability across multi-variate infrastructure inspection records), bridging computational data science with physical hydraulic and structural failure mechanics.
+3. **Hydrological & Statistical Modeling:** Rigorous academic modeling in *Streamflow Time-Series Modeling (SARIMAX)*, *IDF Curve Derivation*, and *FAO-56 Penman-Monteith Evapotranspiration*, directly applicable to AECOM's stormwater master plans, flood risk assessments, and water resources infrastructure.
+4. **Engineering Consultancy Readiness:** Strong first-principles foundation in civil engineering (fluid mechanics, open-channel hydraulics, soil mechanics, concrete design, surveying) paired with proficiency in Python, MATLAB, C++, SQL, and spatial GIS workflows.

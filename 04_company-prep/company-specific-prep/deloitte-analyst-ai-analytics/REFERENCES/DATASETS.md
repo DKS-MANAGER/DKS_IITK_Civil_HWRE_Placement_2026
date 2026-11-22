@@ -5,7 +5,7 @@ Open-source and public datasets aligned with Deloitte analytics case prep and ca
 1. **FHWA National Bridge Inventory (NBI)**
    * Source: US Federal Highway Administration
    * URL: https://www.fhwa.dot.gov/bridge/nbi.cfm
-   * Relevance: Candidate BridgeRisk model defense (condition ratings, deck/superstructure deterioration).
+   * Relevance: Candidate Academic Bridge Deterioration Model model defense (condition ratings, deck/superstructure deterioration).
 
 2. **ECMWF ERA5 Atmospheric Reanalysis**
    * Source: European Centre for Medium-Range Weather Forecasts / Copernicus

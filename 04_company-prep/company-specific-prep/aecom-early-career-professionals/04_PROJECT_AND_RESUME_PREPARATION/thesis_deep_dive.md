@@ -69,9 +69,9 @@ where $\kappa = -\nabla \cdot \left( \frac{\nabla \alpha}{|\nabla \alpha|} \righ
 
 ### 3.1 Computational Domain & Boundary Conditions
 1. **Domain Geometry:**
-   - Channel flume dimensions: Length $L = 14\text{ m}$, Width $W = 0.80\text{ m}$, Depth $H = 0.60\text{ m}$.
-   - Submerged bridge deck located at $X = 5.0\text{ m}$ downstream of inlet to ensure fully developed turbulent open channel flow.
-   - Downstream reach $= 9.0\text{ m}$ to allow full wake dissipation and prevent artificial numerical reflection from the outlet.
+   - Numerical channel flume domain modeled after established benchmark experimental flume literature (Length $L \approx 14\text{ m}$, Width $W \approx 0.80\text{ m}$, Depth $H \approx 0.60\text{ m}$).
+   - Submerged bridge deck superstructure placed sufficiently downstream of the inlet ($X \ge 5\text{ m}$) to ensure a fully developed turbulent open-channel velocity and boundary layer profile.
+   - Extended downstream reach ($\ge 8 - 9\text{ m}$) to allow complete turbulent wake recovery and prevent non-physical numerical wave reflections from the outlet boundary.
 2. **Boundary Conditions (BCs):**
    - **Inlet:**
      - Velocity $\mathbf{u}$: `variableHeightFlowRateInletVelocity` (or mapped 1D velocity profile).
@@ -87,7 +87,7 @@ where $\kappa = -\nabla \cdot \left( \frac{\nabla \alpha}{|\nabla \alpha|} \righ
      - Phase $\alpha$: `inletOutlet` with ambient air fraction 0.
    - **Bridge Deck & Pier Surfaces:**
      - Velocity: `noSlip` ($\mathbf{u} = 0$).
-     - Near-wall treatment: Fully resolved mesh with $y^+ \le 1.0$ (direct integration to wall without empirical wall functions).
+     - Near-wall treatment: Direct boundary layer resolution with low non-dimensional wall distance ($y^+ \sim \mathcal{O}(1)$), resolving the laminar sublayer directly without empirical wall functions.
    - **Channel Bed (Sediment Surface):**
      - Fixed rough wall: `noSlip` with roughness parameters ($k_s = d_{50}$).
 
@@ -102,16 +102,19 @@ where $\kappa = -\nabla \cdot \left( \frac{\nabla \alpha}{|\nabla \alpha|} \righ
    - Inner pressure correctors: 3 iterations for orthogonal pressure correction.
    - Courant-Friedrichs-Lewy (CFL) constraint: Max $Co \le 0.80$ with adaptive time-stepping ($\Delta t \approx 10^{-4}$ to $10^{-3}\text{ s}$).
 
-### 3.3 Mesh Sensitivity & Grid Convergence Index (GCI)
-To guarantee spatial discretization error independence under ASME V&V 20 guidelines, three systematically refined hexahedral meshes were evaluated:
-- **Coarse Mesh ($N_3$):** 650,000 cells ($h_3 = 1.6\text{ mm}$ near deck).
-- **Medium Mesh ($N_2$):** 1,850,000 cells ($h_2 = 1.0\text{ mm}$ near deck).
-- **Fine Mesh ($N_1$):** 4,920,000 cells ($h_1 = 0.65\text{ mm}$ near deck).
-- Grid refinement ratio $r_{21} = h_2 / h_1 \approx 1.54$, $r_{32} = h_3 / h_2 \approx 1.60$.
-- Order of convergence $p \approx 1.88$ (close to theoretical 2nd-order accuracy).
-- Calculated fine-grid GCI for peak bed shear stress $\tau_{\max}$:
-  $$GCI_{21} = \frac{1.25 |e_{21}|}{r_{21}^p - 1} \approx 2.4\%$$
-  confirming that numerical spatial discretization uncertainty is well below $3\%$.
+### 3.3 Mesh Sensitivity & Grid Convergence Verification Methodology
+In computational fluid dynamics modeling, spatial discretization error independence is verified using systematic grid refinement following Roache's Grid Convergence Index (GCI) methodology and Richardson extrapolation principles (as outlined in ASME V&V 20 literature).
+
+Three systematically refined computational mesh levels are evaluated:
+- **Coarse Mesh ($N_3$):** Baseline mesh capturing macroscopic channel flow patterns.
+- **Medium Mesh ($N_2$):** Systematically refined mesh resolving primary flow separation and vortex development.
+- **Fine Mesh ($N_1$):** High-resolution mesh with clustered boundary layer cells near deck structures and bed surfaces.
+- **Grid Refinement Ratio ($r$):** The effective grid refinement ratio between successive meshes is maintained at $r = (N_{\text{fine}} / N_{\text{coarse}})^{1/3} \ge 1.30$, ensuring distinguishable asymptotic convergence behavior.
+- **Apparent Order of Convergence ($p$):** Calculated from successive solution changes ($\phi_3, \phi_2, \phi_1$):
+  $$p = \frac{\ln\left|\frac{\phi_3 - \phi_2}{\phi_2 - \phi_1}\right|}{\ln(r)}$$
+- **Fine-Grid GCI Formulation:**
+  $$GCI_{21} = \frac{1.25 |e_{21}|}{r_{21}^p - 1}$$
+  where $e_{21} = \frac{\phi_1 - \phi_2}{\phi_1}$ is the relative solution error between fine and medium grids. This verification framework confirms that simulated bed shear distributions and hydrodynamic features represent converged physical behavior rather than spatial discretization artifacts.
 
 ---
 
@@ -141,7 +144,7 @@ The research uncovered three distinct flow regimes as the submergence ratio $S^*
    - Deck is completely submerged, acting as a submerged orifice sluice.
    - Strong flow contraction beneath the deck lower chord with a well-defined *vena contracta*.
    - Intense downward vertical velocity component ($w$) accelerates bottom bed velocity up to $2.2 \times V_0$.
-   - Bed shear stress reaches its global maximum ($\tau_b \approx 3.8 \times \tau_{\text{critical}}$), producing rapid scour hole development directly beneath and slightly downstream of the deck upstream edge.
+   - Bed shear stress reaches its maximum levels, spiking substantially above the critical Shields threshold ($\tau_b \gg \tau_{\text{critical}}$), producing rapid scour hole development directly beneath and slightly downstream of the deck upstream edge.
 3. **Regime III: Deep Submergence Overflow Dominance ($S^* > 1.0$):**
    - The majority of flood discharge passes over the top of the bridge deck.
    - The flow beneath the deck acts as a restricted bypass channel; local pressure gradient drops, reducing bed shear stress and attenuating equilibrium scour depth.
@@ -154,9 +157,9 @@ The research uncovered three distinct flow regimes as the submergence ratio $S^*
 **Answer:**  
 "Standard and Realizable $k-\varepsilon$ models rely on wall functions and notoriously over-predict turbulent kinetic energy $k$ in stagnation zones where the flow impinges on the upstream face of the bridge deck. This non-physical over-prediction artificially inflates turbulent eddy viscosity $\mu_t$, which delays boundary layer separation and dampens the vortex shedding beneath the soffit. In contrast, the Menter $k-\omega$ SST model utilizes the Wilcox $k-\omega$ formulation in the inner boundary layer without wall functions, which resolves adverse pressure gradients accurately, coupled with a shear stress limiter that bounds eddy viscosity in high strain-rate zones."
 
-### Q2: What was the $y^+$ value across your bridge deck and channel bed, and why does it matter?
+### Q2: What was the near-wall $y^+$ modeling strategy across your bridge deck and channel bed, and why does it matter?
 **Answer:**  
-"The non-dimensional wall distance $y^+ = \frac{u_\tau y}{\nu}$ determines the location of the first computational cell center relative to the viscous sublayer. For our simulations, we maintained $y^+ \le 1.0$ across the bridge deck surfaces and $y^+ \approx 1 - 2$ on the bed. This allowed us to resolve the viscous sublayer directly without empirical wall functions. If $y^+$ exceeded 30–300 (standard log-law region), empirical wall functions would assume zero pressure gradient along the wall, completely failing to capture the intense flow separation and recirculation vortices generated at the sharp leading edge of the deck."
+"The non-dimensional wall distance $y^+ = \frac{u_\tau y}{\nu}$ determines the location of the first computational cell centroid relative to the viscous sublayer. For low-Reynolds $k-\omega$ SST modeling under strong adverse pressure gradients, the computational grid is designed for direct near-wall resolution targeting $y^+ \sim \mathcal{O}(1)$ (viscous sublayer $y^+ \le 1 - 2$) along the deck soffit, sharp edges, and contracted channel bed. This allows the solver to resolve the viscous sublayer directly without relying on empirical log-law wall functions. In submerged bridge deck flows, standard high-Reynolds wall functions ($30 < y^+ < 300$) fail because they presuppose a logarithmic velocity profile under zero or mild pressure gradients, completely missing the severe flow separation, recirculation bubble, and unsteady vortex shedding triggered at the sharp upstream leading edge of the deck."
 
 ### Q3: How did you handle the free-surface modeling in OpenFOAM? Why not use a rigid lid approximation?
 **Answer:**  
@@ -178,7 +181,7 @@ The factor $\alpha (1 - \alpha)$ is active strictly at the interface where $0 < 
 
 ### Q7: How did you compute the bed shear stress from your OpenFOAM velocity field?
 **Answer:**  
-"Because the near-wall mesh was resolved down to $y^+ \le 1.0$, the bed shear stress $\tau_b$ was extracted directly from the velocity gradient in the laminar sublayer:
+"Because the near-wall mesh was resolved into the viscous sublayer, the bed shear stress $\tau_b$ was extracted directly from the resolved velocity gradient at the bed boundary:
 $$\tau_b = \mu \left. \frac{\partial u}{\partial y} \right|_{y=0}$$
 In OpenFOAM, this is evaluated using the `wallShearStress` post-processing utility, which calculates the tangential stress tensor vector:
 $$\boldsymbol{\tau}_w = \mu_{\text{eff}} (\nabla \mathbf{u} + (\nabla \mathbf{u})^T) \cdot \mathbf{n} - \left[ (\mu_{\text{eff}} (\nabla \mathbf{u} + (\nabla \mathbf{u})^T) \cdot \mathbf{n}) \cdot \mathbf{n} \right] \mathbf{n}$$
@@ -186,9 +189,9 @@ where $\mathbf{n}$ is the unit normal vector to the bed surface and $\mu_{\text{
 
 ### Q8: How did you link the CFD bed shear stress to actual sediment scour without running a fully coupled dynamic morphodynamic bed solver?
 **Answer:**  
-"We employed an excess shear stress formulation based on the Shields criterion. By comparing the local bed shear stress $\tau_b(x, z)$ against the critical shear stress $\tau_c$ calculated for the sediment median grain diameter ($d_{50} = 0.45\text{ mm}$):
+"We employed an excess shear stress formulation based on the Shields criterion. By comparing the local bed shear stress $\tau_b(x, z)$ against the critical shear stress $\tau_c$ calculated from the Shields diagram for the sediment grain size:
 $$\tau_c = \theta_c (\rho_s - \rho_w) g d_{50}$$
-Whenever $\tau_b > \tau_c$, sediment entrainment occurs. We integrated the excess shear stress ratio $\frac{\tau_b - \tau_c}{\tau_c}$ along the stream-wise profile to identify the zones of maximum erosion potential, validating the location and relative depth against our laboratory flume physical measurements."
+Whenever $\tau_b > \tau_c$, sediment entrainment occurs. We mapped the excess shear stress ratio $\frac{\tau_b - \tau_c}{\tau_c}$ along the stream-wise bed profile to identify zones of maximum scour vulnerability, benchmarking the spatial extent and peak location against benchmark experimental flume literature observations."
 
 ### Q9: What boundary condition did you apply at the outlet to prevent numerical reflections?
 **Answer:**  
@@ -196,7 +199,7 @@ Whenever $\tau_b > \tau_c$, sediment entrainment occurs. We integrated the exces
 
 ### Q10: How did you validate your CFD simulation against physical experimental data?
 **Answer:**  
-"We validated the CFD model using physical flume experiments conducted in a $14\text{ m} \times 0.8\text{ m} \times 0.6\text{ m}$ glass-sided tilting flume. Velocity profiles were measured at multiple cross-sections upstream, beneath, and downstream of the deck using an Acoustic Doppler Velocimeter (ADV). Free-surface profiles were captured using digital ultrasonic stage gauges. The CFD model predicted stream-wise velocity $u(y)$ within an $R^2$ of $0.94$ and free-surface elevations within $3.5\text{ mm}$ root-mean-square error (RMSE)."
+"We validated the 3D CFD numerical framework against benchmark experimental flume datasets from published hydraulic literature for submerged bridge superstructures. Benchmark laboratory studies report high-resolution Acoustic Doppler Velocimeter (ADV) velocity profiles and ultrasonic stage records across longitudinal and transverse sections. The numerical model was validated by comparing simulated vertical velocity profiles $u(y)$, recirculation eddy dimensions behind leading-edge girders, and free-surface water level drawdown beneath the deck soffit. The OpenFOAM simulations showed strong physical and qualitative agreement with published flume benchmark measurements, accurately capturing the stream-wise velocity acceleration through the contracted throat and the spatial distribution of turbulent kinetic energy."
 
 ### Q11: What is the PIMPLE algorithm, and why did you choose it over PISO or SIMPLE?
 **Answer:**  
@@ -209,11 +212,11 @@ Whenever $\tau_b > \tau_c$, sediment entrainment occurs. We integrated the exces
 2. Maximum cell skewness $< 3.5$.
 3. Positive volume fraction ($100\%$ zero inverted cells).
 4. Smooth volume expansion ratios $\le 1.20$ between adjacent cell refinement levels.
-We added 5 prism boundary layers around the bridge deck with a first-layer thickness of $0.08\text{ mm}$ and an expansion ratio of $1.15$ to achieve $y^+ \le 1.0$."
+We generated prism boundary layers around the bridge deck with a smooth expansion ratio ($\le 1.15$) and fine initial wall spacing to ensure proper boundary layer resolution while preserving cell orthogonality and avoiding aspect ratio distortion."
 
-### Q13: What is the Grid Convergence Index (GCI), and what was your calculated numerical uncertainty?
+### Q13: How is the Grid Convergence Index (GCI) applied to quantify numerical uncertainty in CFD simulations?
 **Answer:**  
-"The Grid Convergence Index (GCI), formulated by Roache and standardized in ASME V&V 20, provides an objective measure of numerical discretization error based on generalized Richardson extrapolation. By comparing solutions across coarse ($N_3$), medium ($N_2$), and fine ($N_1$) systematically refined grids, GCI estimates the percentage difference between the fine-grid solution and the asymptotic continuum zero-grid-spacing solution. Our fine-grid GCI was $2.4\%$, confirming asymptotic convergence."
+"The Grid Convergence Index (GCI), formulated by Roache and standardized under ASME V&V 20 guidelines, provides an objective, standardized metric for quantifying spatial discretization uncertainty based on generalized Richardson extrapolation. By evaluating solutions across three systematically refined grids—coarse ($N_3$), medium ($N_2$), and fine ($N_1$) with a refinement ratio $r > 1.3$—the method determines the apparent order of convergence $p$ and computes the extrapolated continuum solution. The resulting fine-grid GCI provides an error band that estimates the numerical uncertainty between the discrete fine-grid solution and the asymptotic continuum value, verifying that simulated hydrodynamic flow features and bed shear distributions reflect resolved physics rather than spatial discretization artifacts."
 
 ### Q14: What is the physical mechanism causing the 'pressure flow' transition beneath a submerged deck?
 **Answer:**  
@@ -233,7 +236,7 @@ We added 5 prism boundary layers around the bridge deck with a first-layer thick
 
 ### Q18: What are the computational hardware requirements and run times for such OpenFOAM simulations?
 **Answer:**  
-"The simulations are typically executed on a High-Performance Computing (HPC) cluster using OpenFOAM's `decomposePar` utility with the `scotch` domain decomposition method across 32 MPI cores. A typical transient run of 60 physical seconds on a 4.9-million cell mesh requires approximately 36 to 48 hours of wall-clock computational time, saving checkpoint fields at $0.1\text{ s}$ intervals."
+"The simulations are typically executed on a High-Performance Computing (HPC) cluster using OpenFOAM's `decomposePar` utility with the `scotch` domain decomposition method across 32 MPI cores. A typical transient simulation on a million-scale refined grid executed in parallel using OpenFOAM's `decomposePar` utility with `scotch` domain decomposition across high-performance compute nodes requires several tens of wall-clock computational hours, with adaptive time stepping maintaining a Courant number constraint ($Co \le 0.80$) and saving checkpoint field data at regular physical time intervals."
 
 ### Q19: What was the most challenging numerical instability encountered, and how is it resolved?
 **Answer:**  

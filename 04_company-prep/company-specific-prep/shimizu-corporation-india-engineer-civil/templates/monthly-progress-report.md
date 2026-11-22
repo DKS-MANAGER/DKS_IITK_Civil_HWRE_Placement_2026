@@ -1,9 +1,9 @@
-# Monthly Progress Report (MPR) Template
+ï»¿# Monthly Progress Report (MPR) Template
 ## Shimizu Corporation India Private Limited - Executive Project Controls Dossier
 
-[![Template](https://img.shields.io/badge/Template-Monthly%20Progress%20Report-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/templates/monthly-progress-report.md)
-[![Controls](https://img.shields.io/badge/Controls-Management%20MIS-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/mis-and-dashboard.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%2C%209%2C%2011%2C%2012-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Template](https://img.shields.io/badge/Template-Monthly%20Progress%20Report-blue.svg)](./shimizu-corporation-india-engineer-civil/templates/monthly-progress-report.md)
+[![Controls](https://img.shields.io/badge/Controls-Management%20MIS-orange.svg)](./shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/mis-and-dashboard.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%2C%209%2C%2011%2C%2012-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -54,9 +54,9 @@
 
 | Package Code | Work Package Description | Total Scope Qty | Unit | Cumulative Executed | % Completed | Month Status |
 |:---:|---|---:|:---:|---:|:---:|:---:|
-| PKG-01 | Deep Earthwork Excavation & Dressing | 22,000 | m³ | 21,500 | 97.7% | Near Completion |
-| PKG-02 | PCC M15 Blinding Foundation Beds | 1,850 | m³ | 1,780 | 96.2% | Near Completion |
-| PKG-03 | RCC M35 Machine Foundations & Pits | 2,400 | m³ | 1,920 | 80.0% | Active Critical |
+| PKG-01 | Deep Earthwork Excavation & Dressing | 22,000 | mï¿½ | 21,500 | 97.7% | Near Completion |
+| PKG-02 | PCC M15 Blinding Foundation Beds | 1,850 | mï¿½ | 1,780 | 96.2% | Near Completion |
+| PKG-03 | RCC M35 Machine Foundations & Pits | 2,400 | mï¿½ | 1,920 | 80.0% | Active Critical |
 | PKG-04 | TMT Rebar Fabrication & Detailing | 380 | MT | 290 | 76.3% | Active Critical |
 | PKG-05 | PEB Steel Column Anchor Bolt Clusters | 144 | Sets | 108 | 75.0% | Active Critical |
 | PKG-06 | Industrial Underground Cable Trenches | 450 | R.M. | 220 | 48.9% | Progressing |
@@ -84,6 +84,6 @@
 - **Recovery Action Plan:**
   1. Implemented night-shift rebar tying gangs (+15 skilled fitters deployed).
   2. Procured rapid-hardening concrete admixture to shorten formwork stripping cycle from 48h to 24h.
-  3. Increased transit mixer fleet from 4 to 6 units to expedite 80 m³ daily pour rate.
+  3. Increased transit mixer fleet from 4 to 6 units to expedite 80 mï¿½ daily pour rate.
   4. Projected milestone recovery: Foundation handover to mechanical erection team on 18 January 2027 (recovering 4 of the 7 delayed days).
 

@@ -1,9 +1,9 @@
-# Technical Guide: Progress Monitoring & Productivity Tracking
+﻿# Technical Guide: Progress Monitoring & Productivity Tracking
 ## Physical vs Financial % Complete, SPI/CPI & Resource Utilization
 
-[![Module](https://img.shields.io/badge/Module-Progress%20Monitoring-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/progress-monitoring.md)
-[![EVM](https://img.shields.io/badge/Metrics-Earned%20Value%20Analysis-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/03_planning-and-execution/milestone-scheduling.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%2C%2011-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Progress%20Monitoring-blue.svg)](./shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/progress-monitoring.md)
+[![EVM](https://img.shields.io/badge/Metrics-Earned%20Value%20Analysis-orange.svg)](./shimizu-corporation-india-engineer-civil/03_planning-and-execution/milestone-scheduling.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%2C%2011-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 

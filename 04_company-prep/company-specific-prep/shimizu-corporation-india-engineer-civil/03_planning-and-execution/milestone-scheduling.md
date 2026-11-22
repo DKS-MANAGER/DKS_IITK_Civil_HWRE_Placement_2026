@@ -1,9 +1,9 @@
-# Technical Guide: Milestone Scheduling & Progress Monitoring
+﻿# Technical Guide: Milestone Scheduling & Progress Monitoring
 ## Master Programme vs Look-Ahead Schedules, S-Curves & Delay Recovery
 
-[![Module](https://img.shields.io/badge/Module-Milestone%20Scheduling-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/03_planning-and-execution/milestone-scheduling.md)
-[![Standards](https://img.shields.io/badge/Standards-EVM%20%7C%20Look--Ahead-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/books.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-1%2C%202%2C%2011-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Milestone%20Scheduling-blue.svg)](./shimizu-corporation-india-engineer-civil/03_planning-and-execution/milestone-scheduling.md)
+[![Standards](https://img.shields.io/badge/Standards-EVM%20%7C%20Look--Ahead-orange.svg)](./shimizu-corporation-india-engineer-civil/11_resources/books.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-1%2C%202%2C%2011-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 

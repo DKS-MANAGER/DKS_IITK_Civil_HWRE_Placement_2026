@@ -64,7 +64,7 @@ Total Questions: 35
 **Practical Site Relevance:** Used for routine intermediate tests such as aggregate sieve analysis or moisture content checks.
 ---
 
-### Q5. Under IS 456 Table 11, what is the mandatory sampling frequency for concrete cube testing on a pour of 45 cu.m?
+### Q5. Under IS 456:2000 Clause 15.2.2, what is the mandatory sampling frequency for concrete cube testing on a pour of 45 cu.m?
 - [ ] 1 sample (3 cubes)
 - [ ] 2 samples (6 cubes)
 - [ ] 3 samples (9 cubes)
@@ -79,7 +79,7 @@ Total Questions: 35
 **Practical Site Relevance:** Core QC check: the Assistant Manager verifies cube casting frequency on every pour card.
 ---
 
-### Q6. Under IS 456 Table 11, what is the concrete cube sampling requirement for a large continuous raft pour of 320 cu.m?
+### Q6. Under IS 456:2000 Clause 15.2.2, what is the concrete cube sampling requirement for a large continuous raft pour of 320 cu.m?
 - [ ] 4 samples
 - [ ] 8 samples
 - [ ] 10 samples (4 for first 50 m3 + 1 for each additional 50 m3 or part thereof)

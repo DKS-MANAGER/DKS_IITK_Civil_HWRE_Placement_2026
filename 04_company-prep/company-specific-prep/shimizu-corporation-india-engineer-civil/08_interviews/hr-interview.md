@@ -1,18 +1,18 @@
-# HR & Behavioral Interview Preparation Guide
+﻿# HR & Behavioral Interview Preparation Guide
 ## Authentic Fit, Site Life Readiness, Leadership Under Pressure & Gap Defense
 
-[![Module](https://img.shields.io/badge/Module-HR%20%26%20Behavioral%20Interview-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/hr-interview.md)
-[![Candidate Profile](https://img.shields.io/badge/Candidate-M.Tech%20HWRE%20IITK%20%2F%20VNIT%20B.Tech-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/10_candidate-fit/candidate-role-fit.md)
-[![Verification](https://img.shields.io/badge/Stage-7%20Recruitment%20Pipeline-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/SELECTION_PROCESS.md)
+[![Module](https://img.shields.io/badge/Module-HR%20%26%20Behavioral%20Interview-blue.svg)](./shimizu-corporation-india-engineer-civil/08_interviews/hr-interview.md)
+[![Candidate Profile](https://img.shields.io/badge/Candidate-M.Tech%20HWRE%20IITK%20%2F%20Tier-1 NIT%20B.Tech-orange.svg)](./shimizu-corporation-india-engineer-civil/10_candidate-fit/candidate-role-fit.md)
+[![Verification](https://img.shields.io/badge/Stage-7%20Recruitment%20Pipeline-green.svg)](./shimizu-corporation-india-engineer-civil/SELECTION_PROCESS.md)
 
 ---
 
 ## 1. Candidate Positioning Framework
 
-The prospective candidate holds an **M.Tech in Civil Engineering (Hydraulics & Water Resources) from IIT Kanpur** and a **B.Tech in Civil Engineering from VNIT Nagpur**, with technical research in numerical simulation (CFD / OpenFOAM / ParaView), streamflow data modeling, and bridge pier scour prediction.
+The prospective candidate holds an **M.Tech in Civil Engineering (Hydraulics & Water Resources) from IIT Kanpur** and a **B.Tech in Civil Engineering from Tier-1 NIT Nagpur**, with technical research in numerical simulation (CFD / OpenFOAM / ParaView), streamflow data modeling, and bridge pier scour prediction.
 
 **Authentic Narrative:**
-*"I built rock-solid civil engineering fundamentals during my B.Tech at VNIT Nagpur across structural RCC, geotechnical engineering, surveying, and estimation. At IIT Kanpur, my master's research in fluid-structure mechanics and numerical modeling taught me mathematical precision, data hygiene, and an uncompromising standard for quality. However, my passion has always been grounded in physical construction execution. I want to build physical infrastructure, and Shimizu Corporation's 220-year Japanese heritage of Monozukuri, precision engineering, and safety leadership offers the ideal platform for me to begin my career as an Engineer (Civil)."*
+*"I built rock-solid civil engineering fundamentals during my B.Tech at Tier-1 NIT Nagpur across structural RCC, geotechnical engineering, surveying, and estimation. At IIT Kanpur, my master's research in fluid-structure mechanics and numerical modeling taught me mathematical precision, data hygiene, and an uncompromising standard for quality. However, my passion has always been grounded in physical construction execution. I want to build physical infrastructure, and Shimizu Corporation's 220-year Japanese heritage of Monozukuri, precision engineering, and safety leadership offers the ideal platform for me to begin my career as an Engineer (Civil)."*
 
 ---
 
@@ -20,7 +20,7 @@ The prospective candidate holds an **M.Tech in Civil Engineering (Hydraulics & W
 
 ### Q1: "Tell me about yourself."
 * **Candidate Response:**
-  > *"I am a Civil Engineering postgraduate from IIT Kanpur, specializing in Hydraulics and Water Resources, having completed my B.Tech in Civil Engineering from VNIT Nagpur. Across both institutions, I have balanced core civil principles-concrete technology, soil mechanics, structural analysis, and surveying-with advanced computational modeling, data analytics, and laboratory testing. My master's thesis required simulating complex fluid-structure interactions where millimeter-level mesh precision dictated accuracy-a mindset of precision that directly translates to Shimizu's zero-defect construction standards. Outside academics, I have led technical teams, coordinated departmental activities, and developed strong communication skills. I am excited to apply my analytical rigor and passion for building physical projects as a Site Civil Engineer with Shimizu Corporation India."*
+  > *"I am a Civil Engineering postgraduate from IIT Kanpur, specializing in Hydraulics and Water Resources, having completed my B.Tech in Civil Engineering from Tier-1 NIT Nagpur. Across both institutions, I have balanced core civil principles-concrete technology, soil mechanics, structural analysis, and surveying-with advanced computational modeling, data analytics, and laboratory testing. My master's thesis required simulating complex fluid-structure interactions where millimeter-level mesh precision dictated accuracy-a mindset of precision that directly translates to Shimizu's zero-defect construction standards. Outside academics, I have led technical teams, coordinated departmental activities, and developed strong communication skills. I am excited to apply my analytical rigor and passion for building physical projects as a Site Civil Engineer with Shimizu Corporation India."*
 
 ---
 

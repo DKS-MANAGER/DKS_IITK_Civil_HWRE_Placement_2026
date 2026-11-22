@@ -115,7 +115,7 @@ A $400\text{ kV}$ double-circuit tangent lattice tower has:
 3. Calculate maximum downward compression on leeward legs and net uplift on windward legs. (6 Marks)
 
 ### Problem 17 (15 Marks) — Pad & Chimney Inverted Frustum Uplift Check
-Using the net uplift from Problem 16 ($P_{uplift} = 227.5\text{ kN}$), check the uplift stability of a proposed pad & chimney footing:
+Using the net uplift from Problem 16 ($P_{uplift} = 290.0\text{ kN}$), check the uplift stability of a proposed pad & chimney footing:
 - Depth $D = 3.0\text{ m}$.
 - Pad Footing: $B_0 \times B_0 = 2.2\text{ m} \times 2.2\text{ m}$, pad thickness $t_p = 0.50\text{ m}$.
 - Chimney: $0.50\text{ m} \times 0.50\text{ m}$, height $h_c = 2.50\text{ m}$.

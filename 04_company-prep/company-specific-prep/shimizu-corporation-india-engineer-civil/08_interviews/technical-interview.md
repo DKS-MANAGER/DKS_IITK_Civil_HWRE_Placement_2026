@@ -1,9 +1,9 @@
-# Technical Interview Mastery: 30 Core Questions & Structured Engineering Answers
+ï»¿# Technical Interview Mastery: 30 Core Questions & Structured Engineering Answers
 ## In-Depth Interview Preparation for Shimizu Corporation India - Engineer (Civil)
 
-[![Interview](https://img.shields.io/badge/Interview-Technical%20Mastery-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/technical-interview.md)
-[![Methodology](https://img.shields.io/badge/Framework-Structured%20Engineering%20Approach-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/scenario-based-interview.md)
-[![JD Link](https://img.shields.io/badge/JD%20Mapping-Stage%206%20Technical%20Interview-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Interview](https://img.shields.io/badge/Interview-Technical%20Mastery-blue.svg)](./shimizu-corporation-india-engineer-civil/08_interviews/technical-interview.md)
+[![Methodology](https://img.shields.io/badge/Framework-Structured%20Engineering%20Approach-orange.svg)](./shimizu-corporation-india-engineer-civil/08_interviews/scenario-based-interview.md)
+[![JD Link](https://img.shields.io/badge/JD%20Mapping-Stage%206%20Technical%20Interview-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -33,7 +33,7 @@ When answering technical interview questions before Shimizu's senior constructio
 
 #### Q2: "What is your step-by-step procedure when concrete cubes fail to achieve 28-day characteristic compressive strength?"
 * **Model Answer:**
-  - *Step 1 (Testing Audit):* Immediately verify the calibration certificate of the Compressive Testing Machine (CTM), check cube weight/density ($>2,400 \text{ kg/m³}$), and examine cube failure modes (normal hourglass vs. edge spalling from un-parallel faces).
+  - *Step 1 (Testing Audit):* Immediately verify the calibration certificate of the Compressive Testing Machine (CTM), check cube weight/density ($>2,400 \text{ kg/mï¿½}$), and examine cube failure modes (normal hourglass vs. edge spalling from un-parallel faces).
   - *Step 2 (Statistical Check):* Evaluate test results under IS 456 Table 11 criteria across the 4-sample batch.
   - *Step 3 (Immediate Site Quarantine):* If failure is confirmed, issue an internal NCR and quarantine the affected structural member; halt further superstructure loads on the element.
   - *Step 4 (Non-Destructive Testing):* Conduct joint NDT: Ultrasonic Pulse Velocity (UPV, IS 13311 Part 1) to assess internal homogeneity and Rebound Hammer (IS 13311 Part 2) for surface hardness.
@@ -81,8 +81,8 @@ When answering technical interview questions before Shimizu's senior constructio
   - Super-flat flooring (TR34 FM2 classification) refers to concrete ground slabs with extreme surface regularity to permit high-speed narrow-aisle automated guided vehicles (AGVs) and reach trucks without swaying or tipping.
   - *Execution Sequence:*
     1. Subgrade compacted to $\ge 95\%$ MDD covered by 150 mm Wet Mix Macadam (WMM) and 250-micron vapor barrier.
-    2. Concrete (M35 with steel fibers $30\text{ kg/m³}$) placed using laser-guided screed machines for continuous level accuracy.
-    3. Dry-shake corundum/metallic hardener broadcast at $5.0\text{ kg/m²}$ using mechanical spreaders.
+    2. Concrete (M35 with steel fibers $30\text{ kg/mï¿½}$) placed using laser-guided screed machines for continuous level accuracy.
+    3. Dry-shake corundum/metallic hardener broadcast at $5.0\text{ kg/mï¿½}$ using mechanical spreaders.
     4. Surface consolidated using power trowels and pans to achieve a mirror finish.
     5. Contraction joints sawn within 24 hours at $6 \times 6$ m intervals and sealed with polyurethane sealant.
     6. Floor regularity verified using a specialized floor profiler (Transverse & Longitudinal Property F-meter).
@@ -93,7 +93,7 @@ When answering technical interview questions before Shimizu's senior constructio
 
 #### Q8: "How do you distinguish between an Extra Item and a Quantity Variation in an EPC contract?"
 * **Model Answer:**
-  - **Quantity Variation:** An increase or decrease in the quantity of an item already existing in the contracted BOQ (e.g., foundation concrete increases from 500 m³ to 600 m³ due to deeper founding levels). If within the contractual deviation limit (typically $\pm 25\%$), it is paid at the original contracted unit rate.
+  - **Quantity Variation:** An increase or decrease in the quantity of an item already existing in the contracted BOQ (e.g., foundation concrete increases from 500 mï¿½ to 600 mï¿½ due to deeper founding levels). If within the contractual deviation limit (typically $\pm 25\%$), it is paid at the original contracted unit rate.
   - **Extra Item:** A completely new scope item not contemplated in the tender documents or BOQ (e.g., providing an underground oil-water separator tank). A new unit rate must be established through formal Market Rate Analysis (MRA) incorporating verified material vouchers, labor outputs, equipment costs, 1% water/power, 15% contractor profit & overheads, and GST.
 
 #### Q9: "Explain the difference between CPM Total Float and Free Float, and why total float belongs to the project, not the subcontractor."

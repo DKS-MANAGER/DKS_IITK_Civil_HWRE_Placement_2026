@@ -1,7 +1,8 @@
 # Deloitte USI Campus Selection Process & Assessment Blueprint
 
-> **Process Status**: Standard Campus Hiring Framework `[PUBLIC CANDIDATE REPORT — UNVERIFIED]`  
+> **Process Status**: Standard Campus Hiring Framework `[PREPARATION BENCHMARK / INFERENCE]`  
 > **Evaluation Philosophy**: Measures cognitive aptitude, core coding and data competence, business problem structuring, and cultural alignment.  
+> **Drive Specificity Notice**: Assessment vendor (HirePro vs. AMCAT vs. CoCubes vs. Mettl), sectional time limits, question splits, and recruitment stages represent preparation benchmarks calibrated from recent campus hiring cycles, not confirmed drive parameters for this specific season `[PREPARATION BENCHMARK / INFERENCE]`. Official platform details are confirmed during the Pre-Placement Talk `[UNVERIFIED - PENDING PPT]`.
 
 ---
 
@@ -9,7 +10,7 @@
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                        DELOITTE USI SELECTION FUNNEL                        │
+│                 DELOITTE USI SELECTION FUNNEL [BENCHMARK]                   │
 ├─────────────────────────────────────────────────────────────────────────────┤
 │ 1. Resume Shortlisting & Portal Registration                                │
 │    └── Strict academic threshold verification & ATS parsing                 │
@@ -36,13 +37,12 @@
 
 ---
 
-
 ### 1.1 Documented Assessment Blueprint (HirePro Platform Benchmark)
-Based on Ayush Kumar's verified candidate report (October 2024) and recent campus patterns, the primary screening filter on **HirePro** follows this structure:
+Based on verified public candidate debriefs (October 2024 campus cycles) `[PREPARATION BENCHMARK / INFERENCE]`, the primary screening filter on **HirePro** follows this structure:
 
 ```
 +---------------------------------------------------------------------------------------------------------+
-|                                  HIREPRO ONLINE ASSESSMENT ARCHITECTURE                                 |
+|                        HIREPRO ONLINE ASSESSMENT ARCHITECTURE [PREPARATION BENCHMARK]                   |
 +--------------------------+-----------------------+------------------------------------------------------+
 | Assessment Section       | Questions / Duration  | Core Testing Topics & Scope                          |
 +--------------------------+-----------------------+------------------------------------------------------+
@@ -63,12 +63,13 @@ Based on Ayush Kumar's verified candidate report (October 2024) and recent campu
 +--------------------------+-----------------------+------------------------------------------------------+
 ```
 > [!NOTE]
-> **Assessment Vendor Variants & Platform Nuances**:
-> * **HirePro Benchmark** (`[CANDIDATE-REPORTED]`): 67 total questions (Quant, Logic, Verbal, Tech MCQs, 2 Coding Questions). Proctored with webcam, screen monitoring, and no browser tab-switching.
-> * **PrepInsta Benchmark** (`[GENERAL PRACTICE RESOURCE]`): 90-minute online assessment: Quant + Logic (22 Qs), Verbal (13 Qs), Computer Fundamentals (30 Qs), and Live Coding (2 Qs).
-> * **Legacy AMCAT / CoCubes Papers** (`[GENERAL PRACTICE RESOURCE]`): 4 timed sections with sectional locks (Quant 20 mins, Logic 15 mins, Verbal 15 mins, Technical/Coding 25 mins).
-> * **Total Test Duration & Cutoffs** (`[UNKNOWN - CONFIRM WITH HR]`): Total duration typically ranges from 75 to 90 minutes. Backtracking between sections or questions is locked on certain adaptive platforms. Cutoffs vary by campus pool drive (typically 75–80% sectional accuracy).
+> **Assessment Vendor Variants & Platform Nuances (`[PREPARATION BENCHMARK / INFERENCE]`)**:
+> * **HirePro Benchmark** (`[PREPARATION BENCHMARK / INFERENCE]`): ~67 total questions (Quant, Logic, Verbal, Tech MCQs, 2 Coding Questions). Proctored with webcam, screen monitoring, and restricted tab-switching.
+> * **PrepInsta Benchmark** (`[PREPARATION BENCHMARK / INFERENCE]`): 90-minute online assessment: Quant + Logic (22 Qs), Verbal (13 Qs), Computer Fundamentals (30 Qs), and Live Coding (2 Qs).
+> * **Legacy AMCAT / CoCubes Papers** (`[PREPARATION BENCHMARK / INFERENCE]`): 4 timed sections with sectional locks (Quant 20 mins, Logic 15 mins, Verbal 15 mins, Technical/Coding 25 mins).
+> * **Total Test Duration & Cutoffs** (`[UNVERIFIED - PENDING PPT]`): Total duration typically ranges from 75 to 90 minutes. Backtracking between sections or questions is locked on certain adaptive platforms. Cutoffs vary by campus pool drive (typically 75–80% sectional accuracy).
 
+---
 
 ## 2. Round-by-Round Technical Blueprint
 

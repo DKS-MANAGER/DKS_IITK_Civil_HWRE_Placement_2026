@@ -35,7 +35,7 @@ The following data points are extracted verbatim from the official IIT Kanpur pl
 ### Operational Directives for the Candidate:
 1. **Do Not Presume Automatic Confirmation:** Although the job title is explicitly *"Manager / Team Member – Civil"* and the core responsibilities require civil/structural engineering, do not assume that all M.Tech Civil specializations (HWRE, Geotechnical, Structural, Environmental, Transportation) are confirmed eligible in the portal until verified by the Placement Office `[UNVERIFIED]`.
 2. **Action Item for Placement Office:** Candidate must immediately check with the IIT Kanpur Students' Placement Office (SPO) / Department Placement Coordinator (DPC) to ensure that `M.Tech Civil (Hydraulics & Water Resources Engineering)` is mapped in the master portal whitelist for RNEL.
-3. **Academic Defense:** The candidate possesses a strong Civil Engineering foundation (B.Tech in Civil Engineering from VNIT Nagpur with >60% and M.Tech CGPA ≥ 8.0), fully meeting the baseline academic criteria `[VERIFIED]`.
+3. **Academic Defense:** The candidate possesses a strong Civil Engineering foundation (B.Tech in Civil Engineering from a premier National Institute of Technology (Tier-1 NIT) with >60% and M.Tech CGPA ≥ 8.0), fully meeting the baseline academic criteria `[VERIFIED]`.
 
 ---
 
@@ -56,7 +56,7 @@ The following data points are extracted verbatim from the official IIT Kanpur pl
 
 ### Clarification on Deferred Retention Bonus Ambiguity
 - The proforma states: *"M.Tech/MSc/MS (Research): ₹15 LPA (₹13 LPA fixed + ₹2 LPA variable) and ₹5 lakh deferred bonus after three years"* `[PROFORMA]`.
-- **Ambiguity to Flag:** Is the ₹5.00 Lakh retention bonus amortized into an effective 3-year CTC ($15 	imes 3 + 5 = 50	ext{ Lakh}$ total over 3 years), or is it an additional retention grant outside the ₹15 LPA annual CTC?
+- **Ambiguity to Flag:** Is the ₹5.00 Lakh retention bonus amortized into an effective 3-year CTC ($15 \times 3 + 5 = 50\text{ Lakh}$ total over 3 years), or is it an additional retention grant outside the ₹15 LPA annual CTC?
 - **Directive:** Candidate must treat annual CTC as ₹15.00 LPA for immediate financial comparisons and flag the exact bonus disbursement schedule during HR interview discussions `[INFERENCE]`. Do not infer post-tax in-hand salary.
 
 ---

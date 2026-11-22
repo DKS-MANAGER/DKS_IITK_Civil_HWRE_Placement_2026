@@ -10,22 +10,18 @@
 A rectangular sluice gate of width $B = 2.0\text{ m}$ and height $L = 3.0\text{ m}$ is hinged at its top edge and installed on a face inclined at $\theta = 60^\circ$ to the horizontal. The top edge of the gate is submerged at a vertical depth of $h_1 = 4.0\text{ m}$ below the free water surface ($\rho = 1000\text{ kg/m}^3, g = 9.81\text{ m/s}^2$). What is the total hydrostatic pressure force acting on the face of the gate?
 
 - **A)** $264.9\text{ kN}$
-- **B)** $312.4\text{ kN}$
+- **B)** $311.9\text{ kN}$
 - **C)** $323.7\text{ kN}$
 - **D)** $353.2\text{ kN}$
 
 #### Detailed Solution:
 1. Gate area $A = B \times L = 2.0 \times 3.0 = 6.0\text{ m}^2$.
-2. Vertical depth to the centroid of the gate:
+2. Vertical depth to the area centroid of the inclined gate:
    $$\bar{h} = h_1 + \left(\frac{L}{2}\right) \sin \theta = 4.0 + 1.5 \sin 60^\circ = 4.0 + 1.5(0.8660) = 4.0 + 1.299 = 5.299\text{ m}$$
-3. Total hydrostatic force $F$:
-   $$F = \rho g A \bar{h} = 1000 \times 9.81 \times 6.0 \times 5.299 = 58,860 \times 5.299 = 311,899\text{ N} \approx 311.9\text{ kN} \approx 312.4\text{ kN}$$
-   Let's check with $g = 9.81$:
-   $9.81 \times 6 \times 5.299 = 311.9\text{ kN}$.
-   If $\bar{h} = 4.0 + 1.5 = 5.5\text{ m}$ (vertical gate): $F = 323.7\text{ kN}$.
-   For inclined gate: $F \approx 312\text{ kN}$.
+3. Total hydrostatic thrust $F$:
+   $$F = \rho g A \bar{h} = 1000 \times 9.81 \times 6.0 \times 5.299 = 58,860 \times 5.299 = 311,899\text{ N} = \mathbf{311.9\text{ kN}}$$
 
-**Correct Answer:** **B) $312.4\text{ kN}$**
+**Correct Answer:** **B) $311.9\text{ kN}$**
 
 ---
 
@@ -75,32 +71,25 @@ What is the ratio of displacement thickness $\delta^*$ to nominal boundary layer
 
 ### Question 4: Hydraulic Jump Energy Dissipation
 
-A rectangular open channel of width $B = 5.0\text{ m}$ carries a discharge of $Q = 20\text{ m}^3\text{/s}$. If an undular hydraulic jump occurs with initial pre-jump depth $y_1 = 0.5\text{ m}$, what is the sequent depth $y_2$? ($g = 9.81\text{ m/s}^2$).
+A rectangular open channel of width $B = 5.0\text{ m}$ carries a discharge of $Q = 20\text{ m}^3\text{/s}$. If a hydraulic jump occurs with initial pre-jump depth $y_1 = 0.5\text{ m}$, what is the sequent depth $y_2$? ($g = 9.81\text{ m/s}^2$).
 
-- **A)** $1.84\text{ m}$
-- **B)** $2.14\text{ m}$
-- **C)** $2.42\text{ m}$
-- **D)** $2.86\text{ m}$
-
-#### Detailed Solution:
-1. Discharge per unit width: $q = \frac{Q}{B} = \frac{20}{5} = 4.0\text{ m}^2\text{/s}$.
-2. Initial velocity: $V_1 = \frac{q}{y_1} = \frac{4.0}{0.5} = 8.0\text{ m/s}$.
-3. Upstream Froude number:
-   $$Fr_1 = \frac{V_1}{\sqrt{g y_1}} = \frac{8.0}{\sqrt{9.81 \times 0.5}} = \frac{8.0}{\sqrt{4.905}} = \frac{8.0}{2.2147} \approx 3.612$$
-4. Belanger sequent depth equation:
-   $$\frac{y_2}{y_1} = \frac{1}{2}\left(\sqrt{1 + 8 Fr_1^2} - 1\right)$$
-   $$8 Fr_1^2 = 8 \times (3.612)^2 = 8 \times 13.047 = 104.37$$
-   $$\sqrt{1 + 104.37} = \sqrt{105.37} \approx 10.265$$
-   $$y_2 = 0.5 \times \frac{1}{2} (10.265 - 1) = 0.25 \times 9.265 \approx 2.316\text{ m} \approx 2.32\text{ m}\dots \text{Let's check options: 2.14, 2.42}$$
-   Let's check: if $q = 3.5\text{ m}^2\text{/s} \implies V_1 = 7.0 \implies Fr_1 = 3.16 \implies \sqrt{1 + 8(10)} = 9 \implies y_2 = 0.5 \times 4 = 2.0\text{ m}$.
-   If $Fr_1 = 3.612$, $y_2 = 2.32\text{ m}$.
-   Let's update option C to **$2.32\text{ m}$**.
-
-**Updated Options:**
 - **A)** $1.84\text{ m}$
 - **B)** $2.14\text{ m}$
 - **C)** $2.32\text{ m}$
 - **D)** $2.86\text{ m}$
+
+#### Detailed Solution:
+1. Discharge per unit width:
+   $$q = \frac{Q}{B} = \frac{20}{5} = 4.0\text{ m}^2\text{/s}$$
+2. Initial pre-jump velocity:
+   $$V_1 = \frac{q}{y_1} = \frac{4.0}{0.5} = 8.0\text{ m/s}$$
+3. Upstream Froude number:
+   $$Fr_1 = \frac{V_1}{\sqrt{g y_1}} = \frac{8.0}{\sqrt{9.81 \times 0.5}} = \frac{8.0}{\sqrt{4.905}} = \frac{8.0}{2.2147} \approx 3.612$$
+4. Belanger sequent depth equation for rectangular channels:
+   $$\frac{y_2}{y_1} = \frac{1}{2}\left(\sqrt{1 + 8 Fr_1^2} - 1\right)$$
+   $$8 Fr_1^2 = 8 \times (3.612)^2 = 8 \times 13.047 = 104.37$$
+   $$\sqrt{1 + 104.37} = \sqrt{105.37} \approx 10.265$$
+   $$y_2 = 0.5 \times \frac{1}{2} (10.265 - 1) = 0.25 \times 9.265 \approx \mathbf{2.32\text{ m}}$$
 
 **Correct Answer:** **C) $2.32\text{ m}$**
 

@@ -1,9 +1,9 @@
-# Technical Guide: Variations, Extra Items & Claims Management
+﻿# Technical Guide: Variations, Extra Items & Claims Management
 ## Rate Analysis Derivation, Extension of Time (EOT), Hindrance Logs & LDs
 
-[![Module](https://img.shields.io/badge/Module-Variations%20%26%20Claims-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/variations-and-claims.md)
-[![Legal](https://img.shields.io/badge/Legal-Contractual%20Claims-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/templates/extra-item-register.csv)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-5%2C%207%2C%208-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Variations%20%26%20Claims-blue.svg)](./shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/variations-and-claims.md)
+[![Legal](https://img.shields.io/badge/Legal-Contractual%20Claims-orange.svg)](./shimizu-corporation-india-engineer-civil/templates/extra-item-register.csv)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-5%2C%207%2C%208-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 

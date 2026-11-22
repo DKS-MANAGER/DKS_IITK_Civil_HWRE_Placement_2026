@@ -1,4 +1,4 @@
-# Civil / HWRE Engineering to General Management Bridge
+﻿# Civil / HWRE Engineering to General Management Bridge
 
 > **Strategic Positioning:** Mapping candidate's exact technical profile to the high-stakes Founder's Office mandate.
 
@@ -9,7 +9,7 @@
 | Candidate Technical Research (IIT Kanpur) | Underlying Mathematical / Physics Foundation | Direct Founder's Office Operational Translation |
 | :--- | :--- | :--- |
 | **OpenFOAM CFD & Navier-Stokes Numerical Simulation** | Non-linear partial differential equations, mesh convergence, boundary layer gradients | **Industrial Plant & Assembly Line Balancing:** Modeling factory throughput, Little's Law, queue bottlenecks, and conveyor starvation. |
-| **BridgeRisk Machine Learning (Python, XGBoost, SHAP)** | Tree-based ensemble learning, feature importance attribution, risk scoring | **Customer Churn & Predictive Telemetry:** Predicting battery cell degradation, warranty fraud detection, and D2C lead drop-off. |
+| **Academic Bridge Deterioration Model Machine Learning (Python, XGBoost, SHAP)** | Tree-based ensemble learning, feature importance attribution, risk scoring | **Customer Churn & Predictive Telemetry:** Predicting battery cell degradation, warranty fraud detection, and D2C lead drop-off. |
 | **Hydraulic Flow Routing & Reservoir Flood Sizing** | Dynamic conservation of mass ($I - O = \frac{dS}{dt}$), buffer storage optimization | **Supply Chain & Inventory Buffer Sizing:** Safety stock modeling, warehouse buffer management, and parts logistics flow. |
 | **Stochastic Extreme Event Modeling (IDF / PET Curves)**| Extreme value theory, Poisson return periods, Gumbel distribution | **Operational Risk & Quality Defect Spikes:** Modeling rare automotive component failure modes and field warranty reserves. |
 

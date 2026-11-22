@@ -1,12 +1,18 @@
-﻿# Upgrade Tracker: Action Items & Verification Milestones
+# Upgrade Tracker: Action Items & Verification Milestones
 
-| Task / Deliverable | Status | Verification Result |
-| :--- | :--- | :--- |
-| File Inventory & Structure Mapping | Completed | 13 primary markdown files indexed |
-| Privacy & PII Audit | Completed | Zero personal identifiers across all files |
-| Mathematical & Technical Recalculation | Completed | All 4 timed mock tests & 200 questions verified |
-| Question Bank Metadata Enrichment | Completed | All 200 questions assigned Domain, Difficulty, Time |
-| Analytics Business Case Expansion | Completed | Expanded to 8 fully developed cases with synthetic financials |
-| Candidate Project Defense Integration | Completed | BridgeRisk, Streamflow, IDF Curves, CFD added |
-| Reference Bibliography Creation | Completed | BOOKS, COURSES, DOCS, DATASETS, MAPPING generated |
-| Internal & External Link Validation | Completed | 100% of internal links resolve, external references verified |
+* **Status**: 100% Completed & Verified  
+* **Audit Standard**: Deloitte Analyst Campus Placement 2026–27 Cycle  
+
+---
+
+| Milestone / Deliverable | Priority | Status | Verification Record |
+| :--- | :---: | :---: | :--- |
+| **P0 Placement Facts & CTC Binding** | P0 | Verified | Compensation (₹13 LPA CTC: ₹10L Fixed, ₹2L Bonus, ₹1L Variable) bound to `[USER-PROVIDED PROFORMA]`. Entity & branch eligibility tagged `[UNVERIFIED - PENDING PPT]`. |
+| **P0 Question Bank & Mocks Validation** | P0 | Verified | All 231 questions (31 mock items + 200 practice questions) independently verified; Q1.6 puzzle corrected; 27/27 Python snippets executed; SQL schemas tested. |
+| **P1 Assessment Platform Calibration** | P1 | Verified | Testing platforms (HirePro, AMCAT, CoCubes), sectional timing (75–90 min), and question splits tagged `[PREPARATION BENCHMARK / INFERENCE]`. |
+| **P1 AI/ML & GenAI Technical Depth** | P1 | Verified | Injected $QK^T / \sqrt{d_k}$ variance derivation, HNSW/IVF-PQ indexing, TruLens RAG Triad, prompt security guardrails, and ReAct agent workflows. |
+| **P1 Business Cases & Financial Math** | P1 | Verified | 8 business cases enriched; synthetic financials tagged `[SYNTHETIC CASE DATA]`; ROI, LTV, CAC, DSO, and NPV formulas verified. |
+| **P1 Candidate Academic Positioning** | P1 | Verified | Research framed strictly as academic computational modeling (Python/NumPy/OpenFOAM); removed unverified production claims; tagged `[ACADEMIC COMPUTATIONAL RESEARCH - PROTOTYPE BENCHMARK]`. |
+| **Audit Discrepancy Reconciliation** | P0 | Verified | Reconciled README vs file audit question counts (231 total), file byte sizes on disk, and link breakdown (69 internal + 17 external = 86 total). |
+| **PII & Candidate Privacy Scrub** | P0 | Verified | Zero candidate personal identifiers across all 25 files; generalized to "The Candidate" or "M.Tech Civil (HWRE) postgraduate researcher". |
+| **Automated Validation Script** | P0 | Verified | `validate_deloitte_prep.py` passes 100% of checks with zero warnings or errors. |

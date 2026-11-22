@@ -1,9 +1,9 @@
-# Scenario-Based Technical Interview Playbook: 8 Critical Site Dilemmas
+ï»¿# Scenario-Based Technical Interview Playbook: 8 Critical Site Dilemmas
 ## Structured Engineering Solutions for Practical Industrial Plant Site Crises
 
-[![Module](https://img.shields.io/badge/Module-Scenario%20Interviews-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/08_interviews/scenario-based-interview.md)
-[![Approach](https://img.shields.io/badge/Method-Facts%20%E2%86%92%20Action%20%E2%86%92%20Prevention-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
-[![JD Link](https://img.shields.io/badge/JD%20Mapping-Stage%206%20Technical%20Interview-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/ROLE.md)
+[![Module](https://img.shields.io/badge/Module-Scenario%20Interviews-blue.svg)](./shimizu-corporation-india-engineer-civil/08_interviews/scenario-based-interview.md)
+[![Approach](https://img.shields.io/badge/Method-Facts%20%E2%86%92%20Action%20%E2%86%92%20Prevention-orange.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![JD Link](https://img.shields.io/badge/JD%20Mapping-Stage%206%20Technical%20Interview-green.svg)](./shimizu-corporation-india-engineer-civil/ROLE.md)
 
 ---
 
@@ -34,7 +34,7 @@ Every scenario response must demonstrate engineering leadership through the **7-
 ---
 
 ### Scenario 2: Concrete Work Scheduled, but Reinforcement Inspection is Unapproved `[JD]`
-* **The Situation:** A major concrete pour ($150 \text{ m³}$) is scheduled for 15:00 hrs. At 14:15 hrs, the client's PMC inspector refuses to sign the Pour Card because 3 longitudinal column splice bars have a lap length of $42\phi$ instead of the specified $50\phi$. Transit mixers are queued outside the site gate. Subcontractor pleads to pour anyway.
+* **The Situation:** A major concrete pour ($150 \text{ mï¿½}$) is scheduled for 15:00 hrs. At 14:15 hrs, the client's PMC inspector refuses to sign the Pour Card because 3 longitudinal column splice bars have a lap length of $42\phi$ instead of the specified $50\phi$. Transit mixers are queued outside the site gate. Subcontractor pleads to pour anyway.
 * **Structured Response:**
   1. *Immediate Action:* **Firmly refuse permission to pour.** Concrete placed without an approved Pour Card violates the Project Quality Plan and constitutes uncertified structural work.
   2. *Technical Remediation on Site:* Immediately deploy a skilled bar-bending crew. To rectify the deficient lap length ($42\phi$ vs $50\phi$ on 3 bars), install additional extension splices or perform full-strength certified overlap welding / approved mechanical coupler splices according to IS 456 Clause 26.2.5.2.
@@ -45,7 +45,7 @@ Every scenario response must demonstrate engineering leadership through the **7-
 ---
 
 ### Scenario 3: Subcontractor Demands Payment for an Extra Item Not in BOQ `[JD]`
-* **The Situation:** During foundation backfilling, the subcontractor encountered expansive clay pockets and replaced 600 m³ of soil with imported granular murrum under verbal instructions from Shimizu's junior supervisor. The subcontractor submits a bill for ?4,20,000 as an extra item. The client states murrum was within the contractor's general responsibility.
+* **The Situation:** During foundation backfilling, the subcontractor encountered expansive clay pockets and replaced 600 mï¿½ of soil with imported granular murrum under verbal instructions from Shimizu's junior supervisor. The subcontractor submits a bill for ?4,20,000 as an extra item. The client states murrum was within the contractor's general responsibility.
 * **Structured Response:**
   1. *Fact Finding:* Review contemporary site records: Did the soil investigation report predict expansive clay? Was a written instruction issued? Were initial and final level surveys recorded before backfilling?
   2. *Contractual Verification:* Examine BOQ item descriptions: Does the excavation/backfilling item state *"backfilling with selected excavated earth or approved imported earth where directed"*? If imported earth was specified as inclusive, the claim is contractually invalid.

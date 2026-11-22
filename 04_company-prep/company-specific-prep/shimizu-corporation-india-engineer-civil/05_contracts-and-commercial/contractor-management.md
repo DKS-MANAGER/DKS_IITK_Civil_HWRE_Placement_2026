@@ -1,9 +1,9 @@
-# Technical Guide: Contractor, Labour & Resource Management
+ï»¿# Technical Guide: Contractor, Labour & Resource Management
 ## Prequalification, Labor Deployment, Productivity Norms & Dispute Resolution
 
-[![Module](https://img.shields.io/badge/Module-Contractor%20Management-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contractor-management.md)
-[![Governance](https://img.shields.io/badge/Statutory-CLRA%20%7C%20Minimum%20Wages-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-5%2C%2010-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Contractor%20Management-blue.svg)](./shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contractor-management.md)
+[![Governance](https://img.shields.io/badge/Statutory-CLRA%20%7C%20Minimum%20Wages-orange.svg)](./shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-5%2C%2010-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -22,12 +22,12 @@ Before awarding specialized civil packages on Shimizu sites, vendors are evaluat
 
 | Trade / Activity | Standard Daily Output per Team (8-Hour Shift) | Labor Composition |
 |---|:---:|---|
-| **Earthwork Excavation (Ordinary Soil)** | $2.5-3.0$ m³ | 1 Beldar / Unskilled Helper |
-| **Footing & Raft Shuttering** | $12-15$ m² | 1 Carpenter (Skilled) + 1 Helper |
+| **Earthwork Excavation (Ordinary Soil)** | $2.5-3.0$ mï¿½ | 1 Beldar / Unskilled Helper |
+| **Footing & Raft Shuttering** | $12-15$ mï¿½ | 1 Carpenter (Skilled) + 1 Helper |
 | **Rebar Cutting, Bending & Tying** | $350-450$ kg (0.35-0.45 MT) | 1 Bar Bender (Skilled) + 1 Helper |
-| **RCC Concrete Placement (Pumped)** | $20-25$ m³ | 1 Mason + 4 Helpers (pouring, vibrating, leveling)|
-| **Brick Masonry (230 mm thick)** | $1.25-1.50$ m³ | 1 Mason + 1.5 Helpers |
-| **Internal Cement Plaster (12 mm)** | $8.0-10.0$ m² | 1 Plasterer + 1 Helper |
+| **RCC Concrete Placement (Pumped)** | $20-25$ mï¿½ | 1 Mason + 4 Helpers (pouring, vibrating, leveling)|
+| **Brick Masonry (230 mm thick)** | $1.25-1.50$ mï¿½ | 1 Mason + 1.5 Helpers |
+| **Internal Cement Plaster (12 mm)** | $8.0-10.0$ mï¿½ | 1 Plasterer + 1 Helper |
 
 ---
 

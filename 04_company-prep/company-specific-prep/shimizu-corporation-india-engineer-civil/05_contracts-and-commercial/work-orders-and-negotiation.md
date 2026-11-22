@@ -1,9 +1,9 @@
-# Technical Guide: Work Orders, Procurement & Commercial Negotiation
+﻿# Technical Guide: Work Orders, Procurement & Commercial Negotiation
 ## Scope Exhibits, Commercial Terms, Retention Money & Negotiation Tactics
 
-[![Module](https://img.shields.io/badge/Module-Work%20Orders%20%26%20Negotiation-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/work-orders-and-negotiation.md)
-[![Commercial](https://img.shields.io/badge/Commercial-Dossier%20Drafting-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/templates/contractor-database.csv)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-10-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Work%20Orders%20%26%20Negotiation-blue.svg)](./shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/work-orders-and-negotiation.md)
+[![Commercial](https://img.shields.io/badge/Commercial-Dossier%20Drafting-orange.svg)](./shimizu-corporation-india-engineer-civil/templates/contractor-database.csv)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-10-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 

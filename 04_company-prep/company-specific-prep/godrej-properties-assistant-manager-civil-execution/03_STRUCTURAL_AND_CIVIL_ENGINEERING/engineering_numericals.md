@@ -300,14 +300,16 @@
 ---
 
 ### Q30. Contractor Running Account (RA) Bill Net Payable
-- **Problem:** Contractor submits RA Bill #5 for gross executed work of Rs. 40,00,000. Contract terms: Retention money = 5%, Mobilization advance recovery = 10%, TDS under Income Tax = 2%, TDS under GST = 2%, Work Contract Labor Cess = 1%. Calculate net payable amount.
+- **Problem:** A corporate civil contractor submits Running Account (RA) Bill #5 for gross executed work of Rs. 40,00,000. Contract terms: Retention money = 5% (released after Defect Liability Period), Mobilization advance recovery = 10% pro-rata. Statutory withholdings: TDS under Section 194C of Income Tax Act = 2% (corporate entity), GST TDS under Section 51 of CGST Act = 2% (contract value > Rs. 2.5 Lakhs), Labour Welfare Cess under BOCW Act 1996 = 1%. Note that deductions are contract-dependent and statutory, not universal constants. Calculate the net payable certified amount released to the contractor.
 - **Calculation:**
   - Gross Bill Amount = Rs. 40,00,000
-  - Retention Money (5%) = Rs. 2,00,000
-  - Mobilization Advance Recovery (10%) = Rs. 4,00,000
-  - Subtotal after contract recoveries = Rs. 34,00,000
-  - TDS (2% on gross) = Rs. 80,000
-  - GST TDS (2% on gross) = Rs. 80,000
-  - Labor Cess (1% on gross) = Rs. 40,00,000 \times 1% = Rs. 40,000
-  - Total statutory tax deductions = Rs. 2,00,000
+  - Contractual Recoveries:
+    - Retention Money (5% per contract agreement): $40,00,000 \times 0.05 = \text{Rs. } 2,00,000$
+    - Mobilization Advance Recovery (10% pro-rata per contract): $40,00,000 \times 0.10 = \text{Rs. } 4,00,000$
+    - Subtotal after contract recoveries = $40,00,000 - 2,00,000 - 4,00,000 = \text{Rs. } 34,00,000$
+  - Statutory Tax Deductions:
+    - TDS under Section 194C (2% on gross): $40,00,000 \times 0.02 = \text{Rs. } 80,000$
+    - GST TDS under Section 51 of CGST Act (2% on taxable value): $40,00,000 \times 0.02 = \text{Rs. } 80,000$
+    - Labour Welfare Cess under BOCW Act 1996 (1% on gross): $40,00,000 \times 0.01 = \text{Rs. } 40,000$
+    - Total statutory withholdings: $80,000 + 80,000 + 40,000 = \text{Rs. } 2,00,000$
   - **Net Certified Amount Payable:** Rs. 34,00,000 - Rs. 2,00,000 = **Rs. 32,00,000**

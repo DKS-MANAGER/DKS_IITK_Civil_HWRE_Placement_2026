@@ -70,3 +70,20 @@
 1. **No Direct Structural Design:** The role coordinates and verifies execution; it does not produce new structural CAD/ETABS models.
 2. **No Direct Procurement Bidding:** Procurement tenders are handled by central teams; this role manages on-site consumption and contractor measurements.
 3. **Core Mandate:** On-site execution, progress tracking, budget monitoring, quality control, and stakeholder coordination represent >80% of daily duties.
+
+
+---
+
+## 5. Provenance Triangulation: Proforma vs. Summersault JD vs. Historical CSV
+
+To ensure absolute source integrity and prevent unverified assumptions from contaminating candidate preparation, the following matrix reconciles the primary source documents:
+
+| Parameter | Verified Placement Proforma | Summersault 2027 Operations JD (PDF) | Historical CSV Record (Row 166) | Synthesis & Final Reconciled Status |
+|---|---|---|---|---|
+| **Designation** | Assistant Manager - Civil Execution | Assistant Manager - Civil Execution (Page 6) | Assistant Manager (Civil Execution) | `[PROFORMA]` Confirmed |
+| **Annual CTC** | Rs. 18,00,000 (INR 18 LPA) | Rs. 18 Lacs (Page 6) | Rs. 18,00,000 | `[PROFORMA]` Confirmed fixed CTC |
+| **Joining Bonus** | *Not listed* | *Not listed* | Rs. 3,00,000 (after 6 months) | `[HISTORICAL CSV RECORD - UNCONFIRMED FOR 2026]` |
+| **Retention Bonus** | *Not listed* | *Not listed* | Rs. 3,00,000 (after 24 months) | `[HISTORICAL CSV RECORD - UNCONFIRMED FOR 2026]` |
+| **Academic Eligibility** | *Pending SPO Confirmation Matrix* | Full Time Campus (Cluster A) | Master's in Civil Engineering from Tier-1 College | `[UNVERIFIED - PENDING SPO CONFIRMATION]` for M.Tech HWRE branch eligibility |
+| **Job Nature & Locations** | 100% On-Site Projects; MMR, NCR, BLR, HYD, Pune | 100% On-Site; MMR, NCR, Bangalore, Hyderabad, Pune (Page 6) | On-site Construction Projects | `[PRIMARY-CONFIRMED]` Confirmed |
+| **Internship Track** | *Not applicable for full-time role* | 2 Months; Rs. 25,000/month stipend (Pages 4-5) | *Not listed* | `[PRIMARY-CONFIRMED]` Distinct 2-month summer internship track |

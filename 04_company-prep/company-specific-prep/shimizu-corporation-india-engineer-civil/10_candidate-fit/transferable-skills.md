@@ -1,8 +1,8 @@
-# Transferable Skills Mapping: Fluid Mechanics to Field Construction
+﻿# Transferable Skills Mapping: Fluid Mechanics to Field Construction
 ## Leveraging Hydraulics, Computational Modeling & Data Analytics on Site
 
-[![Skills](https://img.shields.io/badge/Skills-Transferable%20Matrix-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/10_candidate-fit/transferable-skills.md)
-[![Academic Rigor](https://img.shields.io/badge/Research-CFD%20%2F%20Hydraulics%20%E2%86%92%20Site%20Execution-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/ROLE.md)
+[![Skills](https://img.shields.io/badge/Skills-Transferable%20Matrix-blue.svg)](./shimizu-corporation-india-engineer-civil/10_candidate-fit/transferable-skills.md)
+[![Academic Rigor](https://img.shields.io/badge/Research-CFD%20%2F%20Hydraulics%20%E2%86%92%20Site%20Execution-orange.svg)](./shimizu-corporation-india-engineer-civil/ROLE.md)
 
 ---
 

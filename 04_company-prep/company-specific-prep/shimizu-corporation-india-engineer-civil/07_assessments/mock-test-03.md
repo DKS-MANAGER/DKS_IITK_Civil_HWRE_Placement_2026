@@ -1,9 +1,9 @@
-# Mock Test 03: Industrial Sites, Machine Foundations, QA/QC & Scenarios
+ï»¿# Mock Test 03: Industrial Sites, Machine Foundations, QA/QC & Scenarios
 ## Timed Practice Assessment (60 Minutes | 30 Questions | Maximum Marks: 30)
 
-[![Assessment](https://img.shields.io/badge/Mock%20Test-03-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/mock-test-03.md)
-[![Difficulty](https://img.shields.io/badge/Difficulty-Hard%20%28Scenario%20Heavy%29-red.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/technical-question-bank.md)
-[![Coverage](https://img.shields.io/badge/Focus-Factory%20Execution%20%26%20Site%20Dilemmas-purple.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/02_civil-technical/industrial-civil-construction.md)
+[![Assessment](https://img.shields.io/badge/Mock%20Test-03-blue.svg)](./shimizu-corporation-india-engineer-civil/07_assessments/mock-test-03.md)
+[![Difficulty](https://img.shields.io/badge/Difficulty-Hard%20%28Scenario%20Heavy%29-red.svg)](./shimizu-corporation-india-engineer-civil/07_assessments/technical-question-bank.md)
+[![Coverage](https://img.shields.io/badge/Focus-Factory%20Execution%20%26%20Site%20Dilemmas-purple.svg)](./shimizu-corporation-india-engineer-civil/02_civil-technical/industrial-civil-construction.md)
 
 ---
 
@@ -173,7 +173,7 @@
 (D) To collect rainwater from roofs.  
 
 **Q27.** Under IS 1200 Part 2, how is reinforced concrete work in columns measured?  
-(A) From the top of the footing / floor slab to the underside of the upper floor beam or slab, measured in cubic meters (m³).  
+(A) From the top of the footing / floor slab to the underside of the upper floor beam or slab, measured in cubic meters (mï¿½).  
 (B) By the height of the column multiplied by the width of the room.  
 (C) By the weight of rebar inside the column.  
 (D) In running meters of column height.  
@@ -228,7 +228,7 @@
 | **Q24**| **(B)** | A Punch List details minor defects or uncompleted items compiled during pre-handover joint inspections for contractor rectification. | Handover SOP |
 | **Q25**| **(B)** | Roller compaction energy attenuates beyond 250 mm; dumping deep lifts leaves loose voids that cause future settlement under floors. | IS 2720 Compaction |
 | **Q26**| **(B)** | Industrial ETPs treat aggressive chemical wastewater, requiring sulfate-resistant or epoxy-lined reinforced concrete tanks. | Environmental Civil |
-| **Q27**| **(A)** | IS 1200 Part 2: Columns are measured from top of footing/slab to underside of upper beam/slab in cubic meters (m³). | IS 1200 Part 2 |
+| **Q27**| **(A)** | IS 1200 Part 2: Columns are measured from top of footing/slab to underside of upper beam/slab in cubic meters (mï¿½). | IS 1200 Part 2 |
 | **Q28**| **(B)** | PEB steel structures offer fast erection, wide unobstructed column-free spans ($30-60$ m), and reduced foundation dead loads. | PEB Engineering |
 | **Q29**| **(B)** | Halting dewatering causes rapid groundwater recovery; buoyant uplift pressure can crack or float empty underground concrete tanks. | Geotechnical Eng |
 | **Q30**| **(B)** | *Genchi Genbutsu* ("Go and See") demands frontline physical inspection of site realities before making engineering decisions. | Shimizu Culture |

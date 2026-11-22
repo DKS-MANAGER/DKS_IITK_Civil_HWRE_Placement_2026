@@ -1,9 +1,9 @@
-# Construction Method Statement: Reinforced Concrete Machine Foundation
+ï»¿# Construction Method Statement: Reinforced Concrete Machine Foundation
 ## High-Precision Foundation Execution in Industrial Manufacturing Plants
 
-[![Document Type](https://img.shields.io/badge/Document-Method%20Statement-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/04_quality-and-safety/method-statement-foundation.md)
-[![Standards](https://img.shields.io/badge/Standards-IS%20456%20%7C%20IS%202974%20%7C%20IS%2014687-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%2C%203%2C%204%2C%205%2C%2013-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Document Type](https://img.shields.io/badge/Document-Method%20Statement-blue.svg)](./shimizu-corporation-india-engineer-civil/04_quality-and-safety/method-statement-foundation.md)
+[![Standards](https://img.shields.io/badge/Standards-IS%20456%20%7C%20IS%202974%20%7C%20IS%2014687-orange.svg)](./shimizu-corporation-india-engineer-civil/11_resources/indian-standards.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-2%2C%203%2C%204%2C%205%2C%2013-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 
@@ -20,7 +20,7 @@
 
 ## 2. Scope & Applicable Codes
 
-This Method Statement defines the step-by-step procedures, equipment deployment, quality hold points, and safety protocols for executing a $6.0 \text{ m} \times 4.5 \text{ m} \times 1.8 \text{ m}$ ($48.6 \text{ m}³$) reinforced concrete machine foundation with cast-in anchor bolt assemblies.
+This Method Statement defines the step-by-step procedures, equipment deployment, quality hold points, and safety protocols for executing a $6.0 \text{ m} \times 4.5 \text{ m} \times 1.8 \text{ m}$ ($48.6 \text{ m}ï¿½$) reinforced concrete machine foundation with cast-in anchor bolt assemblies.
 
 ### Governing Technical Standards `[STANDARD]`
 - **IS 456:2000:** Code of Practice for Plain and Reinforced Concrete.
@@ -50,8 +50,8 @@ This Method Statement defines the step-by-step procedures, equipment deployment,
 
 ## 4. Plant, Machinery & Tools Required
 
-- Concrete Boom Pump (36 m boom, $60 \text{ m}³/hr$ capacity).
-- Transit Mixers (minimum 4 units of $7 \text{ m}³$ capacity).
+- Concrete Boom Pump (36 m boom, $60 \text{ m}ï¿½/hr$ capacity).
+- Transit Mixers (minimum 4 units of $7 \text{ m}ï¿½$ capacity).
 - Needle Vibrators (2 electric units of 60 mm needle + 2 pneumatic/petrol units of 40 mm needle as standby).
 - Calibrated Total Station and Digital Auto Level.
 - Standby 65 kVA Diesel Generator on dedicated circuit.
@@ -97,7 +97,7 @@ This Method Statement defines the step-by-step procedures, equipment deployment,
 ### 5.4 Formwork & Shuttering (IS 14687)
 1. Use 18 mm film-faced waterproof plywood backed by $100 \times 50 \text{ mm}$ timber runners and double $100 \times 50 \text{ mm}$ steel channel walers.
 2. Tie formwork faces together with high-tensile 16 mm tie rods sheathed in PVC conduit sleeves with plastic cones at both ends.
-3. Diagonal props anchored to ground kicker pegs to resist hydrostatic wet concrete pressure ($P_{max} = 50 \text{ kN/m}²$).
+3. Diagonal props anchored to ground kicker pegs to resist hydrostatic wet concrete pressure ($P_{max} = 50 \text{ kN/m}ï¿½$).
 4. Seal all panel joints with closed-cell 5 mm EVA foam tape to prevent cement slurry leakage (preventing honeycombing).
 
 ### 5.5 Concreting, Pumping & Compaction

@@ -1,9 +1,9 @@
-# Technical Guide: Construction Planning, CPM & PERT
+﻿# Technical Guide: Construction Planning, CPM & PERT
 ## Work Breakdown Structure, Critical Path Method, Float & Resource Leveling
 
-[![Module](https://img.shields.io/badge/Module-Construction%20Planning-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/03_planning-and-execution/construction-planning.md)
-[![Standards](https://img.shields.io/badge/Standards-CPM%20%7C%20PERT%20Theory-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/11_resources/books.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-1%20%26%202-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Construction%20Planning-blue.svg)](./shimizu-corporation-india-engineer-civil/03_planning-and-execution/construction-planning.md)
+[![Standards](https://img.shields.io/badge/Standards-CPM%20%7C%20PERT%20Theory-orange.svg)](./shimizu-corporation-india-engineer-civil/11_resources/books.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-1%20%26%202-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 

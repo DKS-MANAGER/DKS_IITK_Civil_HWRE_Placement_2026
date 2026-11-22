@@ -1,9 +1,9 @@
-# Technical Guide: Site MIS & Management Dashboards
+﻿# Technical Guide: Site MIS & Management Dashboards
 ## Data Architecture, Key Performance Indicators, S-Curves & Risk Registers
 
-[![Module](https://img.shields.io/badge/Module-Site%20MIS%20Dashboards-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/mis-and-dashboard.md)
-[![Controls](https://img.shields.io/badge/Analytics-Excel%20%7C%20Python%20Controls-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/09_case-studies/project-mis.md)
-[![JD Link](https://img.shields.io/badge/JD%20Responsibility-12-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
+[![Module](https://img.shields.io/badge/Module-Site%20MIS%20Dashboards-blue.svg)](./shimizu-corporation-india-engineer-civil/06_project-controls-and-mis/mis-and-dashboard.md)
+[![Controls](https://img.shields.io/badge/Analytics-Excel%20%7C%20Python%20Controls-orange.svg)](./shimizu-corporation-india-engineer-civil/09_case-studies/project-mis.md)
+[![JD Link](https://img.shields.io/badge/JD%20Responsibility-12-green.svg)](./shimizu-corporation-india-engineer-civil/01_company-and-role/jd-to-preparation-matrix.md)
 
 ---
 

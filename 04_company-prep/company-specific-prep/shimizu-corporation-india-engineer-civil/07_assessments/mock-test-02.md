@@ -1,9 +1,9 @@
-# Mock Test 02: Surveying, CPM Scheduling, Contracts, BOQ & Safety
+ï»¿# Mock Test 02: Surveying, CPM Scheduling, Contracts, BOQ & Safety
 ## Timed Practice Assessment (60 Minutes | 30 Questions | Maximum Marks: 30)
 
-[![Assessment](https://img.shields.io/badge/Mock%20Test-02-blue.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/mock-test-02.md)
-[![Difficulty](https://img.shields.io/badge/Difficulty-Moderate%20to%20Hard-orange.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/07_assessments/technical-question-bank.md)
-[![Coverage](https://img.shields.io/badge/Focus-Project%20Execution%20%26%20Commercials-green.svg)](file:///c:/Users/divya/OneDrive/Documents/GitHub/DKS_IITK_Civil_HWRE_Placement_2026/04_company-prep/company-specific-prep/shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contracts-and-boq.md)
+[![Assessment](https://img.shields.io/badge/Mock%20Test-02-blue.svg)](./shimizu-corporation-india-engineer-civil/07_assessments/mock-test-02.md)
+[![Difficulty](https://img.shields.io/badge/Difficulty-Moderate%20to%20Hard-orange.svg)](./shimizu-corporation-india-engineer-civil/07_assessments/technical-question-bank.md)
+[![Coverage](https://img.shields.io/badge/Focus-Project%20Execution%20%26%20Commercials-green.svg)](./shimizu-corporation-india-engineer-civil/05_contracts-and-commercial/contracts-and-boq.md)
 
 ---
 
@@ -173,8 +173,8 @@
 (D) To calculate project profit margin.  
 
 **Q27.** Under IS 1200 (Part 14), what is the unit of measurement for concrete formwork / shuttering?  
-(A) Cubic meters (m³) of concrete supported  
-(B) Square meters (m²) of actual contact surface area between formwork and wet concrete  
+(A) Cubic meters (mï¿½) of concrete supported  
+(B) Square meters (mï¿½) of actual contact surface area between formwork and wet concrete  
 (C) Metric tons of timber used  
 (D) Linear meters of perimeter  
 
@@ -228,7 +228,7 @@
 | **Q24**| **(B)** | Under contract law, an EOT requires contemporary proof that the delay event consumed critical path float. | FIDIC Cl 8.4 |
 | **Q25**| **(B)** | Contemporaneous rainfall logging in the DPR proves adverse weather conditions preventing site operations. | Standard Contract GCC |
 | **Q26**| **(B)** | Prequalification filters competent trade contractors, reducing risks of site abandonment and poor quality. | Shimizu Procurement SOP |
-| **Q27**| **(B)** | IS 1200 Part 14: Formwork is measured in square meters (m²) of actual wet concrete contact area. | IS 1200 Part 14 |
+| **Q27**| **(B)** | IS 1200 Part 14: Formwork is measured in square meters (mï¿½) of actual wet concrete contact area. | IS 1200 Part 14 |
 | **Q28**| **(B)** | Executing verbal changes without written Variation Orders leaves the contractor with no legal basis to claim payment. | Commercial Risk Mgmt |
 | **Q29**| **(B)** | *Seiton* requires systematic arrangement of all materials in labeled locations for instant retrieval and safety. | Japanese 5S Standards |
 | **Q30**| **(B)** | The Project Closeout Dossier contains all As-Builts, O&M manuals, and test certificates for plant operation. | Project Handover SOP |

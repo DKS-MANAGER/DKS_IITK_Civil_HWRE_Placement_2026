@@ -50,7 +50,10 @@ As an ECP in the Civil / Water Resources / Infrastructure track, the engineer re
 
 ---
 
-## 3. Location Dynamics: Bengaluru vs Gurugram
+## 3. Location Dynamics: Bengaluru vs Gurugram [PREPARATION INFERENCE]
+
+> [!NOTE] **Operational Demarcation**
+> While the official placement proforma lists Bangalore and Gurugram as confirmed job locations, the exact project portfolio, client geography, and governing design code distribution across offices outlined below represent preparation inferences derived from public project announcements and global delivery center (GDC) operating models.
 
 While both offices operate under the unified AECOM India umbrella, the technical focus exhibits distinct operational centers of gravity:
 
