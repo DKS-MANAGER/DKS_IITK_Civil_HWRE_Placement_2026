@@ -39,6 +39,7 @@ The `04_company-prep/` layer is organized into seven modular directories:
     +-- ltimindtree/                            # LTIMindtree - Dual-Track GET/PGET (Europe Mfg & Insurance) Pack
         +-- 01_europe-manufacturing-automotive/ # Track 1: Discrete Manufacturing, IIoT & Automotive IT
         `-- 02_europe-insurance/                # Track 2: Insurance Value Chain, Business Analysis & InsurTech
+    +-- reliance-new-energy-civil-structural/   # Reliance New Energy - Manager/Team Member Civil (Transmission up to 765 kV) Pack
 ```
 
 ---

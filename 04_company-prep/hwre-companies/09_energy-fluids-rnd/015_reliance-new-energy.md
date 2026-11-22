@@ -37,10 +37,12 @@ Team Member – Civil/Geotech, Team Member - Thermal/Mechanical
 
 ## 3. Campus Outreach Strategy & Placement Playbook
 
-> **Strategic Directive:** Confirmed IITK recruiter (Jamnagar/Navi Mumbai). Large-scale giga-factory civil foundations, drainage grading, and renewable plant civil. [VERIFIED]
+> **Strategic Directive:** Confirmed IITK recruiter (Jamnagar/Navi Mumbai). Large-scale giga-factory civil foundations, drainage grading, and renewable plant civil. [VERIFIED]  
+> **DEDICATED PREPARATION PACKAGE:** For complete, deep-dive preparation for the **Manager / Team Member – Civil (Transmission Projects up to 765 kV)** role, see the dedicated package: [reliance-new-energy-civil-structural](../../company-specific-prep/reliance-new-energy-civil-structural/README.md).
 
 ### Targeted Preparation Action Items
-1. **Resume Customization**: Highlight specialized course projects (CE641, CE642, CE643) and thesis chapters addressing Team Member – Civil/Geotech, Team Member - Thermal/Mechanical.
+1. **Dedicated Transmission Package**: Master all modules in [reliance-new-energy-civil-structural](../../company-specific-prep/reliance-new-energy-civil-structural/README.md) covering IS 802, IS 5613, PLS-CADD/PLS-TOWER, catenary sag-tension, and pad-chimney foundation uplift.
+2. **Resume Customization**: Highlight specialized course projects (CE641, CE642, CE643) and thesis chapters addressing Team Member – Civil/Geotech, Team Member - Thermal/Mechanical.
 2. **Technical Interview Defense**: Prepare end-to-end derivation of continuity, momentum, and energy equations; be prepared to sketch velocity profiles and hydraulic jump characteristics on the whiteboard.
 3. **Assessment Preparation**: Complete Sectional Diagnostic Tests in [ptitude/tests/section/](../../../01_common/aptitude/mocks/section-tests/section/) and Topic Diagnostics in [ptitude/tests/](../../../01_common/aptitude/mocks/section-tests/).
 4. **Alumni & Outreach Channel**: Leverage IIT Kanpur placement cell outreach teams and alumni networks active across Reliance New Energy engineering divisions.
