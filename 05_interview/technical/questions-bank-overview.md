@@ -1,6 +1,6 @@
 # Question Engine
 
-> **Centralized access to every question bank in the repository.** Questions link back to canonical concept pages — no duplicated answers.
+> **Centralized access to every question bank in the repository.** Questions link back to canonical concept pages - no duplicated answers.
 
 ---
 
@@ -26,11 +26,11 @@
 Every question can be tagged for filtering:
 
 ```
-[P0] [P1] [P2] [P3]          ← Priority
-[CONCEPT] [WHY] [WHAT-IF]    ← Question type
-[NUMERICAL] [APPLICATION]    ← Application
-[TRICK] [ADVANCED]           ← Difficulty
-[PROJECT] [SOFTWARE]         ← Context
+[P0] [P1] [P2] [P3]          ? Priority
+[CONCEPT] [WHY] [WHAT-IF]    ? Question type
+[NUMERICAL] [APPLICATION]    ? Application
+[TRICK] [ADVANCED]           ? Difficulty
+[PROJECT] [SOFTWARE]         ? Context
 ```
 
 ---
@@ -39,14 +39,14 @@ Every question can be tagged for filtering:
 
 | Topic | Question Bank | Source |
 |:------|:--------------|:-------|
-| Hydraulics | [hydraulics.md](../../02_core/hwre/hydraulics/hydraulics.md) | Sections A–G |
-| Open Channel Flow | [open-channel-flow.md](../../02_core/hwre/open_channel_flow/open-channel-flow.md) | Sections A–G |
-| Hydrology | [hydrology.md](../../02_core/hwre/hydrology/hydrology.md) | Sections A–G |
-| Water Resources | [water-resources-engineering.md](../../02_core/hwre/water_resources/water-resources-engineering.md) | Sections A–G |
-| Structures | [structures.md](../../02_core/civil-engineering/structures/structures.md) | Sections A–D |
-| Geotechnical | [geotechnical.md](../../02_core/civil-engineering/geotechnical/geotechnical.md) | Sections A–D |
-| Environmental | [environmental-engineering.md](../../02_core/civil-engineering/environmental/environmental-engineering.md) | Sections A–G |
-| Transportation | [transportation-engineering.md](../../02_core/civil-engineering/transportation/transportation-engineering.md) | Sections A–G |
+| Hydraulics | [hydraulics.md](../../02_core/hwre/hydraulics/hydraulics.md) | Sections A-G |
+| Open Channel Flow | [open-channel-flow.md](../../02_core/hwre/open_channel_flow/open-channel-flow.md) | Sections A-G |
+| Hydrology | [hydrology.md](../../02_core/hwre/hydrology/hydrology.md) | Sections A-G |
+| Water Resources | [water-resources-engineering.md](../../02_core/hwre/water_resources/water-resources-engineering.md) | Sections A-G |
+| Structures | [structures.md](../../02_core/civil-engineering/structures/structures.md) | Sections A-D |
+| Geotechnical | [geotechnical.md](../../02_core/civil-engineering/geotechnical/geotechnical.md) | Sections A-D |
+| Environmental | [environmental-engineering.md](../../02_core/civil-engineering/environmental/environmental-engineering.md) | Sections A-G |
+| Transportation | [transportation-engineering.md](../../02_core/civil-engineering/transportation/transportation-engineering.md) | Sections A-G |
 
 ---
 
@@ -141,7 +141,7 @@ Every question can be tagged for filtering:
 | Consulting | [07_practice-and-cases.md](../../03_non_core/consulting/07_practice-and-cases.md) |
 | Case Frameworks | [framework-library.md](../../05_interview/case-interview/case-interviews/framework-library.md) |
 | Guesstimates | [guesstimate-guide.md](../../05_interview/case-interview/guesstimates/guesstimate-guide.md) |
-| Data Analyst | [statistics-practice.md](../03_non_core/analytics/data-analyst/statistics-practice.md) |
+| Data Analyst | [statistics-practice.md](../../03_non_core/analytics/data-analyst) |
 | SQL | [sql-practice.md](../../03_non_core/analytics/business-analyst/04_data-and-analytics/sql-practice.md) |
 | Aptitude | [aptitude-basics.md](../../01_common/aptitude/quantitative/README.md) |
 
@@ -149,8 +149,8 @@ Every question can be tagged for filtering:
 
 ## How to Add a Question
 
-1. **Find the canonical concept page** — do not duplicate the explanation
-2. **Add the question** to the appropriate section (A–G) of the subject guide
+1. **Find the canonical concept page** - do not duplicate the explanation
+2. **Add the question** to the appropriate section (A-G) of the subject guide
 3. **Tag it** with priority and type
 4. **Link it** from this index if it's high-value
 
@@ -158,5 +158,5 @@ Every question can be tagged for filtering:
 
 ---
 
-> **Back to:** [Start Here](../../docs/start-here.md) · [Control Panel](../../docs/placement-control-panel.md) · [Main README](../README.md)
+> **Back to:** [Start Here](../../docs/start-here.md)  [Control Panel](../../docs/placement-control-panel.md)  [Main README](../README.md)
 

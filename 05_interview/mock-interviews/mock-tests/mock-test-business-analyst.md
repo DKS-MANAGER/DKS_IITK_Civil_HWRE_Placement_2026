@@ -1,10 +1,10 @@
-# Mock Test — Business Analyst
+# Mock Test - Business Analyst
 
-> **Timed test:** 60 minutes · 3 sections · 50 marks. Simulates a business analyst technical round (SQL + business case + communication).
+> **Timed test:** 60 minutes  3 sections  50 marks. Simulates a business analyst technical round (SQL + business case + communication).
 
 ---
 
-## Section A — SQL & Data (5 × 4 = 20 marks) · 20 min
+## Section A - SQL & Data (5  4 = 20 marks)  20 min
 
 Given tables `sales(transaction_id, product_id, region, amount, date)` and `products(product_id, category, price)`:
 
@@ -16,7 +16,7 @@ Given tables `sales(transaction_id, product_id, region, amount, date)` and `prod
 
 ---
 
-## Section B — Business Case (2 × 8 = 16 marks) · 20 min
+## Section B - Business Case (2  8 = 16 marks)  20 min
 
 **Q1.** A retail chain wants to increase revenue by 20%. Build a framework covering customer, product, pricing, and channel levers.
 
@@ -24,7 +24,7 @@ Given tables `sales(transaction_id, product_id, region, amount, date)` and `prod
 
 ---
 
-## Section C — Communication / Behavioral (2 × 7 = 14 marks) · 20 min
+## Section C - Communication / Behavioral (2  7 = 14 marks)  20 min
 
 1. "Explain a complex analysis you did to a non-technical stakeholder." (7 marks)
 2. "Tell me about a time you identified a business problem through data." (STAR, 7 marks)
@@ -52,19 +52,19 @@ Given tables `sales(transaction_id, product_id, region, amount, date)` and `prod
 
 | Section | Max | Your Score |
 |:--------|:---:|:----------:|
-| A — SQL & Data | 20 | |
-| B — Business Case | 16 | |
-| C — Communication | 14 | |
+| A - SQL & Data | 20 | |
+| B - Business Case | 16 | |
+| C - Communication | 14 | |
 | **Total** | **50** | |
 
-**Rating:** 40+ Excellent · 30–39 Good · 20–29 Needs Work · <20 Revisit SQL/business
+**Rating:** 40+ Excellent  30-39 Good  20-29 Needs Work  <20 Revisit SQL/business
 
 ---
 
 ## Related
 
 - [Role Study Plan](../../../02_core/civil-engineering/environmental/role-study-plan.md)
-- [BA Overview](../../03_non_core/analytics/business-analyst/ba-overview.md)
+- [BA Overview](../../../03_non_core/analytics/business-analyst)
 - [SQL Practice](../../../03_non_core/analytics/business-analyst/04_data-and-analytics/sql-practice.md)
 - [Mock Test Hub](README.md)
 

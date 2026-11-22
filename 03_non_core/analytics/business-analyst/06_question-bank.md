@@ -159,7 +159,14 @@ WHERE row_id IN ((total_rows + 1)/2, (total_rows + 2)/2);
 ```
 
 ### Q12 [P1][SQL]: Explain the SQL execution order.
-1. `FROM` & `JOIN` $ightarrow$ 2. `WHERE` $ightarrow$ 3. `GROUP BY` $ightarrow$ 4. `HAVING` $ightarrow$ 5. `SELECT` $ightarrow$ 6. `DISTINCT` $ightarrow$ 7. `ORDER BY` $ightarrow$ 8. `LIMIT / OFFSET`.
+1. `FROM` & `JOIN` $
+\rightarrow$ 2. `WHERE` $
+\rightarrow$ 3. `GROUP BY` $
+\rightarrow$ 4. `HAVING` $
+\rightarrow$ 5. `SELECT` $
+\rightarrow$ 6. `DISTINCT` $
+\rightarrow$ 7. `ORDER BY` $
+\rightarrow$ 8. `LIMIT / OFFSET`.
 *(Aliasing defined in SELECT cannot be used in WHERE because WHERE executes before SELECT).*
 
 ### Q13 [P1][SQL]: Query to find consecutive active days (login streaks $\ge 3$ consecutive days).
@@ -205,7 +212,9 @@ FROM RankedOrders WHERE rnk = 2;
 `=LEFT(A2, FIND(" ", A2) - 1)`
 
 ### Q22 [P1][EXCEL]: How would you dynamically highlight all revenue cells that are below the 20th percentile?
-- Use Conditional Formatting $ightarrow$ New Rule $ightarrow$ Format values that rank in bottom $20\%$.
+- Use Conditional Formatting $
+\rightarrow$ New Rule $
+\rightarrow$ Format values that rank in bottom $20\%$.
 
 ### Q23 [P0][EXCEL]: Explain the difference between `COUNT`, `COUNTA`, and `COUNTBLANK`.
 - `COUNT`: Counts cells containing numbers.
@@ -305,7 +314,11 @@ FROM RankedOrders WHERE rnk = 2;
   3. *Isolate*: External factors (severe storm, festival, public holiday) vs Internal factors (buggy app release, push notification gateway failure, payment gateway downtime).
 
 ### Q47 [P0][CASE]: "Checkout conversion rate dropped from 4.5% to 3.2% after a redesign. Diagnose."
-- **Approach**: Deconstruct checkout funnel: Cart $ightarrow$ Address $ightarrow$ Payment Selection $ightarrow$ OTP $ightarrow$ Success. Isolate step drop-off; evaluate payment gateway latency and auto-fill friction.
+- **Approach**: Deconstruct checkout funnel: Cart $
+\rightarrow$ Address $
+\rightarrow$ Payment Selection $
+\rightarrow$ OTP $
+\rightarrow$ Success. Isolate step drop-off; evaluate payment gateway latency and auto-fill friction.
 
 ### Q48 [P1][CASE]: "Average Order Value (AOV) increased by 20%, but total daily revenue dropped by 10%. Why?"
 - **Approach**: $\text{Revenue} = \text{Orders} \times \text{AOV}$. If AOV rose $20\%$ ($1.20$) and Revenue fell $10\%$ ($0.90$), Total Orders fell by $1 - \frac{0.90}{1.20} = 25\%$. Price increases or removal of low-cost entry SKUs crushed transaction volume.
@@ -317,7 +330,11 @@ FROM RankedOrders WHERE rnk = 2;
 - **Approach**: Evaluate lead quality source (paid ads vs organic), product onboarding tour friction, time-to-first-value (Aha moment), and trial length changes.
 
 ### Q51 [P1][CASE]: "Quick-commerce 10-minute delivery SLA compliance dropped from 95% to 78%. Diagnose."
-- **Approach**: Deconstruct delivery timeline: Order Placement $ightarrow$ Dark Store Picking (seconds) $ightarrow$ Packing $ightarrow$ Rider Handover $ightarrow$ Last-Mile Transit. Check picking staffing deficit vs rider supply deficit vs weather.
+- **Approach**: Deconstruct delivery timeline: Order Placement $
+\rightarrow$ Dark Store Picking (seconds) $
+\rightarrow$ Packing $
+\rightarrow$ Rider Handover $
+\rightarrow$ Last-Mile Transit. Check picking staffing deficit vs rider supply deficit vs weather.
 
 ### Q52 [P2][CASE]: "Search-to-click conversion on an e-commerce platform fell 15% while total search volume grew 30%."
 - **Approach**: Marketing campaign brought low-intent exploratory traffic, or search algorithm ranking returned zero/irrelevant results for newly searched long-tail keywords.
@@ -336,7 +353,10 @@ FROM RankedOrders WHERE rnk = 2;
 ## Section 6: Behavioral & Civil-to-BA Fit
 
 ### Q56 [P0][FIT]: "Tell me about yourself in 90 seconds."
-- Structure: Academic foundation at IIT Kanpur $ightarrow$ Quantitative & modeling research projects $ightarrow$ Data analytics / software proficiency $ightarrow$ Passion for business problem solving.
+- Structure: Academic foundation at IIT Kanpur $
+\rightarrow$ Quantitative & modeling research projects $
+\rightarrow$ Data analytics / software proficiency $
+\rightarrow$ Passion for business problem solving.
 
 ### Q57 [P0][FIT]: "Why do you want to join our firm as a Business Analyst rather than pursuing Civil Engineering?"
 - Emphasize love for quantitative modeling, statistical decision-making, and high-velocity business impact. (See [05_interview-preparation.md](05_interview-preparation.md) for verbatim script).

@@ -35,8 +35,8 @@
 
 This Data Analyst module directly integrates with canonical preparation tracks across the repository:
 
-* **SQL Heavy Practice Suite**: [`../../../04_company-prep/company-specific-prep/citicorp-aim-analytics/02_SQL_DATA_MANIPULATION.md`](../../../04_company-prep/company-specific-prep/citicorp-aim-analytics/02_SQL_DATA_MANIPULATION.md)
-* **Statistical Foundations**: [`../../../04_company-prep/company-specific-prep/citicorp-aim-analytics/01_STATISTICS_PROBABILITY.md`](../../../04_company-prep/company-specific-prep/citicorp-aim-analytics/01_STATISTICS_PROBABILITY.md)
+* **SQL Heavy Practice Suite**: [`../../../04_company-prep/company-specific-prep/citicorp-aim-analytics/02_SQL_DATABASE_ARCH_AND_BANKING_DATA_MANIPULATION.md`](../../../04_company-prep/company-specific-prep/citicorp-aim-analytics/02_SQL_DATABASE_ARCH_AND_BANKING_DATA_MANIPULATION.md)
+* **Statistical Foundations**: [`../../../04_company-prep/company-specific-prep/citicorp-aim-analytics/01_STATISTICS_PROBABILITY_AND_BANKING_RISK.md`](../../../04_company-prep/company-specific-prep/citicorp-aim-analytics/01_STATISTICS_PROBABILITY_AND_BANKING_RISK.md)
 * **Consulting & Analytical Math**: [`../../../01_common/placement-math/`](../../../01_common/placement-math/)
 * **Quantitative Aptitude Drills**: [`../../../01_common/aptitude/quantitative/`](../../../01_common/aptitude/quantitative/)
 * **Interview Framework Library**: [`../../../05_interview/case-interview/case-interviews/framework-library.md`](../../../05_interview/case-interview/case-interviews/framework-library.md)

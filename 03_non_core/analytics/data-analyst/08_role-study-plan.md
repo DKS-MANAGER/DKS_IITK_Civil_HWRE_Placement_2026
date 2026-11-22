@@ -27,7 +27,7 @@
   - Practice offset functions: `LAG()` and `LEAD()` with explicit default values.
   - Understand window frame semantics: `ROWS BETWEEN N PRECEDING AND CURRENT ROW`.
 * **Day 5–7: CTEs, Subqueries & Complex Aggregations**:
-  - Solve 15 real-world queries in [`../citicorp-aim-analytics/02_SQL_DATA_MANIPULATION.md`](../../../04_company-prep/company-specific-prep/citicorp-aim-analytics/02_SQL_DATA_MANIPULATION.md).
+  - Solve 15 real-world queries in [`../citicorp-aim-analytics/02_SQL_DATABASE_ARCH_AND_BANKING_DATA_MANIPULATION.md`](../../../04_company-prep/company-specific-prep/citicorp-aim-analytics/02_SQL_DATABASE_ARCH_AND_BANKING_DATA_MANIPULATION.md).
   - Practice deduplication patterns and running cumulative metrics.
   - **Milestone Output**: 40 complex SQL queries written and validated without errors.
 

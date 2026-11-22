@@ -1,101 +1,146 @@
 # 04. Analytics: Tools, Technical Stack & Computational Methods
 
-> Pure Analytics & Decision Science technical stack: Python (NumPy, Pandas, Scikit-learn), SQL, Applied Statistics, and Power BI / Tableau dashboard architectures.
+> **Scope:** Production Python analytics stack, Statsmodels diagnostics, Scipy hypothesis testing, and advanced analytical SQL.
+> **Verified Environment:** Python 3.10+, NumPy 1.24+, Pandas 2.0+, Scikit-learn 1.3+, Statsmodels 0.14+.
+> **Standard References:** Official Documentation [DOC-001] to [DOC-007].
 
 ---
 
-## 1. Python for Data Analytics & Wrangling
+## 1. Production Python Computational Patterns
 
-Analytics professionals use Python for exploratory data analysis (EDA), data wrangling, cohort computation, and machine learning.
+### 1.1 Statistical Hypothesis Testing & Diagnostics (`scipy.stats` & `statsmodels`)
 
 ```python
 import numpy as np
 import pandas as pd
-import scipy.stats as stats
-from sklearn.ensemble import RandomForestClassifier
-from sklearn.model_selection import train_test_split
-from sklearn.metrics import roc_auc_score, classification_report
+from scipy import stats
+import statsmodels.api as sm
+from statsmodels.stats.diagnostic import het_breuschpagan
+from statsmodels.stats.outliers_influence import variance_inflation_factor
 
-# 1. COHORT RETENTION MATRIX COMPUTATION
-def compute_cohort_retention(df):
-    # df columns: ['user_id', 'order_date']
-    df['order_month'] = df['order_date'].dt.to_period('M')
-    df['cohort_month'] = df.groupby('user_id')['order_date'].transform('min').dt.to_period('M')
-    
-    cohort_data = df.groupby(['cohort_month', 'order_month']).agg(n_users=('user_id', 'nunique')).reset_index()
-    cohort_data['period_number'] = (cohort_data['order_month'] - cohort_data['cohort_month']).apply(lambda x: x.n)
-    
-    cohort_pivot = cohort_data.pivot(index='cohort_month', columns='period_number', values='n_users')
-    cohort_size = cohort_pivot.iloc[:, 0]
-    retention_matrix = cohort_pivot.divide(cohort_size, axis=0) * 100
-    return retention_matrix
+# 1. Independent Two-Sample Welch's t-test (unequal variances)
+def run_ab_test(control_metrics, treatment_metrics, alpha=0.05):
+    t_stat, p_val = stats.ttest_ind(treatment_metrics, control_metrics, equal_var=False)
+    diff = np.mean(treatment_metrics) - np.mean(control_metrics)
+    se = np.sqrt(np.var(control_metrics, ddof=1)/len(control_metrics) + 
+                 np.var(treatment_metrics, ddof=1)/len(treatment_metrics))
+    ci_low = diff - stats.t.ppf(1 - alpha/2, df=len(control_metrics)+len(treatment_metrics)-2) * se
+    ci_high = diff + stats.t.ppf(1 - alpha/2, df=len(control_metrics)+len(treatment_metrics)-2) * se
+    return {"mean_diff": diff, "p_value": p_val, "ci_95": (ci_low, ci_high), "significant": p_val < alpha}
 
-# 2. TWO-SAMPLE PROPORTION A/B TEST EVALUATION
-def evaluate_ab_test(conversions_A, visitors_A, conversions_B, visitors_B, alpha=0.05):
-    p_A = conversions_A / visitors_A
-    p_B = conversions_B / visitors_B
-    p_pooled = (conversions_A + conversions_B) / (visitors_A + visitors_B)
+# 2. Linear Regression Diagnostics (OLS, VIF, Heteroskedasticity)
+def evaluate_ols_diagnostics(X, y):
+    X_const = sm.add_constant(X)
+    model = sm.OLS(y, X_const).fit()
     
-    se = np.sqrt(p_pooled * (1 - p_pooled) * (1/visitors_A + 1/visitors_B))
-    z_score = (p_B - p_A) / se
-    p_value = 2 * (1 - stats.norm.cdf(abs(z_score)))
+    # Multicollinearity Check: VIF
+    vif_data = pd.DataFrame()
+    vif_data["feature"] = X_const.columns
+    vif_data["VIF"] = [variance_inflation_factor(X_const.values, i) for i in range(X_const.shape[1])]
     
-    relative_lift = ((p_B - p_A) / p_A) * 100
+    # Heteroskedasticity Check: Breusch-Pagan Test
+    _, bp_pvalue, _, _ = het_breuschpagan(model.resid, X_const)
+    
     return {
-        "p_A": p_A, "p_B": p_B, "lift_pct": relative_lift,
-        "z_stat": z_score, "p_value": p_value,
-        "is_significant": p_value < alpha
+        "summary": model.summary(),
+        "vif": vif_data,
+        "heteroskedasticity_p": bp_pvalue,  # p < 0.05 indicates heteroskedasticity
+        "model_params": model.params
     }
 ```
 
+### 1.2 CUPED Implementation in Pandas
+
+```python
+def apply_cuped(df, metric_col, covariate_col, variant_col):
+    """
+    df: DataFrame containing experiment users
+    metric_col: Post-experiment metric (Y)
+    covariate_col: Pre-experiment metric (X)
+    variant_col: 0 for Control, 1 for Treatment
+    """
+    cov_xy = df[[metric_col, covariate_col]].cov().iloc[0, 1]
+    var_x = df[covariate_col].var()
+    theta = cov_xy / var_x
+    
+    mean_x = df[covariate_col].mean()
+    df["metric_cuped"] = df[metric_col] - theta * (df[covariate_col] - mean_x)
+    
+    # Calculate variance reduction percentage
+    orig_var = df[metric_col].var()
+    cuped_var = df["metric_cuped"].var()
+    pct_reduction = (1 - cuped_var / orig_var) * 100
+    
+    return df, pct_reduction
+```
+
 ---
 
-## 2. Advanced SQL for Analytics & Decision Science
+## 2. Advanced Analytical SQL for Analytics Consultants
 
-### 1. Complex User Funnel Conversion Query
+All queries adhere to PostgreSQL 15+ standards.
+
+### 2.1 Retention Cohort Matrix Analysis
 ```sql
-WITH UserFunnel AS (
+WITH user_first_activity AS (
     SELECT 
         user_id,
-        MAX(CASE WHEN event_type = 'page_view' THEN 1 ELSE 0 END) AS step_1_view,
-        MAX(CASE WHEN event_type = 'add_to_cart' THEN 1 ELSE 0 END) AS step_2_cart,
-        MAX(CASE WHEN event_type = 'checkout_start' THEN 1 ELSE 0 END) AS step_3_checkout,
-        MAX(CASE WHEN event_type = 'purchase_success' THEN 1 ELSE 0 END) AS step_4_purchase
-    FROM EventLogs
-    WHERE event_timestamp >= CURRENT_DATE - INTERVAL '30 days'
+        DATE_TRUNC('month', MIN(activity_date)) AS cohort_month
+    FROM user_activities
     GROUP BY user_id
+),
+activity_periods AS (
+    SELECT 
+        a.user_id,
+        u.cohort_month,
+        DATE_TRUNC('month', a.activity_date) AS activity_month,
+        (EXTRACT(YEAR FROM a.activity_date) - EXTRACT(YEAR FROM u.cohort_month)) * 12 +
+        (EXTRACT(MONTH FROM a.activity_date) - EXTRACT(MONTH FROM u.cohort_month)) AS period_number
+    FROM user_activities a
+    JOIN user_first_activity u ON a.user_id = u.user_id
+),
+cohort_sizes AS (
+    SELECT cohort_month, COUNT(DISTINCT user_id) AS cohort_size
+    FROM user_first_activity
+    GROUP BY cohort_month
 )
 SELECT 
-    COUNT(user_id) AS total_visitors,
-    SUM(step_1_view) AS step_1_views,
-    SUM(step_2_cart) AS step_2_carts,
-    SUM(step_3_checkout) AS step_3_checkouts,
-    SUM(step_4_purchase) AS step_4_purchases,
-    ROUND(100.0 * SUM(step_2_cart) / NULLIF(SUM(step_1_view), 0), 2) AS view_to_cart_pct,
-    ROUND(100.0 * SUM(step_4_purchase) / NULLIF(SUM(step_3_checkout), 0), 2) AS checkout_to_purchase_pct,
-    ROUND(100.0 * SUM(step_4_purchase) / COUNT(user_id), 2) AS overall_conversion_pct
-FROM UserFunnel;
+    p.cohort_month,
+    s.cohort_size,
+    p.period_number,
+    COUNT(DISTINCT p.user_id) AS active_users,
+    ROUND(COUNT(DISTINCT p.user_id)::NUMERIC / s.cohort_size * 100.0, 2) AS retention_rate_pct
+FROM activity_periods p
+JOIN cohort_sizes s ON p.cohort_month = s.cohort_month
+GROUP BY p.cohort_month, s.cohort_size, p.period_number
+ORDER BY p.cohort_month, p.period_number;
 ```
 
-### 2. Rolling 7-Day Active Users & Churn Prediction Query
+### 2.2 User Funnel Drop-off Analysis with Window Functions
 ```sql
+WITH funnel_steps AS (
+    SELECT 
+        user_id,
+        session_id,
+        MAX(CASE WHEN step_name = 'home_page' THEN 1 ELSE 0 END) AS step_1_home,
+        MAX(CASE WHEN step_name = 'product_detail' THEN 1 ELSE 0 END) AS step_2_detail,
+        MAX(CASE WHEN step_name = 'add_to_cart' THEN 1 ELSE 0 END) AS step_3_cart,
+        MAX(CASE WHEN step_name = 'checkout_init' THEN 1 ELSE 0 END) AS step_4_checkout,
+        MAX(CASE WHEN step_name = 'purchase_complete' THEN 1 ELSE 0 END) AS step_5_purchase
+    FROM web_events
+    WHERE event_timestamp >= CURRENT_DATE - INTERVAL '30 days'
+    GROUP BY user_id, session_id
+)
 SELECT 
-    date,
-    COUNT(DISTINCT user_id) as daily_active_users,
-    COUNT(DISTINCT user_id) - LAG(COUNT(DISTINCT user_id), 7) OVER (ORDER BY date) as wow_change_dau
-FROM DailyUserActivity
-GROUP BY date
-ORDER BY date;
+    COUNT(*) AS total_sessions,
+    SUM(step_1_home) AS s1_home_count,
+    SUM(step_2_detail) AS s2_detail_count,
+    ROUND(SUM(step_2_detail)::NUMERIC / NULLIF(SUM(step_1_home), 0) * 100.0, 2) AS s1_to_s2_pct,
+    SUM(step_3_cart) AS s3_cart_count,
+    ROUND(SUM(step_3_cart)::NUMERIC / NULLIF(SUM(step_2_detail), 0) * 100.0, 2) AS s2_to_s3_pct,
+    SUM(step_4_checkout) AS s4_checkout_count,
+    ROUND(SUM(step_4_checkout)::NUMERIC / NULLIF(SUM(step_3_cart), 0) * 100.0, 2) AS s3_to_s4_pct,
+    SUM(step_5_purchase) AS s5_purchase_count,
+    ROUND(SUM(step_5_purchase)::NUMERIC / NULLIF(SUM(step_4_checkout), 0) * 100.0, 2) AS s4_to_s5_pct
+FROM funnel_steps;
 ```
-
----
-
-## 3. Power BI & Tableau Executive Dashboards
-
-### Core Dashboard Design Standards:
-1. **Summary KPI Cards (Top Banner)**: Revenue, Orders, Active Users, Conversion Rate, AOV with comparison against prior period ($\Delta$ MoM / YoY).
-2. **Interactive Filters (Slicers)**: Date range, Platform (iOS, Android, Web), Customer Cohort (New vs Repeat), Geographic Tier.
-3. **Primary Visuals**:
-   - Time-series trend (Daily / Weekly metric movement).
-   - Cohort retention heatmap (Month-0 to Month-12 decay).
-   - Categorical breakdown (Pareto bar chart of top revenue drivers).

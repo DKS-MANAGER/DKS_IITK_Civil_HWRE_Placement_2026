@@ -1,10 +1,10 @@
-# Mock Test — Risk
+# Mock Test - Risk
 
-> **Timed test:** 60 minutes · 3 sections · 50 marks. Simulates a risk/quant technical round (risk analytics, credit risk, market risk roles).
+> **Timed test:** 60 minutes  3 sections  50 marks. Simulates a risk/quant technical round (risk analytics, credit risk, market risk roles).
 
 ---
 
-## Section A — Technical MCQ (10 × 2 = 20 marks) · 15 min
+## Section A - Technical MCQ (10  2 = 20 marks)  15 min
 
 1. Value at Risk (VaR) measures:
    - (a) Maximum loss at a given confidence level
@@ -68,17 +68,17 @@
 
 ---
 
-## Section B — Numerical (3 × 8 = 24 marks) · 30 min
+## Section B - Numerical (3  8 = 24 marks)  30 min
 
 **Q1.** A portfolio has an expected return of 12% and a standard deviation of 20%. If the risk-free rate is 5%, find the Sharpe ratio.
 
-**Q2.** A bank's daily portfolio returns have a mean of 0 and standard deviation of ₹2 Cr. Estimate the 1-day 95% VaR (assume normal distribution, z = 1.645).
+**Q2.** A bank's daily portfolio returns have a mean of 0 and standard deviation of ?2 Cr. Estimate the 1-day 95% VaR (assume normal distribution, z = 1.645).
 
 **Q3.** A loan portfolio has a 2% default rate and 40% loss given default. Find the expected loss as a percentage of exposure.
 
 ---
 
-## Section C — Behavioral / HR (2 × 3 = 6 marks) · 15 min
+## Section C - Behavioral / HR (2  3 = 6 marks)  15 min
 
 1. "Describe a time you identified and mitigated a risk." (STAR)
 2. "Why risk management, and how does your analytical background help?" (Motivation)
@@ -90,9 +90,9 @@
 **Section A:** 1-a, 2-a, 3-a, 4-a, 5-a, 6-a, 7-a, 8-a, 9-a, 10-a
 
 **Section B:**
-- Q1: Sharpe = (12% − 5%)/20% = 0.35.
-- Q2: VaR = 1.645 × 2 = ₹3.29 Cr.
-- Q3: Expected loss = PD × LGD = 2% × 40% = 0.8% of exposure.
+- Q1: Sharpe = (12% - 5%)/20% = 0.35.
+- Q2: VaR = 1.645  2 = ?3.29 Cr.
+- Q3: Expected loss = PD  LGD = 2%  40% = 0.8% of exposure.
 
 **Section C:** Assess STAR structure, risk awareness, analytical rigor, motivation.
 
@@ -102,17 +102,17 @@
 
 | Section | Max | Your Score |
 |:--------|:---:|:----------:|
-| A — Technical MCQ | 20 | |
-| B — Numerical | 24 | |
-| C — Behavioral | 6 | |
+| A - Technical MCQ | 20 | |
+| B - Numerical | 24 | |
+| C - Behavioral | 6 | |
 | **Total** | **50** | |
 
-**Rating:** 40+ Excellent · 30–39 Good · 20–29 Needs Work · <20 Revisit fundamentals
+**Rating:** 40+ Excellent  30-39 Good  20-29 Needs Work  <20 Revisit fundamentals
 
 ---
 
 ## Related
 
 - [Role Study Plan](../../../02_core/civil-engineering/environmental/role-study-plan.md)
-- [Risk Overview](../../03_non_core/finance/risk/risk-overview.md)
+- [Risk Overview](../../../03_non_core/finance/risk)
 - [Mock Test Hub](README.md)

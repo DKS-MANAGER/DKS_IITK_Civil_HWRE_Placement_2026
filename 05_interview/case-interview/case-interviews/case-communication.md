@@ -1,16 +1,16 @@
 # Case Interview Communication
 
-> How to communicate effectively during case interviews — thinking aloud, clarifying, structuring, hypothesizing, mental math, and synthesizing.
+> How to communicate effectively during case interviews - thinking aloud, clarifying, structuring, hypothesizing, mental math, and synthesizing.
 
 ---
 
 ## Why Communication Is 50% of the Case
 
 In a case interview, your answer matters less than how you got there. Interviewers evaluate:
-- **Structure** — Can you break down ambiguity?
-- **Logic** — Is your reasoning sound?
-- **Communication** — Can you explain your thinking clearly?
-- **Business judgment** — Do your insights make sense?
+- **Structure** - Can you break down ambiguity?
+- **Logic** - Is your reasoning sound?
+- **Communication** - Can you explain your thinking clearly?
+- **Business judgment** - Do your insights make sense?
 
 ---
 
@@ -70,9 +70,9 @@ Verbalize your thought process as you work through the case. Don't solve silentl
 Before diving into analysis, state your structure:
 
 > "I'd like to structure this problem into three areas:
-> 1. Market attractiveness — is the market worth entering?
-> 2. Company capabilities — can we compete?
-> 3. Financial viability — does it make economic sense?
+> 1. Market attractiveness - is the market worth entering?
+> 2. Company capabilities - can we compete?
+> 3. Financial viability - does it make economic sense?
 >
 > Let me start with market attractiveness..."
 
@@ -83,9 +83,9 @@ Before diving into analysis, state your structure:
 - No overlap between branches
 - All possibilities covered
 
-**Example — Revenue breakdown:**
-- ❌ Not MECE: "Price, volume, and customers" (customers overlap with volume)
-- ✅ MECE: "Price × Volume" or "Revenue by product × Revenue by region"
+**Example - Revenue breakdown:**
+- ? Not MECE: "Price, volume, and customers" (customers overlap with volume)
+- ? MECE: "Price  Volume" or "Revenue by product  Revenue by region"
 
 ---
 
@@ -124,10 +124,10 @@ State a hypothesis early, then test it with data.
 
 | Tip | Example |
 |:----|:--------|
-| Use round numbers | 1,247 → 1,250 |
+| Use round numbers | 1,247 ? 1,250 |
 | Verbalize steps | "So 15% of 200 is 30..." |
-| Check reasonableness | "That seems high — let me recheck" |
-| Use shortcuts | 25% = ÷4, 15% = 10% + 5% |
+| Check reasonableness | "That seems high - let me recheck" |
+| Use shortcuts | 25% = 4, 15% = 10% + 5% |
 | Don't rush | Accuracy > speed |
 
 ### Common Calculations
@@ -135,7 +135,7 @@ State a hypothesis early, then test it with data.
 | Calculation | Shortcut |
 |:------------|:---------|
 | 15% of X | 10% + 5% |
-| 25% of X | ÷ 4 |
+| 25% of X |  4 |
 | Growth rate | (New - Old) / Old |
 | CAGR | (End/Start)^(1/n) - 1 |
 | Break-even | Fixed Cost / Contribution Margin |
@@ -193,7 +193,7 @@ Summarize your analysis into a clear, actionable recommendation.
 **Do:** Acknowledge, reconsider, and adjust
 
 > Interviewer: "I don't think that recommendation makes sense."
-> You: "That's interesting — can you help me understand which part concerns you? Is it the market assumption or the execution approach?"
+> You: "That's interesting - can you help me understand which part concerns you? Is it the market assumption or the execution approach?"
 
 ---
 
@@ -205,15 +205,15 @@ Summarize your analysis into a clear, actionable recommendation.
 > "I think we should look at the market and the company and the finances."
 
 **Good:**
-> "I'd structure this into three areas: (1) Market attractiveness — size, growth, and competition; (2) Company fit — capabilities and competitive advantage; (3) Financial viability — investment, returns, and risks. Let me start with market attractiveness..."
+> "I'd structure this into three areas: (1) Market attractiveness - size, growth, and competition; (2) Company fit - capabilities and competitive advantage; (3) Financial viability - investment, returns, and risks. Let me start with market attractiveness..."
 
 ### Example 2: Analysis
 
 **Bad:**
-> "The revenue is ₹10 crore and costs are ₹8 crore, so profit is ₹2 crore."
+> "The revenue is ?10 crore and costs are ?8 crore, so profit is ?2 crore."
 
 **Good:**
-> "Revenue is ₹10 crore with costs of ₹8 crore, giving a 20% margin. This is below the industry benchmark of 30%, suggesting either pricing pressure or cost inefficiency. Let me dig into the cost breakdown to identify the driver..."
+> "Revenue is ?10 crore with costs of ?8 crore, giving a 20% margin. This is below the industry benchmark of 30%, suggesting either pricing pressure or cost inefficiency. Let me dig into the cost breakdown to identify the driver..."
 
 ### Example 3: Recommendation
 
@@ -221,17 +221,17 @@ Summarize your analysis into a clear, actionable recommendation.
 > "I think they should enter the market."
 
 **Good:**
-> "My recommendation is to enter the market through a phased approach — pilot in 2 cities, validate economics, then scale. This balances the large opportunity (₹500 Cr market, 40% growth) with execution risk, and our existing assets (land, capital) give us a head start over competitors."
+> "My recommendation is to enter the market through a phased approach - pilot in 2 cities, validate economics, then scale. This balances the large opportunity (?500 Cr market, 40% growth) with execution risk, and our existing assets (land, capital) give us a head start over competitors."
 
 ---
 
 ## Practice Method
 
 1. **Record yourself** solving a case
-2. **Review** — did you think aloud? Structure? Synthesize?
-3. **Practice with a friend** — they play interviewer, you solve
-4. **Time yourself** — aim for 25-30 minutes per case
-5. **Get feedback** — ask "Was my communication clear?"
+2. **Review** - did you think aloud? Structure? Synthesize?
+3. **Practice with a friend** - they play interviewer, you solve
+4. **Time yourself** - aim for 25-30 minutes per case
+5. **Get feedback** - ask "Was my communication clear?"
 
 ---
 
@@ -242,7 +242,7 @@ Summarize your analysis into a clear, actionable recommendation.
 | Case Frameworks | [case-frameworks.md](../case-interviews/framework-library.md) |
 | Framework Library | [framework-library.md](framework-library.md) |
 | Case Bank | [case-bank.md](../../../03_non_core/consulting/06_case-practice.md) |
-| Communication Skills | [../../03_common-skills/communication/communication.md](../common/../../03_common-skills/communication/communication.md) |
+| Communication Skills | [../../03_common-skills/communication/communication.md](../../../01_common/) |
 
 ---
 

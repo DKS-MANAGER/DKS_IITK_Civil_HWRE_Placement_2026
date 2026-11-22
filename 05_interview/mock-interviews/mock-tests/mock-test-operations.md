@@ -1,10 +1,10 @@
-# Mock Test — Operations
+# Mock Test - Operations
 
-> **Timed test:** 60 minutes · 3 sections · 50 marks. Simulates an operations technical round (operations analyst, business operations roles).
+> **Timed test:** 60 minutes  3 sections  50 marks. Simulates an operations technical round (operations analyst, business operations roles).
 
 ---
 
-## Section A — Technical MCQ (10 × 2 = 20 marks) · 15 min
+## Section A - Technical MCQ (10  2 = 20 marks)  15 min
 
 1. Operations management focuses on:
    - (a) Efficiently converting inputs to outputs
@@ -68,7 +68,7 @@
 
 ---
 
-## Section B — Numerical (3 × 8 = 24 marks) · 30 min
+## Section B - Numerical (3  8 = 24 marks)  30 min
 
 **Q1.** A factory produces 500 units/day with a capacity of 800 units/day. Find the capacity utilization.
 
@@ -78,7 +78,7 @@
 
 ---
 
-## Section C — Behavioral / HR (2 × 3 = 6 marks) · 15 min
+## Section C - Behavioral / HR (2  3 = 6 marks)  15 min
 
 1. "Describe a time you improved an operational process." (STAR)
 2. "Why operations, and how does your engineering background help?" (Motivation)
@@ -102,17 +102,17 @@
 
 | Section | Max | Your Score |
 |:--------|:---:|:----------:|
-| A — Technical MCQ | 20 | |
-| B — Numerical | 24 | |
-| C — Behavioral | 6 | |
+| A - Technical MCQ | 20 | |
+| B - Numerical | 24 | |
+| C - Behavioral | 6 | |
 | **Total** | **50** | |
 
-**Rating:** 40+ Excellent · 30–39 Good · 20–29 Needs Work · <20 Revisit fundamentals
+**Rating:** 40+ Excellent  30-39 Good  20-29 Needs Work  <20 Revisit fundamentals
 
 ---
 
 ## Related
 
 - [Role Study Plan](../../../02_core/civil-engineering/environmental/role-study-plan.md)
-- [Operations Overview](../../03_non_core/operations/operations/operations-overview.md)
+- [Operations Overview](../../../03_non_core/operations/operations)
 - [Mock Test Hub](README.md)

@@ -1,243 +1,125 @@
-# HR Interview Guide — Salary Negotiation & HR Questions
+# Master HR & Behavioral Interview Guide: Placement & Corporate Strategy
 
-## Overview
-
-The HR round evaluates cultural fit, motivation, communication, and salary expectations. It's often the final filter — many technically strong candidates fail here due to poor preparation.
-
----
-
-## 🎯 HR Interview Structure
-
-| Phase | Duration | Focus |
-|-------|----------|-------|
-| **Introduction** | 2-3 min | "Tell me about yourself" |
-| **Motivation & Fit** | 5-7 min | Why this company/role? |
-| **Behavioral** | 10-15 min | STAR stories (teamwork, conflict, leadership) |
-| **Situational** | 5-7 min | Hypothetical scenarios |
-| **Salary & Logistics** | 3-5 min | Expectations, notice period, location |
-| **Your Questions** | 3-5 min | Your questions for them |
+> **Domain:** Campus Recruitment, Technical HR, Consulting Leadership, Corporate Behavioral Rounds  
+> **Candidate Profile:** M.Tech Civil Engineering (HWRE), IIT Kanpur  
+> **Core Frameworks:** STAR (Situation-Task-Action-Result) · CARL (Context-Action-Result-Learning) · SBI (Situation-Behavior-Impact) · Principled Salary Negotiation (Fisher & Ury BATNA)
 
 ---
 
-## 💰 Salary Negotiation — Complete Guide
+## 1. Master HR Interview Architecture & Core Evaluation Rubrics
 
-### Before Negotiation: Research
+Corporate recruiters and technical hiring managers assess candidates across five core behavioral vectors:
+1. **Structural Problem-Solving & Analytical Rigor:** Can the candidate decompose ambiguous challenges into structured hypotheses?
+2. **Execution Ownership & Grit:** When experiments or project milestones fail, does the candidate take accountability and pivot systematically?
+3. **Cross-Functional Communication:** Can an advanced engineering specialist communicate complex mathematical and physical concepts to non-technical business stakeholders?
+4. **Cultural & Leadership Fit:** Does the candidate exhibit low ego, high intellectual humility, and constructive conflict-resolution capabilities?
+5. **Career Intentionality & Alignment:** Why this firm, why this role, and why transition between engineering, data analytics, and consulting?
 
-| Source | What to Find |
-|--------|--------------|
-| **Glassdoor/AmbitionBox** | Role-specific salary ranges |
-| **Levels.fyi** | Tech/analytics compensation |
-| **IIT Placement Reports** | Previous year CTCs for your branch |
-| **Company Website** | Benefits, bonuses, stock |
-| **LinkedIn/Alumni** | Current employee insights |
-| **Placement Cell** | Official CTC data |
+### The 5-Level Behavioral Response Evaluation Rubric
 
-### Know Your Numbers
-
-| Number | How to Calculate |
-|--------|------------------|
-| **Walk-away number** | Minimum to cover expenses + savings goal |
-| **Target number** | Market rate + 10-15% buffer |
-| **Dream number** | Top of market + premium for your unique skills |
-| **Total compensation** | Base + bonus + stock + benefits + allowances |
-
-### CTC Components (Indian Context)
-
-| Component | Typical % of CTC | Negotiable? |
-|-----------|------------------|-------------|
-| **Basic Salary** | 40-50% | Yes (affects PF, gratuity) |
-| **HRA** | 40-50% of Basic | Partially |
-| **Special Allowance** | Balance | Yes |
-| **Performance Bonus** | 10-20% | Partially (target %) |
-| **Joining Bonus** | 0-2 months | Yes (one-time) |
-| **Stock/ESOP** | 0-15% | Yes (vesting schedule) |
-| **PF (Employer)** | 12% of Basic | Fixed |
-| **Gratuity** | 4.81% of Basic | Fixed |
+| Level | Rating | Candidate Behavioral Profile | Typical Examiner Perception |
+| :---: | :--- | :--- | :--- |
+| **L1** | Unprepared (1/5) | Rambling, unstructured answers; blames teammates or environment; vague generalities without metrics. | "High risk; lacks self-awareness and structured thinking." |
+| **L2** | Basic (2/5) | Answers describe tasks rather than actions; minimal quantification; struggles with follow-up scrutiny. | "Average candidate; executed work but showed zero ownership." |
+| **L3** | Competent (3/5) | Clean STAR framework; mentions personal contributions and outcomes; polite and professional. | "Solid hire; meets baseline job specifications." |
+| **L4** | High Performer (4/5) | Deep ownership; quantifies business/technical impact ($%, \text{₹}, \text{time saved}$); demonstrates learning loops. | "Strong hire; proactive problem-solver with leadership potential." |
+| **L5** | Top 1% Distinction (5/5) | Flawless narrative cadence; ties individual project lessons to company's business model; demonstrates extreme humility and vision. | "Must hire; immediate leadership material." |
 
 ---
 
-## 🗣️ Salary Negotiation Scripts
+## 2. Advanced HR & Fit Question Bank with Calibrated Scripts
 
-### Scenario 1: "What are your salary expectations?"
+### Q1: "Tell me about yourself and your journey to IIT Kanpur." (90-Second Master Pitch)
+- **Evaluation Intent:** Assesses communication clarity, career narrative coherence, and executive presence.
+- **Model Answer:**
+  > "I am a Master's scholar in Civil Engineering at IIT Kanpur, specializing in Hydraulics and Computational Fluid Dynamics. My engineering journey is defined by a passion for solving complex physical and data-driven problems at scale.
+  > 
+  > During my undergraduate studies, I developed a strong foundation in core civil infrastructure. At IIT Kanpur, I elevated this into advanced quantitative modeling: my thesis research focuses on 3D multi-phase OpenFOAM simulations of bridge scour under extreme flood inundation, where I engineered aerodynamic retrofits that reduce peak bed erosion shear stress by 28%.
+  > 
+  > Alongside my core research, I expanded into large-scale predictive modeling—building machine-learning deterioration pipelines on over 100,000 national bridge infrastructure assets with XGBoost and SHAP, and forecasting complex hydrological time-series using SARIMA and LSTMs.
+  > 
+  > What drives me is applying rigorous analytical models to mission-critical operational challenges. That is why I am excited to interview with [Company Name] today: your team solves high-impact problems at the intersection of data, engineering, and execution."
 
-**Option A: Defer (Early Stage)**
-> "I'm primarily focused on finding the right role and learning opportunity at this stage. I trust [Company] offers competitive compensation aligned with industry standards for this role. I'm flexible and would be happy to discuss specifics once we determine mutual fit. My priority is the role, learning, and growth."
+### Q2: "Why do you want to transition from Civil Engineering into Analytics / Consulting / Non-Core?"
+- **Evaluation Intent:** Tests for cognitive alignment, intentionality, and avoids "I'm leaving civil because of low pay" red flags.
+- **Model Answer:**
+  > "I do not view this as leaving civil engineering, but rather as applying the quantitative core of my graduate training to high-impact enterprise problems. 
+  > 
+  > Advanced civil and water resources engineering at IIT Kanpur is fundamentally applied mathematical physics, numerical optimization, and stochastic modeling. In my thesis, I solve non-linear partial differential equations, discretize 9-million-cell meshes, and analyze high-dimensional velocity datasets. In my infrastructure analytics project, I built gradient-boosted decision trees to predict asset failure risks across 100,000 data points.
+  > 
+  > The foundational skill set—formulating hypotheses, handling sparse and noisy real-world data, understanding non-linear feedback loops, and translating mathematical findings into actionable executive decisions—is directly transferable to your consulting and analytics mandates. I want to deploy this rigorous analytical toolkit where business decisions have immediate, measurable organizational velocity."
 
-**Option B: Give Range (Mid-Late Stage)**
-> "Based on my research for M.Tech HWRE roles at companies like [Company], the range is typically ₹[X]–[Y] LPA. Given my M.Tech specialization in HWRE, CFD expertise with OpenFOAM, and [specific achievement], I'm looking at the upper end of this range. However, I'm flexible — the role, learning, and growth matter more than the initial number."
+### Q3: "Describe a significant project failure and what you learned from it." (CARL Framework)
+- **Evaluation Intent:** Assesses vulnerability, resilience, root-cause diagnosis, and intellectual humility.
+- **Model Answer:**
+  > - **Context:** "During the initial phase of my M.Tech CFD research, I spent four consecutive weeks running high-resolution simulations to analyze vortex shedding behind bridge girders.
+  > - **Action & Failure:** When I post-processed the results against flume benchmark data, my simulated bed shear stress was over 45% lower than experimental values, and shedding vortices were decaying prematurely. My initial assumption was that the turbulence model was wrong, so I wasted several days tweaking model constants.
+  > - **Root Cause Diagnosis:** I took a step back, reviewed the fundamental discretization math, and inspected the OpenFOAM `fvSchemes` file. I realized I had inadvertently left convective divergence schemes set to 1st-order upwind rather than 2nd-order TVD `linearUpwind`. The 1st-order scheme was injecting massive artificial numerical diffusion that completely smeared the wake vortices.
+  > - **Learning & Protocol:** I implemented two lasting engineering protocols: First, I built an automated mesh-and-scheme validation checklist that audits numerical discretization orders before any cluster run is launched. Second, I adopted Roache's ASME GCI protocol to verify spatial convergence systematically. This discipline turned the failure into the cornerstone of my research, ultimately achieving under 4.2% error against flume data."
 
-**Option C: Anchoring High (Strong Leverage)**
-> "For someone with my background — M.Tech HWRE from IITK, CFD validation within 7% accuracy, published research, and Python/SQL analytics skills — the market rate is ₹[X]–[Y] LPA. I'm targeting ₹[Z] LPA. That said, I evaluate total package: base, bonus structure, learning budget, and growth trajectory. What's the band for this role?"
+### Q4: "Describe a situation where you had a conflict with a teammate or advisor. How did you resolve it?" (SBI Framework)
+- **Evaluation Intent:** Evaluates emotional intelligence, data-driven persuasion, and collaborative conflict management.
+- **Model Answer:**
+  > - **Situation:** "During a joint infrastructure risk assessment project, my teammate and I were tasked with selecting the core predictive model for bridge component degradation within a strict two-week deadline.
+  > - **Behavior / Disagreement:** My colleague strongly advocated for using an unregularized multi-layer neural network, arguing it was state-of-the-art. However, our tabular dataset had severe class imbalance (less than 6% defective bridges) and over 40 heterogeneous categorical features. I expressed concern that the deep neural network was heavily overfitting and lacked explainability for civil inspectors.
+  > - **Resolution:** Instead of arguing opinions, I proposed a structured, objective experiment: we built an isolated benchmarking script testing both the Neural Network and a regularized XGBoost model using identical 5-fold stratified cross-validation evaluated on PR-AUC (Precision-Recall AUC) rather than raw accuracy.
+  > - **Impact:** The data clearly demonstrated that XGBoost achieved a 0.78 PR-AUC compared to 0.61 for the neural net, while TreeSHAP provided instant feature attribution for inspectors. By letting objective metrics guide the decision, we eliminated emotional friction, delivered the project two days ahead of schedule, and co-presented our findings successfully."
 
-### Scenario 2: "What is your current CTC?" (If applicable)
+### Q5: "What is your greatest weakness, and what active steps are you taking to address it?"
+- **Evaluation Intent:** Tests genuine self-awareness; detects fabricated clichés ("I'm too perfectionist").
+- **Model Answer:**
+  > "My greatest technical weakness historically has been 'perfectionism in the exploratory phase'—specifically, spending too much time optimizing mathematical code efficiency before validating the fundamental business or physical hypothesis.
+  > 
+  > For example, in an early data project, I spent three days vectorizing and parallelizing a data ingestion pipeline before confirming whether the underlying features had predictive power. 
+  > 
+  > To address this, I adopted the 'Minimum Viable Model' (MVM) framework: whenever I start a technical initiative, I strictly time-box Phase 1 to produce an end-to-end baseline model within 24 hours. Only when the baseline demonstrates statistical signal do I invest engineering hours into optimization. This framework has significantly increased my delivery velocity without compromising analytical rigor."
 
-**For Students/Freshers:**
-> "As a student, I don't have a current CTC. My stipend is ₹[X]/month. I'm evaluating based on market value for my skills and the role's responsibilities."
-
-**For Experienced:**
-> "My current CTC is ₹[X] LPA (Base: ₹[Y], Bonus: ₹[Z]). However, I'm not anchoring to this — I'm evaluating based on the market value for this role and my expanded skill set since joining."
-
-### Scenario 3: "We can offer ₹[X] LPA. Is that acceptable?"
-
-**If Below Expectation:**
-> "Thank you for the offer. I appreciate the opportunity. Based on my research and the value I bring — [specific: M.Tech IITK, CFD expertise, published research, analytics skills] — I was expecting ₹[Y] LPA. Could we explore ₹[Y]? If base is constrained, could we look at: higher performance bonus %, joining bonus, learning budget, or faster review cycle?"
-
-**If At Expectation:**
-> "That aligns with my expectations. I'm excited about the role and the team. Let me review the full offer letter including benefits, bonus structure, and growth path, and I'll get back to you by [date]."
-
-**If Above Expectation:**
-> "That's above my expectations and I appreciate it. I'm very excited about this opportunity. Let me review the complete offer details and confirm by [date]."
-
-### Scenario 4: Negotiating Non-Salary Items
-
-**Learning Budget:**
-> "I'm committed to continuous learning. Could we include an annual learning budget of ₹[50K-1L] for courses, certifications, conferences?"
-
-**Joining Bonus:**
-> "Given my notice period / thesis submission timeline, a joining bonus of ₹[X] would help with relocation/transition."
-
-**Review Cycle:**
-> "Could we formalize a 6-month performance review with salary revision discussion, rather than standard 12 months?"
-
-**Remote/Hybrid Flexibility:**
-> "I work well remotely for deep-focus tasks (CFD, coding). Could we discuss 1-2 days remote flexibility after onboarding?"
-
-**Relocation Support:**
-> "Since I'm relocating from [City], could the company provide relocation allowance or temporary accommodation for [2-4] weeks?"
-
----
-
-## 🎭 Common HR Questions & Model Answers
-
-### Q1: Tell me about yourself. (90 sec)
-**Answer:** Use Present-Past-Future framework. See [`../../behavioral/self_intro/self-introduction.md`](../../01_common/behavioral/self_intro/self-introduction.md) for 5 samples.
-
-### Q2: Why do you want to join our company?
-**Answer:** "I've researched [Company]'s recent work on [specific project]. What excites me is [specific aspect]. My thesis on [related topic] directly prepares me for this. Additionally, [Company]'s culture of [value] aligns with my commitment to [related value]."
-
-### Q3: Why are you leaving your current company? / Why civil to analytics?
-**Answer:** "Civil engineering gave me strong analytical foundations. I discovered these same skills apply powerfully to data problems. My CFD work involves large datasets, statistical validation, Python automation — essentially data science applied to engineering. I've built complementary skills in SQL, Pandas, ML. I'm not leaving civil behind — I'm expanding my toolkit."
-
-### Q4: What are your strengths?
-**Answer:** "Three strengths: (1) Analytical problem-solving — systematically debugged a diverging CFD simulation in 3 days. (2) Quick learning — learned MATLAB in 1 week for a collaboration project. (3) Team leadership — coordinated a 4-member thesis team to finish 2 weeks early."
-
-### Q5: What is your greatest weakness?
-**Answer:** "I tend to be overly detail-oriented — I once spent extra time perfecting mesh quality beyond what was needed for convergence. I've learned to balance perfectionism with pragmatism by setting clear 'good enough' criteria upfront."
-
-### Q5: Where do you see yourself in 5 years?
-**Answer:** "In 5 years, I see myself as a senior engineer at [Company], leading water resources/CFD projects independently. I want deep expertise in [specific area] and be mentoring juniors. Long-term, I want to be someone the team relies on for both technical depth and collaborative leadership."
-
-### Q6: Why should we hire you?
-**Answer:** "Three reasons: (1) CFD expertise with OpenFOAM directly aligns with your water resources modeling needs — validated scour models within 7% accuracy. (2) Strong programming skills in Python and data analysis complement technical work. (3) Proven team player — led 4-member project to finish 2 weeks early, mentored juniors in OpenFOAM."
-
-### Q7: Describe a time you failed.
-**Answer:** "In a mock GATE test 2 months before the exam, I scored only 35% due to weak hydrology. I created an 8-week focused plan: 50 numericals per weak topic, flashcards, weekly mocks. Improved to 72% and scored 68 in GATE. Failure taught me that structured, targeted effort beats generic preparation."
-
-### Q8: Describe a conflict with a teammate.
-**Answer:** "Two teammates disagreed on turbulence model (k-ε vs SST). I researched both for our case (adverse pressure gradient), presented comparison table with literature, proposed running both for validation. Team chose SST based on evidence, matching data within 8%. Learned that data-driven proposals resolve conflicts better than opinions."
-
-### Q9: How do you handle pressure?
-**Answer:** "During final semester: thesis simulations + placement prep + conference paper in one month. I time-blocked: mornings for automated thesis runs, afternoons for placement prep, evenings for paper writing. Automated data extraction with Python to save time. Completed all three on time."
-
-### Q10: Do you have other offers?
-**If Yes:** "Yes, I have an offer from [Company] for [role] at [CTC]. However, I'm more excited about [this Company] because [specific reason]. My decision will be based on role fit and long-term growth, not just CTC."
-**If No:** "I'm in active discussions with a few companies and expect decisions soon. I'm particularly interested in [this Company] because [specific reason]. I'm evaluating based on role alignment and growth opportunity."
+### Q6: "Where do you see yourself in 5 years?"
+- **Evaluation Intent:** Assesses organizational stability, career ambition, and realistic trajectory.
+- **Model Answer:**
+  > "In five years, I see myself as a seasoned technical and project lead within [Company Name], bridging the gap between advanced analytical modeling and high-stakes executive strategy. 
+  > 
+  > In the first two years, my focus is on mastering your operational workflows, delivering flawless technical execution across client engagements, and earning the trust of cross-functional teams. 
+  > By years three and four, I aim to take ownership of complex client workstreams, mentoring junior analysts, and translating technical discoveries into commercial value. 
+  > Ultimately, in five years, I want to lead end-to-end project deliveries, serving as a trusted advisor to clients on large-scale quantitative transformations."
 
 ---
 
-## 🤝 Situational Questions
+## 3. High-Stakes Situational & Pressure Questions
 
-### Q: "Your manager gives you a task with unrealistic deadline. What do you do?"
-**Answer:** "I'd first understand the business urgency. Then I'd assess what's feasible: 'Here's what I can deliver by [date] with quality. If the deadline is fixed, here's what I'd need to cut or what support I'd need.' I'd propose a phased delivery: MVP by deadline, enhancements after. Communication + options > silent failure."
-
-### Q: "You disagree with your manager's technical decision. What do you do?"
-**Answer:** "I'd first understand their reasoning fully. Then I'd present my perspective with data: 'I see your point about X. My concern is Y because [data/precedent]. What if we [compromise/test both]?' If they still decide differently, I'd commit to the decision while documenting my concern. Disagree and commit."
-
-### Q: "You made a mistake that affected the project. What do you do?"
-**Answer:** "Own it immediately: 'I made an error in [X]. Impact is [Y]. Here's my fix: [Z]. Here's how I'll prevent recurrence: [process change].' No excuses, no hiding. Then execute the fix and the prevention."
-
-### Q: "You have to work with a difficult colleague. How do you handle it?"
-**Answer:** "First, understand their perspective — what drives their behavior? Then: private conversation, specific feedback on behavior (not personality), find common ground, set boundaries. If persistent, involve manager with documented examples. Focus on work outcomes, not personalities."
-
-### Q: "You're asked to do something unethical. What do you do?"
-**Answer:** "I'd refuse calmly: 'I'm not comfortable with this because [ethical/legal reason]. Can we achieve the same goal through [alternative approach]?' If pressed, I'd escalate through proper channels (compliance, ethics hotline, senior leadership). Integrity is non-negotiable."
+| Question | Core Evaluation | Strategic Framework & Answer Architecture |
+| :--- | :--- | :--- |
+| **"Your manager gives you an impossible deadline with ambiguous specs. What do you do?"** | Prioritization & Boundary Management | 1. Clarify scope immediately; 2. Decompose into P0 (critical), P1 (nice-to-have), P2; 3. Present trade-off options with risk estimates; 4. Deliver P0 with flawless quality. |
+| **"You discover a critical bug in your model after it has been deployed to the client. What is your action?"** | Integrity & Crisis Ownership | 1. Flag immediately to lead/manager; 2. Quantify exact blast radius and impact; 3. Propose two remediation paths (rollback vs hotfix patch); 4. Conduct post-mortem to prevent recurrence. |
+| **"You strongly disagree with a senior leader's technical recommendation. How do you respond?"** | Principled Dissent & Disagree-and-Commit | 1. Private discussion; 2. Present data, sensitivity plots, and alternative hypotheses without confrontation; 3. Listen actively to business constraints; 4. If overridden, fully commit to execution. |
 
 ---
 
-## ❓ Questions to Ask the Interviewer
+## 4. Principled Salary Negotiation & Offer Evaluation Framework
 
-### About Role & Team
-1. "What does success look like in the first 6 months in this role?"
-2. "What are the biggest challenges the team is currently facing?"
-3. "How does the team collaborate across functions (design, field, analytics)?"
-4. "What's the typical career progression for this role?"
-5. "What's the team's current tech stack and any planned changes?"
+Negotiating compensation in the Indian placement and corporate ecosystem requires professional diplomacy, market awareness, and objective anchoring based on Fisher & Ury's *Getting to Yes* (Harvard Negotiation Project).
 
-### About Growth & Learning
-6. "How does [Company] support professional development and learning?"
-7. "Is there a mentorship or buddy program for new hires?"
-8. "Are there opportunities for conference attendance, certifications, or higher studies?"
-9. "How does the performance review process work?"
+### Key CTC Components in the Indian Corporate Context
+1. **Fixed Base Pay:** Monthly guaranteed compensation subject to standard income tax.
+2. **Performance Bonus / Variable Pay:** Typically $10\% - 25\%$ of fixed pay, contingent on individual rating and business performance.
+3. **Joining Bonus / Sign-on:** One-time upfront payout (often with a 1-year clawback clause).
+4. **Retention / Milestone Bonus:** Payout deferred to month 12 or 24.
+5. **ESOPs / RSUs:** Long-term equity grants with standard 4-year vesting schedules ($25\%$ per annum) and a 1-year cliff.
+6. **Benefits & Allowances:** Gratuity, EPF employer contribution, medical insurance, relocation allowance.
 
-### About Company & Culture
-10. "What gets you excited about the team's future?"
-11. "How would you describe the team's culture?"
-12. "What's the biggest change the company is going through right now?"
-13. "How does [Company] approach innovation and R&D?"
+### Professional Negotiation Scripts
 
-### About Offer & Logistics
-14. "What are the next steps in the interview process?"
-15. "When do you expect to make a decision?"
-16. "Is there anything about my background that gives you hesitation?"
+#### Scenario A: Recruiter asks "What are your salary expectations?"
+> "Based on my postgraduate quantitative specialization at IIT Kanpur, my research in predictive modeling and CFD, and industry benchmark standards for analytical and engineering roles of this caliber, I am looking for a total compensation package that reflects market parity—typically in the range of ₹[X] to ₹[Y] LPA. However, my primary priority is joining the right team where I can drive measurable impact and grow long-term. I am confident that [Company Name] offers competitive compensation for strong performers."
+
+#### Scenario B: "We can only offer ₹[X] LPA. That is our fixed band."
+> "I completely understand and respect that internal bands are structured to maintain equity across the organization. If the fixed base is capped at ₹[X] LPA, could we explore flexibility in performance-linked variable pay, a one-time joining bonus, or early milestone appraisal at the 6-month review mark? I am deeply enthusiastic about the role and would love to find a mutually aligned structure."
 
 ---
 
-## 📋 Pre-HR Checklist
+## 5. Traceable Reference Registry
 
-- [ ] Research company: recent news, projects, values, leadership
-- [ ] Know your numbers: walk-away, target, dream
-- [ ] Prepare 3 STAR stories (teamwork, conflict, leadership)
-- [ ] Practice salary scripts aloud
-- [ ] Prepare 5 questions to ask them
-- [ ] Choose professional outfit
-- [ ] Test video/audio if virtual
-- [ ] Have water, notepad, pen ready
-- [ ] Know your notice period / thesis submission date
-- [ ] Prepare "Why this company?" with specific details
-
----
-
-## 🚫 Red Flags in Offers
-
-| Red Flag | Action |
-|----------|--------|
-| No written offer letter | Insist on written offer before resigning |
-| Verbal promises only | Get everything in writing |
-| Pressure to decide in < 24 hrs | Ask for reasonable time (3-5 days) |
-| CTC inflated with unlikely bonuses | Ask for guaranteed vs variable breakdown |
-| No mention of benefits/insurance | Ask for benefits booklet |
-| Bond > 2 years or excessive penalty | Negotiate or decline |
-| No relocation support for relocation role | Negotiate or factor into salary |
-
----
-
-## 📋 Post-Offer Checklist
-
-- [ ] Review offer letter line by line
-- [ ] Compare with research numbers
-- [ ] Clarify any ambiguous terms in writing
-- [ ] Negotiate if needed (1-2 rounds max)
-- [ ] Get final offer in writing
-- [ ] Sign and return by deadline
-- [ ] Inform other companies you're withdrawing
-- [ ] Plan resignation / thesis submission timeline
-- [ ] Request onboarding schedule and pre-reading
-
----
-
-## References
-
-* [awesome-interview-questions](https://github.com/DopplerHQ/awesome-interview-questions)
-* [`../mock-tests/mock-interview-questions.md`](../mock-interviews/mock-interview-questions.md) — 50 mock questions
-* [`../../behavioral/behavioral-interview-guide.md`](../../01_common/behavioral/behavioral-interview-guide.md) — 30 STAR examples
-* [`../../behavioral/hr_questions/hr-questions-bank.md`](../../01_common/behavioral/hr_questions/hr-questions-bank.md) — 50 HR Q&A
+- **[REF-HR01]** Fisher, R., Ury, W. L., and Patton, B., *Getting to Yes: Negotiating Agreement Without Giving In*, 3rd Ed., Penguin Books, 2011.
+- **[REF-HR02]** Voss, C., and Raz, T., *Never Split the Difference: Negotiating As If Your Life Depended On It*, HarperCollins, 2016.
+- **[REF-HR03]** Sinek, S., *Start with Why: How Great Leaders Inspire Everyone to Take Action*, Portfolio, 2009.
+- **[REF-HR04]** Schmidt, F. L., and Hunter, J. E., "The Validity and Utility of Selection Methods in Personnel Psychology: Practical and Theoretical Implications of 85 Years of Research Findings", *Psychological Bulletin*, 1998.

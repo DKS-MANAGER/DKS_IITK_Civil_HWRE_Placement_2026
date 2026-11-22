@@ -1,10 +1,10 @@
-# Mock Test — Data Analyst
+# Mock Test - Data Analyst
 
-> **Timed test:** 60 minutes · 3 sections · 50 marks. Simulates a data analyst technical round (SQL + statistics + case).
+> **Timed test:** 60 minutes  3 sections  50 marks. Simulates a data analyst technical round (SQL + statistics + case).
 
 ---
 
-## Section A — SQL (5 × 4 = 20 marks) · 20 min
+## Section A - SQL (5  4 = 20 marks)  20 min
 
 Given tables `orders(order_id, customer_id, amount, order_date)` and `customers(customer_id, name, city)`:
 
@@ -16,7 +16,7 @@ Given tables `orders(order_id, customer_id, amount, order_date)` and `customers(
 
 ---
 
-## Section B — Statistics & Probability (2 × 8 = 16 marks) · 20 min
+## Section B - Statistics & Probability (2  8 = 16 marks)  20 min
 
 **Q1.** A dataset has mean 50 and standard deviation 10. Assuming a normal distribution, what percentage of values lie between 30 and 70?
 
@@ -24,7 +24,7 @@ Given tables `orders(order_id, customer_id, amount, order_date)` and `customers(
 
 ---
 
-## Section C — Case / Behavioral (2 × 7 = 14 marks) · 20 min
+## Section C - Case / Behavioral (2  7 = 14 marks)  20 min
 
 1. "A key business metric dropped 15% last week. How would you investigate it as a data analyst?" (7 marks)
 2. "Tell me about a time you used data to drive a decision." (STAR, 7 marks)
@@ -41,8 +41,8 @@ Given tables `orders(order_id, customer_id, amount, order_date)` and `customers(
 - Q5: `SELECT customer_id, AVG(amount) FROM orders GROUP BY customer_id;`
 
 **Section B:**
-- Q1: 30 and 70 are ±2σ. ~95% of values lie within ±2σ.
-- Q2: Correlation ≠ causation. Example: ice cream sales and drowning are correlated (both driven by summer) but not causal.
+- Q1: 30 and 70 are 2s. ~95% of values lie within 2s.
+- Q2: Correlation ? causation. Example: ice cream sales and drowning are correlated (both driven by summer) but not causal.
 
 **Section C:** Assess analytical framework, metric decomposition, data literacy, STAR structure.
 
@@ -52,19 +52,19 @@ Given tables `orders(order_id, customer_id, amount, order_date)` and `customers(
 
 | Section | Max | Your Score |
 |:--------|:---:|:----------:|
-| A — SQL | 20 | |
-| B — Statistics | 16 | |
-| C — Case / Behavioral | 14 | |
+| A - SQL | 20 | |
+| B - Statistics | 16 | |
+| C - Case / Behavioral | 14 | |
 | **Total** | **50** | |
 
-**Rating:** 40+ Excellent · 30–39 Good · 20–29 Needs Work · <20 Revisit SQL/stats
+**Rating:** 40+ Excellent  30-39 Good  20-29 Needs Work  <20 Revisit SQL/stats
 
 ---
 
 ## Related
 
 - [Role Study Plan](../../../02_core/civil-engineering/environmental/role-study-plan.md)
-- [DA Overview](../../03_non_core/analytics/data-analyst/da-overview.md)
-- [Statistics Practice](../../03_non_core/analytics/data-analyst/statistics-practice.md)
+- [DA Overview](../../../03_non_core/analytics/data-analyst)
+- [Statistics Practice](../../../03_non_core/analytics/data-analyst)
 - [Mock Test Hub](README.md)
 
