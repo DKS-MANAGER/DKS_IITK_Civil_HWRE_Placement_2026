@@ -39,7 +39,8 @@ try {
         $destDir = Split-Path $destPath -Parent
 
         if (-not (Test-Path $destDir)) {
-            New-Item -ItemType Directory -Path $destDir -Force | Out-Null
+            try { $wb.MkDir($destDir) } catch {}
+            try { New-Item -ItemType Directory -Path $destDir -Force | Out-Null } catch {}
         }
 
         try {

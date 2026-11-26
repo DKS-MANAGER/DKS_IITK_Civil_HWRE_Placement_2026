@@ -1,59 +1,97 @@
 # Topic Master 02: Coding, Data Structures, Algorithms & Software Engineering Practice
 
-> **Consolidated Module**: TOPIC-02 (Coding & Software Engineering)  
-> **Target Assessment**: HirePro Online Coding Assessment (2 Live Tasks) & Technical Live Interview Problem Solving  
-> **Structure**:
-> - **SECTION A**: Python Language Internals, Memory Model, Big-O Complexity & OOP Architecture
-> - **SECTION B**: 15 Master Solved Enterprise Coding Problems (Binary Search, Paint House DP, Sliding Window, Trapping Rain Water, etc.)
-> - **SECTION C**: HirePro Vibe Coding & Interactive Software Engineering Tasks (3 Complete Simulated Tasks with Starter Bugs, Test Suites & Scoring Rubrics)
-> - **SECTION D**: Technical Interview Live Coding Framework & Speed Strategies
+> **Target Role**: Analyst – AI & Analytics (Deloitte US-India / USI Consulting)  
+> **Target Assessment**: HirePro Assessment Platform, Live Coding Round, Technical Algorithm Interviews  
+> **Candidate Persona**: M.Tech Civil (Hydraulics & Water Resources Engineering, IIT Kanpur) | B.Tech Civil (Tier-1 NIT)  
+> **Standard**: Production-grade Python idioms, optimal Big-O complexity, robust exception handling, exact input/output examples, edge cases, and follow-up optimizations.
 
 ---
 
-# SECTION A & B: Python Foundations, Algorithmic Patterns & 15 Master Solved Problems
+## Navigation & Module Architecture
 
-## 1. Python Language Internals & Engineering Foundations
+* [SECTION A: Python Fundamentals, Internals & Engineering Foundations](#section-a-python-fundamentals-internals--engineering-foundations)
+  * [1. Data Types & Memory Internals: Lists, Tuples, Sets, Dictionaries](#1-data-types--memory-internals-lists-tuples-sets-dictionaries)
+  * [2. Functions, Scope, Closures & Lambda Functions](#2-functions-scope-closures--lambda-functions)
+  * [3. Comprehensions, Iterators & Memory-Efficient Generators](#3-comprehensions-iterators--memory-efficient-generators)
+  * [4. Robust Exception Handling & File I/O Management](#4-robust-exception-handling--file-io-management)
+  * [5. Object-Oriented Programming (OOP) for Analytics](#5-object-oriented-programming-oop-for-analytics)
+  * [6. Recursion Mechanics & Stack Frames](#6-recursion-mechanics--stack-frames)
+  * [7. Big-O Complexity Quick Reference](#7-big-o-complexity-quick-reference)
+* [SECTION B: Core Algorithmic Patterns & 15 Master Solved Problems](#section-b-core-algorithmic-patterns--15-master-solved-problems)
+  * [Problem 1: Valid Parentheses & Syntax Verification (Stack)](#problem-1-valid-parentheses--syntax-verification)
+  * [Problem 2: Two Sum — Hash Map vs Two Pointers (Array/Hash)](#problem-2-two-sum--hash-map-vs-two-pointers)
+  * [Problem 3: Longest Substring Without Repeating Characters (Sliding Window)](#problem-3-longest-substring-without-repeating-characters)
+  * [Problem 4: Maximum Subarray Sum — Kadane's Algorithm (Dynamic Programming)](#problem-4-maximum-subarray-sum-kadanes-algorithm)
+  * [Problem 5: Search in Rotated Sorted Array (Binary Search)](#problem-5-search-in-rotated-sorted-array)
+  * [Problem 6: Paint House / Minimum Cost (Dynamic Programming)](#problem-6-paint-house--minimum-cost-to-paint-houses)
+  * [Problem 7: Merge Intervals & Time Slot Consolidation (Sorting/Array)](#problem-7-merge-intervals--time-slot-consolidation)
+  * [Problem 8: Product of Array Except Self (Prefix/Suffix)](#problem-8-product-of-array-except-self)
+  * [Problem 9: Group Anagrams (Frequency Counting & Hashing)](#problem-9-group-anagrams)
+  * [Problem 10: Trapping Rain Water (Two Pointers / Hydro-Simulation)](#problem-10-trapping-rain-water)
+  * [Problem 11: Reverse a Singly Linked List (Pointer Manipulation)](#problem-11-reverse-a-singly-linked-list)
+  * [Problem 12: Detect Cycle in Linked List (Floyd's Fast & Slow Pointers)](#problem-12-detect-cycle-in-a-linked-list-floyds-tortoise--hare)
+  * [Problem 13: Lowest Common Ancestor in a BST (Tree Recursion)](#problem-13-lowest-common-ancestor-in-a-binary-search-tree-bst)
+  * [Problem 14: Top K Frequent Elements (Heap / QuickSelect)](#problem-14-top-k-frequent-elements)
+  * [Problem 15: Longest Increasing Subsequence (DP & Patience Sorting)](#problem-15-longest-increasing-subsequence-lis)
+* [SECTION C: HirePro Vibe Coding & Interactive Software Engineering](#section-c-hirepro-vibe-coding--interactive-software-engineering)
+* [SECTION D: Practical Python, NumPy & Pandas Analytics Interview Mastery](#section-d-practical-python-numpy--pandas-analytics-interview-mastery)
 
-### 1.1 Memory Model, Mutability, and Object References
+---
 
-In Python, **everything is an object**. A variable is not a memory box that stores a value; it is a **name bound to an object reference** in the Python runtime.
+# SECTION A: Python Fundamentals, Internals & Engineering Foundations
 
-#### Mutable vs Immutable Types
-* **Immutable Types**: `int`, `float`, `bool`, `str`, `tuple`, `frozenset`, `bytes`.
-  - When an immutable object is modified, Python allocates a new object in memory and updates the variable reference.
-  - They are hashable (if their constituent elements are hashable) and can serve as dictionary keys or set members.
-* **Mutable Types**: `list`, `dict`, `set`, `bytearray`.
-  - Can be mutated in-place without altering their memory identity (`id(obj)`).
-  - Cannot be used as dictionary keys because in-place mutations would invalidate hash table buckets.
+## 1. Data Types & Memory Internals: Lists, Tuples, Sets, Dictionaries
 
-```python
-# Demonstrating Identity vs Equality
-a = [1, 2, 3]
-b = a          # Reference copy: b references the exact same object as a
-c = [1, 2, 3]  # Value equality: c references a distinct list object
+In CPython, every variable is a pointer to a `PyObject` structure residing on the heap. Understanding the internal memory implementation of core data structures is critical for technical screening:
 
-print(a == b)  # True  (Value equality)
-print(a is b)  # True  (Identity check: id(a) == id(b))
-print(a == c)  # True  (Value equality)
-print(a is c)  # False (Different heap allocations)
-
-# The Dangerous Default Argument Trap
-def append_event(event_id: int, log_buffer: list = []):  # ANTI-PATTERN!
-    log_buffer.append(event_id)
-    return log_buffer
-
-print(append_event(101))  # [101]
-print(append_event(102))  # [101, 102] -- The default list persists across function invocations!
-
-# The Correct Idiomatic Pattern
-def safe_append_event(event_id: int, log_buffer: list = None):
-    if log_buffer is None:
-        log_buffer = []
-    log_buffer.append(event_id)
-    return log_buffer
+### 1.1 Collections Comparison & Complexity
+```text
+Collection  Mutability  Ordering (3.7+)  Internal Implementation  Access  Search  Insert/Delete
+──────────────────────────────────────────────────────────────────────────────────────────────
+list        Mutable     Preserved        Dynamic array of pointers O(1)    O(N)    O(1) amortized append, O(N) insert
+tuple       Immutable   Preserved        Fixed-size array          O(1)    O(N)    N/A (immutable)
+set         Mutable     Unordered        Hash table (keys only)    N/A     O(1)    O(1) average, O(N) worst-case
+dict        Mutable     Preserved        Combined hash table       O(1)    O(1)    O(1) average, O(N) worst-case
 ```
 
-#### Shallow Copy vs Deep Copy
+### 1.2 Memory Model & Mutability
+* **Immutable Types**: `int`, `float`, `bool`, `str`, `tuple`, `frozenset`, `bytes`. Once created, their memory state cannot be altered. Modifying a string creates an entirely new `PyObject`.
+* **Mutable Types**: `list`, `dict`, `set`, `bytearray`. Can be mutated in-place; all references pointing to the object reflect the mutation.
+
+```python
+# Demonstrating Identity (id) vs Equality (==)
+a = [1, 2, 3]
+b = [1, 2, 3]
+c = a
+
+assert a == b       # True: Content equality (values match)
+assert a is not b   # True: Different memory addresses
+assert a is c       # True: Exact same reference
+
+# The Dangerous Default Argument Trap
+# ANTI-PATTERN: The default list is created once at function definition time!
+def log_event_buggy(event_id: str, history: list = []):
+    history.append(event_id)
+    return history
+
+assert log_event_buggy("E1") == ["E1"]
+assert log_event_buggy("E2") == ["E1", "E2"]  # LEAK! History persisted across calls!
+
+# CORRECT IDIOMATIC PATTERN: Use None as default sentinel
+def log_event_correct(event_id: str, history: list = None):
+    if history is None:
+        history = []
+    history.append(event_id)
+    return history
+
+assert log_event_correct("E1") == ["E1"]
+assert log_event_correct("E2") == ["E2"]      # Clean isolated list
+```
+
+### 1.3 Shallow Copy vs. Deep Copy
+* **Shallow Copy (`copy.copy()` or `list.copy()`)**: Constructs a new collection, but inserts references to the child objects found in the original.
+* **Deep Copy (`copy.deepcopy()`)**: Recursively copies all nested objects, guaranteeing total memory isolation.
+
 ```python
 import copy
 
@@ -62,239 +100,352 @@ shallow = copy.copy(original)
 deep = copy.deepcopy(original)
 
 original[0][0] = 999
-print(shallow[0][0])  # 999 (Inner nested lists share references)
-print(deep[0][0])     # 1   (Completely independent clone recursively)
+assert shallow[0][0] == 999  # Shallow copy reflects mutation of nested list!
+assert deep[0][0] == 1       # Deep copy is completely isolated
 ```
 
 ---
 
-### 1.2 Time & Space Complexity Reference (Big-O Cheat Sheet)
+## 2. Functions, Scope, Closures & Lambda Functions
 
-| Data Structure | Access by Index | Search by Value | Insert (Beginning) | Insert (End) | Delete | Memory Overhead |
-| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Python `list`** | $O(1)$ | $O(N)$ | $O(N)$ | $O(1)$ amortized | $O(N)$ | Low (contiguous dynamic array) |
-| **Python `collections.deque`** | $O(N)$ | $O(N)$ | $O(1)$ | $O(1)$ | $O(1)$ at ends | Moderate (doubly linked blocks) |
-| **Python `dict` (Hash Map)** | N/A | $O(1)$ avg / $O(N)$ worst | N/A | $O(1)$ avg / $O(N)$ worst | $O(1)$ avg | High (hash table with compact keys) |
-| **Python `set` (Hash Set)** | N/A | $O(1)$ avg / $O(N)$ worst | N/A | $O(1)$ avg / $O(N)$ worst | $O(1)$ avg | High (sparse hash table) |
-| **Python `heapq` (Binary Heap)**| $O(1)$ min element | $O(N)$ | N/A | $O(\log N)$ push | $O(\log N)$ pop | Low (stored in standard list) |
-
----
-
-### 1.3 Comprehensions, Generators, and Lazy Evaluation
-
-Enterprise data processing often deals with millions of records. Loading all data into memory at once triggers Out-Of-Memory (OOM) errors. Python generators evaluate lazily:
+### 2.1 First-Class Functions & Variable Scope (The LEGB Rule)
+In Python, functions are first-class objects: they can be passed as arguments, assigned to variables, and returned from other functions.
+Variable resolution strictly follows the **LEGB** hierarchy:
+1. **L**ocal: Inside current function (`def`).
+2. **E**nclosing: In enclosing namespaces of nested functions (closures).
+3. **G**lobal: Module-level variables.
+4. **B**uilt-in: Python's pre-assigned built-ins (`len`, `range`, `ValueError`).
 
 ```python
-from typing import Generator
+# Closures: Retaining enclosing scope state
+def make_multiplier(factor: float):
+    def multiplier(val: float) -> float:
+        return val * factor  # 'factor' is enclosed from parent scope
+    return multiplier
 
-# List comprehension: Computes immediately and occupies O(N) memory
-eager_squares = [x**2 for x in range(1_000_000)]  # ~8 MB heap allocation
+double = make_multiplier(2.0)
+triple = make_multiplier(3.0)
+assert double(15.0) == 30.0
+assert triple(15.0) == 45.0
+```
 
-# Generator expression: Computes lazily on-demand with O(1) memory
-lazy_squares = (x**2 for x in range(1_000_000))   # ~120 bytes memory
+### 2.2 `*args` and `**kwargs`
+* `*args`: Collects positional arguments into a `tuple`.
+* `**kwargs`: Collects keyword arguments into a `dict`.
 
-# Generator Function
-def stream_sensor_readings(limit: int) -> Generator[float, None, None]:
-    for i in range(limit):
-        yield 25.0 + (i * 0.1)
+```python
+def execute_pipeline_step(step_name: str, *params, **config):
+    # params is a tuple of extra arguments
+    # config is a dict of keyword options
+    timeout = config.get("timeout", 30)
+    return f"{step_name}: {len(params)} params, timeout={timeout}s"
 
-stream = stream_sensor_readings(3)
-print(next(stream))  # 25.0
-print(next(stream))  # 25.1
-print(next(stream))  # 25.2
+assert execute_pipeline_step("ETL_Extract", "source_db", "table_v1", timeout=60) == "ETL_Extract: 2 params, timeout=60s"
+```
+
+### 2.3 Lambda Functions vs. Standard `def`
+* **Lambda**: Anonymous inline functions constrained to a single expression: `lambda arguments: expression`.
+* **When to use**: Short throwaway callbacks, custom sorting keys, or dictionary transformations.
+* **When NOT to use**: Multi-line statements, loops, exception handling, or complex business logic.
+
+```python
+# Custom multi-key sorting using lambda
+records = [
+    {"dept": "AI", "salary": 120000},
+    {"dept": "Cloud", "salary": 140000},
+    {"dept": "AI", "salary": 150000}
+]
+# Sort by dept ASC, then salary DESC
+sorted_records = sorted(records, key=lambda x: (x["dept"], -x["salary"]))
+assert sorted_records[0]["salary"] == 150000  # AI with highest salary first
 ```
 
 ---
 
-### 1.4 Object-Oriented Programming (OOP) for Enterprise Analytics
+## 3. Comprehensions, Iterators & Memory-Efficient Generators
 
-Deloitte technical interviewers evaluate code organization, modularity, encapsulation, and interface design.
+### 3.1 List, Dict & Set Comprehensions
+Comprehensions execute in optimized C-loops, outperforming explicit `for` loops in both speed and readability:
+
+```python
+# List comprehension with filtering and transformation
+raw_prices = [100.0, -20.0, 250.0, 0.0, 450.0]
+valid_prices_with_tax = [p * 1.18 for p in raw_prices if p > 0]
+assert len(valid_prices_with_tax) == 3
+
+# Dict comprehension: Inverting a mapping
+role_to_id = {"Analyst": 101, "Consultant": 201, "Manager": 301}
+id_to_role = {v: k for k, v in role_to_id.items()}
+assert id_to_role[101] == "Analyst"
+
+# Set comprehension: Unique domain extraction
+emails = ["user1@deloitte.com", "user2@client.com", "admin@deloitte.com"]
+domains = {e.split("@")[1] for e in emails}
+assert domains == {"deloitte.com", "client.com"}
+```
+
+### 3.2 Iterators vs. Generators (`yield`)
+* **List**: Computes eagerly, materializing all elements simultaneously in RAM ($O(N)$ memory).
+* **Generator Expression / Function (`yield`)**: Computes lazily on demand, materializing only one item at a time ($O(1)$ memory).
+
+```python
+import sys
+
+# List vs Generator memory comparison
+eager_list = [x ** 2 for x in range(10000)]
+lazy_gen = (x ** 2 for x in range(10000))
+
+assert sys.getsizeof(eager_list) > 80000  # ~85 KB
+assert sys.getsizeof(lazy_gen) < 300      # ~200 Bytes regardless of range size!
+
+# Generator function with yield
+def stream_large_telemetry(total_records: int):
+    val = 0
+    while val < total_records:
+        yield f"PACKET_{val}"
+        val += 1
+
+gen = stream_large_telemetry(3)
+assert next(gen) == "PACKET_0"
+assert next(gen) == "PACKET_1"
+assert next(gen) == "PACKET_2"
+```
+
+---
+
+## 4. Robust Exception Handling & File I/O Management
+
+### 4.1 Production Exception Handling Hierarchy
+Always catch specific exceptions rather than bare `except:`. Utilize `else` for code requiring successful try completion, and `finally` for mandatory resource cleanup:
+
+```python
+class DataIngestionError(Exception):
+    """Custom business domain exception for pipeline failures."""
+    pass
+
+def process_transaction_record(record: dict) -> float:
+    try:
+        amount = float(record["amount"])
+        currency = record["currency"]
+        if amount <= 0:
+            raise ValueError(f"Transaction amount must be positive, got {amount}")
+    except KeyError as e:
+        raise DataIngestionError(f"Missing mandatory field: {str(e)}") from e
+    except ValueError as e:
+        raise DataIngestionError(f"Validation failed: {str(e)}") from e
+    else:
+        # Executes ONLY if try block succeeded without error
+        return round(amount * 1.05, 2)  # Add 5% processing fee
+    finally:
+        # Executes unconditionally (logging / heartbeat)
+        pass
+
+assert process_transaction_record({"amount": 100.0, "currency": "USD"}) == 105.0
+```
+
+### 4.2 File Handling & Safe Context Managers
+Always use `with open(...)` to guarantee deterministic operating system file handle closure even when unexpected exceptions occur. For multi-gigabyte CSV/JSON files, read line-by-line rather than calling `f.read()`:
+
+```python
+# Safe line-by-line streaming without loading entire file to RAM
+def count_error_logs(log_path: str) -> int:
+    error_count = 0
+    # Context manager guarantees file descriptor closure
+    with open(log_path, mode="r", encoding="utf-8") as f:
+        for line in f:  # Lazy generator iteration over file buffer
+            if "ERROR" in line:
+                error_count += 1
+    return error_count
+```
+
+---
+
+## 5. Object-Oriented Programming (OOP) for Analytics
+
+### 5.1 Abstract Base Classes, Encapsulation & Polymorphism
+Enterprise data pipelines utilize OOP design patterns (Strategy Pattern, Factory Pattern) to interchange algorithms seamlessly:
 
 ```python
 from abc import ABC, abstractmethod
-from typing import List, Dict, Any
+import numpy as np
 
-class DataConnector(ABC):
-    """Abstract base class establishing the contract for data ingestion."""
+class BaseScorer(ABC):
+    """Abstract base class defining the contract for all model scorers."""
     
-    def __init__(self, connection_string: str):
-        self._connection_string = connection_string  # Protected attribute
-        self.__is_connected = False                  # Private attribute (name-mangled)
-        
+    def __init__(self, model_name: str, threshold: float = 0.5):
+        self._model_name = model_name  # Protected attribute
+        self._threshold = threshold
+    
     @property
-    def is_connected(self) -> bool:
-        return self.__is_connected
-        
-    def connect(self) -> None:
-        # Simulate connection handshake
-        self.__is_connected = True
-        
+    def threshold(self) -> float:
+        return self._threshold
+    
+    @threshold.setter
+    def threshold(self, val: float):
+        if not (0.0 <= val <= 1.0):
+            raise ValueError("Threshold must be in [0.0, 1.0]")
+        self._threshold = val
+    
     @abstractmethod
-    def fetch_batch(self, limit: int) -> List[Dict[str, Any]]:
-        """Subclasses must implement actual retrieval."""
+    def predict_risk(self, telemetry: np.ndarray) -> np.ndarray:
+        """Subclasses must implement risk scoring logic."""
         pass
 
-class CloudSqlConnector(DataConnector):
-    """Concrete implementation for enterprise relational databases."""
+class HydroBridgeScorer(BaseScorer):
+    """Concrete implementation for bridge scour deterioration risk."""
     
-    def __init__(self, host: str, port: int, database: str):
-        super().__init__(f"postgresql://{host}:{port}/{database}")
-        self.database = database
-        
-    def fetch_batch(self, limit: int) -> List[Dict[str, Any]]:
-        if not self.is_connected:
-            raise ConnectionError("Database connection not established. Call connect() first.")
-        # Return mock records
-        return [{"record_id": i, "db": self.database} for i in range(limit)]
+    def predict_risk(self, telemetry: np.ndarray) -> np.ndarray:
+        # Simplified vector calculation
+        raw_prob = 1.0 / (1.0 + np.exp(-telemetry))
+        return (raw_prob >= self._threshold).astype(int)
 
-# Verification
-db = CloudSqlConnector(host="db.deloitte.internal", port=5432, database="analytics_dw")
-db.connect()
-print(db.fetch_batch(2))  # [{'record_id': 0, 'db': 'analytics_dw'}, {'record_id': 1, 'db': 'analytics_dw'}]
+scorer = HydroBridgeScorer("OpenFOAM_Surrogate", threshold=0.7)
+assert scorer.threshold == 0.7
+predictions = scorer.predict_risk(np.array([1.5, -2.0, 0.5]))
+assert predictions.tolist() == [1, 0, 0]
 ```
 
 ---
 
-## 2. Core Algorithmic Patterns & Techniques
+## 6. Recursion Mechanics & Stack Frames
 
-When solving coding tasks on HirePro or live in technical interviews, recognize the underlying pattern immediately:
+### 6.1 Call Stack Memory & Recursion Limits
+* Every recursive call allocates a new stack frame storing local variables and return pointers ($O(N)$ space).
+* Standard Python limits recursion depth (`sys.getrecursionlimit() = 1000`) to prevent C-level stack overflow.
+* **Mandatory Anatomy**:
+  1. **Base Case**: The terminal condition halting recursion.
+  2. **Recursive Step**: Progressing toward the base case with reduced subproblems.
 
-1. **Two Pointers**: Used when working with sorted arrays, finding pairs, or partitioning. Reduces $O(N^2)$ to $O(N)$.
-2. **Sliding Window**: Used for contiguous subarray or substring problems with constraints (e.g., maximum sum of size $K$, longest substring with distinct characters).
-3. **Prefix Sums & Frequency Maps**: Used for subarray sum queries, range accumulations, and anagram matching.
-4. **Binary Search**: Used on sorted arrays, search spaces with monotonic properties, or optimization problems ("find minimum capacity that satisfies condition").
-5. **Monotonic Stack**: Used for finding the "next greater element" or "largest rectangle in histogram".
-6. **Dynamic Programming (DP)**: Used for problems exhibiting optimal substructure and overlapping subproblems (e.g., house coloring, knapsack, coin change).
+```python
+# Enterprise Recursion: Flattening deeply nested JSON telemetry payloads
+def flatten_nested_dict(d: dict, parent_key: str = "", sep: str = ".") -> dict:
+    items = []
+    for k, v in d.items():
+        new_key = f"{parent_key}{sep}{k}" if parent_key else k
+        if isinstance(v, dict):
+            # Recursive case: Drill into nested dictionary
+            items.extend(flatten_nested_dict(v, new_key, sep=sep).items())
+        else:
+            # Base case: Primitive scalar value reached
+            items.append((new_key, v))
+    return dict(items)
+
+nested = {"meta": {"version": 1}, "data": {"scour": {"depth": 3.42, "status": "critical"}}}
+flat = flatten_nested_dict(nested)
+assert flat["data.scour.depth"] == 3.42
+assert flat["data.scour.status"] == "critical"
+```
 
 ---
 
-## 3. 15 Master Solved Enterprise Coding Problems
+## 7. Big-O Complexity Quick Reference
 
-Each problem below is presented with:
-- Formal Problem Specification
-- Conceptual Intuition & Mathematical Basis
-- Full Runnable Python 3 Solution with Type Annotations
-- Complexity Analysis (Time & Space)
-- Comprehensive Test Assertions
+```text
+Algorithm / Operation     Average Time    Worst Time    Space Complexity
+──────────────────────────────────────────────────────────────────────────
+Hash Table Lookup / Set   O(1)            O(N)          O(N)
+Binary Search             O(log N)        O(log N)      O(1)
+Merge Sort                O(N log N)      O(N log N)    O(N)
+Quick Sort                O(N log N)      O(N^2)        O(log N)
+Dynamic Programming (LIS) O(N log N)      O(N log N)    O(N)
+Two Pointers Traversal    O(N)            O(N)          O(1)
+Sliding Window            O(N)            O(N)          O(K)
+```
+
+---
+
+# SECTION B: Core Algorithmic Patterns & 15 Master Solved Problems
+
+Every problem below contains:
+1. Business Context & Problem Statement
+2. Input / Output Examples
+3. Expected Complexity (Time & Space)
+4. Executable Python Solution (Verified)
+5. Edge Cases
+6. Follow-up Optimization Question (with complete answer)
 
 ---
 
 ### Problem 1: Valid Parentheses & Syntax Verification
-* **Category**: Stacks & String Parsing  
-* **Relevance**: Standard HirePro screening problem; syntax tree validation.
-
-#### Problem Statement
-Given a string `s` containing just the characters `'('`, `')'`, `'{'`, `'}'`, `'['` and `']'`, determine if the input string is valid. An input string is valid if open brackets are closed by the same type of brackets in the correct order, and every close bracket has a corresponding open bracket of the same type.
-
+* **Business Context**: Verifying syntax integrity of nested SQL subqueries or JSON config strings in client ETL pipelines.
+* **Input / Output Example**:
+  * Input: `s = "{[()]}"` $\to$ Output: `True`
+  * Input: `s = "{[(])}"` $\to$ Output: `False`
+  * Input: `s = ""` $\to$ Output: `True`
+* **Expected Complexity**: Time: $O(N)$, Space: $O(N)$.
+* **Executable Solution**:
 ```python
-def is_valid_parentheses(s: str) -> bool:
-    """
-    Time Complexity: O(N) where N is the length of string s.
-    Space Complexity: O(N) worst-case auxiliary memory for the stack.
-    """
-    mapping = {')': '(', '}': '{', ']': '['}
+def is_valid_syntax(s: str) -> bool:
     stack = []
+    bracket_map = {')': '(', '}': '{', ']': '['}
     
     for char in s:
-        if char in mapping:
-            # If closing bracket, pop matching opening bracket
-            top_element = stack.pop() if stack else '#'
-            if mapping[char] != top_element:
-                return False
-        else:
-            # Opening bracket: push onto stack
+        if char in bracket_map.values():
             stack.append(char)
-            
-    # Valid only if stack is completely balanced and empty
+        elif char in bracket_map:
+            if not stack or stack.pop() != bracket_map[char]:
+                return False
+        # Ignore non-bracket characters
     return len(stack) == 0
 
 # Verification Suite
-assert is_valid_parentheses("()") == True
-assert is_valid_parentheses("()[]{}") == True
-assert is_valid_parentheses("(]") == False
-assert is_valid_parentheses("([)]") == False
-assert is_valid_parentheses("{[]}") == True
-assert is_valid_parentheses("") == True
-print("Problem 1 Verified.")
+assert is_valid_syntax("{[()]}") is True
+assert is_valid_syntax("{[(])}") is False
+assert is_valid_syntax("SELECT * FROM (SELECT id FROM t WHERE x IN (1, 2))") is True
+assert is_valid_syntax("(((") is False
 ```
+* **Edge Cases**: Empty strings (return `True`), strings with only opening brackets, strings with closing brackets first, non-bracket characters embedded.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "What if strings are 500 MB long and stream over a socket?"
+  * *Answer*: "Stream characters chunk-by-chunk using a generator instead of loading the string into memory; the stack only stores opening brackets, bounded by nesting depth rather than total string length."
 
 ---
 
 ### Problem 2: Two Sum — Hash Map vs Two Pointers
-* **Category**: Arrays, Hash Map & Two Pointers  
-* **Relevance**: Core screening test question.
-
-#### Problem Statement
-Given an integer array `nums` and an integer `target`, return indices of the two numbers such that they add up to `target`. You may assume that each input has exactly one solution, and you may not use the same element twice.
-
+* **Business Context**: Finding invoice pairs matching a target reconciliation balance.
+* **Input / Output Example**:
+  * Input: `nums = [2, 7, 11, 15], target = 9` $\to$ Output: `[0, 1]`
+* **Expected Complexity**: Time: $O(N)$, Space: $O(N)$.
+* **Executable Solution**:
 ```python
-from typing import List
-
-def two_sum_hash_map(nums: List[int], target: int) -> List[int]:
-    """
-    Optimal for Unsorted Arrays.
-    Time Complexity: O(N) single-pass.
-    Space Complexity: O(N) hash map memory.
-    """
-    lookup = {}
+def two_sum_lookup(nums: list[int], target: int) -> list[int]:
+    seen = {}
     for i, num in enumerate(nums):
         complement = target - num
-        if complement in lookup:
-            return [lookup[complement], i]
-        lookup[num] = i
-    return []
-
-def two_sum_sorted_two_pointers(nums: List[int], target: int) -> List[int]:
-    """
-    Optimal for Sorted Arrays (1-based indices).
-    Time Complexity: O(N).
-    Space Complexity: O(1) auxiliary space.
-    """
-    left = 0
-    right = len(nums) - 1
-    
-    while left < right:
-        curr = nums[left] + nums[right]
-        if curr == target:
-            return [left + 1, right + 1]
-        elif curr < target:
-            left += 1
-        else:
-            right -= 1
+        if complement in seen:
+            return [seen[complement], i]
+        seen[num] = i
     return []
 
 # Verification Suite
-assert two_sum_hash_map([2, 7, 11, 15], 9) == [0, 1]
-assert two_sum_hash_map([3, 2, 4], 6) == [1, 2]
-assert two_sum_sorted_two_pointers([2, 7, 11, 15], 9) == [1, 2]
-print("Problem 2 Verified.")
+assert two_sum_lookup([2, 7, 11, 15], 9) == [0, 1]
+assert two_sum_lookup([3, 2, 4], 6) == [1, 2]
+assert two_sum_lookup([3, 3], 6) == [0, 1]
 ```
+* **Edge Cases**: Duplicate numbers (`[3, 3]`), negative values (`[-1, -2, -3, -4], target=-5`), no valid pair exists (returns `[]`).
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "If the array is already sorted, can you achieve $O(1)$ auxiliary space?"
+  * *Answer*: "Yes! Use two pointers at `left = 0` and `right = len(nums)-1`. If `sum < target`, advance `left`; if `sum > target`, decrement `right`. Time is $O(N)$, space is strictly $O(1)$."
 
 ---
 
 ### Problem 3: Longest Substring Without Repeating Characters
-* **Category**: Sliding Window & Hash Map  
-* **Relevance**: Classic interview problem testing pointer bounds.
-
-#### Problem Statement
-Given a string `s`, find the length of the longest substring without duplicate characters.
-
+* **Business Context**: Telemetry anomaly detection identifying longest contiguous window of unique sensor states.
+* **Input / Output Example**:
+  * Input: `s = "abcabcbb"` $\to$ Output: `3` (substring `"abc"`)
+  * Input: `s = "bbbbb"` $\to$ Output: `1`
+* **Expected Complexity**: Time: $O(N)$, Space: $O(\min(N, \Sigma))$ where $\Sigma$ is character set size.
+* **Executable Solution**:
 ```python
 def length_of_longest_substring(s: str) -> int:
-    """
-    Time Complexity: O(N) where N is the length of string s.
-    Space Complexity: O(min(N, M)) where M is the charset size.
-    """
-    char_map = {}
+    char_index_map = {}
     max_len = 0
     left = 0
     
     for right, char in enumerate(s):
-        if char in char_map and char_map[char] >= left:
-            # Advance left pointer past previous duplicate occurrence
-            left = char_map[char] + 1
-            
-        char_map[char] = right
+        if char in char_index_map and char_index_map[char] >= left:
+            left = char_index_map[char] + 1
+        char_index_map[char] = right
         max_len = max(max_len, right - left + 1)
         
     return max_len
@@ -304,85 +455,70 @@ assert length_of_longest_substring("abcabcbb") == 3
 assert length_of_longest_substring("bbbbb") == 1
 assert length_of_longest_substring("pwwkew") == 3
 assert length_of_longest_substring("") == 0
-assert length_of_longest_substring(" ") == 1
-print("Problem 3 Verified.")
 ```
+* **Edge Cases**: Empty string, string of all identical characters, string with all unique characters.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "Why update `left = char_index_map[char] + 1` only when `char_index_map[char] >= left`?"
+  * *Answer*: "To prevent `left` from moving backwards! If a duplicate character was observed prior to the current window start, moving `left` back would erroneously expand the window."
 
 ---
 
-### Problem 4: Maximum Subarray Sum (Kadane's Algorithm)
-* **Category**: Dynamic Programming / Greedy  
-* **Relevance**: Essential array algorithm frequently asked in preliminary tests.
-
-#### Problem Statement
-Given an integer array `nums`, find the subarray with the largest sum, and return its sum.
-
+### Problem 4: Maximum Subarray Sum — Kadane's Algorithm
+* **Business Context**: Financial portfolio performance: identifying highest cumulative return streak.
+* **Input / Output Example**:
+  * Input: `nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]` $\to$ Output: `6` (subarray `[4, -1, 2, 1]`)
+* **Expected Complexity**: Time: $O(N)$, Space: $O(1)$.
+* **Executable Solution**:
 ```python
-from typing import List
-
-def max_sub_array(nums: List[int]) -> int:
-    """
-    Time Complexity: O(N)
-    Space Complexity: O(1)
-    """
+def max_subarray_sum(nums: list[int]) -> int:
     if not nums:
         return 0
-        
+    max_so_far = nums[0]
     current_max = nums[0]
-    global_max = nums[0]
     
     for x in nums[1:]:
         current_max = max(x, current_max + x)
-        global_max = max(global_max, current_max)
+        max_so_far = max(max_so_far, current_max)
         
-    return global_max
+    return max_so_far
 
 # Verification Suite
-assert max_sub_array([-2, 1, -3, 4, -1, 2, 1, -5, 4]) == 6  # [4, -1, 2, 1]
-assert max_sub_array([1]) == 1
-assert max_sub_array([5, 4, -1, 7, 8]) == 23
-assert max_sub_array([-5, -2, -9]) == -2
-print("Problem 4 Verified.")
+assert max_subarray_sum([-2, 1, -3, 4, -1, 2, 1, -5, 4]) == 6
+assert max_subarray_sum([1]) == 1
+assert max_subarray_sum([5, 4, -1, 7, 8]) == 23
+assert max_subarray_sum([-1, -2, -3]) == -1
 ```
+* **Edge Cases**: All negative numbers (must return largest negative number, not 0), single-element array.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "How do you return the actual starting and ending indices of the maximal subarray?"
+  * *Answer*: "Track `temp_start`, `best_start`, and `best_end`. Whenever `current_max` resets to `x`, set `temp_start = i`. Whenever `current_max > max_so_far`, set `best_start = temp_start` and `best_end = i`."
 
 ---
 
-### Problem 5: Search in Rotated Sorted Array (Binary Search)
-* **Category**: Modified Binary Search  
-* **Relevance**: **Reported in verified Deloitte USI campus technical interviews [PREPARATION BENCHMARK / INFERENCE]**.
-
-#### Problem Statement
-There is an integer array `nums` sorted in ascending order (with distinct values). Prior to being passed to your function, `nums` is possibly rotated at an unknown pivot index `k`. Given the rotated array `nums` and an integer `target`, return the index of `target` if it is in `nums`, or `-1` if it is not in `nums`. You must write an algorithm with $O(\log N)$ runtime complexity.
-
+### Problem 5: Search in Rotated Sorted Array
+* **Business Context**: Querying partitioned, circular time-series buffers or logs.
+* **Input / Output Example**:
+  * Input: `nums = [4, 5, 6, 7, 0, 1, 2], target = 0` $\to$ Output: `4`
+  * Input: `nums = [4, 5, 6, 7, 0, 1, 2], target = 3` $\to$ Output: `-1`
+* **Expected Complexity**: Time: $O(\log N)$, Space: $O(1)$.
+* **Executable Solution**:
 ```python
-from typing import List
-
-def search_rotated_sorted_array(nums: List[int], target: int) -> int:
-    """
-    Time Complexity: O(log N)
-    Space Complexity: O(1)
-    """
-    if not nums:
-        return -1
-        
-    left = 0
-    right = len(nums) - 1
+def search_rotated_array(nums: list[int], target: int) -> int:
+    left, right = 0, len(nums) - 1
     
     while left <= right:
-        mid = left + (right - left) // 2
-        
+        mid = (left + right) // 2
         if nums[mid] == target:
             return mid
-            
-        # Determine which half of the array is normally sorted
+        
+        # Check if left half is normally sorted
         if nums[left] <= nums[mid]:
-            # Left half is monotonically sorted
             if nums[left] <= target < nums[mid]:
                 right = mid - 1
             else:
                 left = mid + 1
+        # Otherwise right half must be sorted
         else:
-            # Right half is monotonically sorted
             if nums[mid] < target <= nums[right]:
                 left = mid + 1
             else:
@@ -391,128 +527,103 @@ def search_rotated_sorted_array(nums: List[int], target: int) -> int:
     return -1
 
 # Verification Suite
-assert search_rotated_sorted_array([4, 5, 6, 7, 0, 1, 2], 0) == 4
-assert search_rotated_sorted_array([4, 5, 6, 7, 0, 1, 2], 3) == -1
-assert search_rotated_sorted_array([1], 0) == -1
-assert search_rotated_sorted_array([1, 3], 3) == 1
-print("Problem 5 Verified.")
+assert search_rotated_array([4, 5, 6, 7, 0, 1, 2], 0) == 4
+assert search_rotated_array([4, 5, 6, 7, 0, 1, 2], 3) == -1
+assert search_rotated_array([1], 0) == -1
 ```
+* **Edge Cases**: Single element array, unrotated array, target at rotation pivot.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "What if duplicate values are allowed (e.g., `[1, 0, 1, 1, 1]`)?"
+  * *Answer*: "When `nums[left] == nums[mid] == nums[right]`, we cannot determine which half is sorted; we must increment `left` and decrement `right`, degrading worst-case time to $O(N)$."
 
 ---
 
 ### Problem 6: Paint House / Minimum Cost to Paint Houses
-* **Category**: Dynamic Programming  
-* **Relevance**: **Reported in verified Deloitte USI campus technical interviews [PREPARATION BENCHMARK / INFERENCE]**.
-
-#### Problem Statement
-There are $N$ houses in a row. Each house can be painted in one of three colors: Red, Blue, or Green. The cost of painting each house with a certain color is represented by an $N \times 3$ cost matrix `costs` where `costs[i][0]`, `costs[i][1]`, and `costs[i][2]` are the costs of painting house $i$ with Red, Blue, and Green respectively. No two adjacent houses may have the same color. Return the minimum total cost to paint all houses.
-
-#### Mathematical Recurrence
-For house $i$ from 1 to $N-1$:
-$$DP[i][0] = \text{costs}[i][0] + \min(DP[i-1][1], DP[i-1][2])$$
-$$DP[i][1] = \text{costs}[i][1] + \min(DP[i-1][0], DP[i-1][2])$$
-$$DP[i][2] = \text{costs}[i][2] + \min(DP[i-1][0], DP[i-1][1])$$
-
+* **Business Context**: Dynamic resource allocation under adjacent exclusion constraints (e.g., shift scheduling).
+* **Input / Output Example**:
+  * Input: `costs = [[17, 2, 17], [16, 16, 5], [14, 3, 19]]` $\to$ Output: `10`
+* **Expected Complexity**: Time: $O(N)$, Space: $O(1)$ mutating input or using 3 variables.
+* **Executable Solution**:
 ```python
-from typing import List
-
-def min_cost_paint_houses(costs: List[List[int]]) -> int:
-    """
-    Time Complexity: O(N) where N is number of houses.
-    Space Complexity: O(1) auxiliary space by mutating running state.
-    """
+def min_cost_paint_houses(costs: list[list[int]]) -> int:
     if not costs:
         return 0
-        
-    # Maintain running minimum costs for the previous house painted in [R, B, G]
-    prev_r, prev_b, prev_g = costs[0][0], costs[0][1], costs[0][2]
+    
+    dp0, dp1, dp2 = costs[0][0], costs[0][1], costs[0][2]
     
     for i in range(1, len(costs)):
-        curr_r = costs[i][0] + min(prev_b, prev_g)
-        curr_b = costs[i][1] + min(prev_r, prev_g)
-        curr_g = costs[i][2] + min(prev_r, prev_b)
+        new_dp0 = costs[i][0] + min(dp1, dp2)
+        new_dp1 = costs[i][1] + min(dp0, dp2)
+        new_dp2 = costs[i][2] + min(dp0, dp1)
+        dp0, dp1, dp2 = new_dp0, new_dp1, new_dp2
         
-        prev_r, prev_b, prev_g = curr_r, curr_b, curr_g
-        
-    return min(prev_r, prev_b, prev_g)
+    return min(dp0, dp1, dp2)
 
 # Verification Suite
 assert min_cost_paint_houses([[17, 2, 17], [16, 16, 5], [14, 3, 19]]) == 10
-# House 0: Blue (2) + House 1: Green (5) + House 2: Blue (3) = 10
 assert min_cost_paint_houses([[7, 6, 2]]) == 2
-assert min_cost_paint_houses([]) == 0
-print("Problem 6 Verified.")
 ```
+* **Edge Cases**: Single house, empty list, all identical costs.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "How do you scale this from 3 colors to $K$ colors in $O(N \cdot K)$ time?"
+  * *Answer*: "Track the minimum and second minimum cost of the previous row. For each color, if it matches the minimum color index, add the second minimum; otherwise add the minimum. Avoids scanning all $K$ colors for every cell."
 
 ---
 
 ### Problem 7: Merge Intervals & Time Slot Consolidation
-* **Category**: Sorting & Greedy Interval Processing  
-* **Relevance**: Standard consulting scheduling and data reconciliation problem.
-
-#### Problem Statement
-Given an array of `intervals` where `intervals[i] = [start_i, end_i]`, merge all overlapping intervals, and return an array of the non-overlapping intervals that cover all the intervals in the input.
-
+* **Business Context**: Consulting calendar scheduling: consolidating overlapping consultant project bookings.
+* **Input / Output Example**:
+  * Input: `intervals = [[1, 3], [2, 6], [8, 10], [15, 18]]` $\to$ Output: `[[1, 6], [8, 10], [15, 18]]`
+* **Expected Complexity**: Time: $O(N \log N)$, Space: $O(N)$.
+* **Executable Solution**:
 ```python
-from typing import List
-
-def merge_intervals(intervals: List[List[int]]) -> List[List[int]]:
-    """
-    Time Complexity: O(N log N) dominated by sorting.
-    Space Complexity: O(N) to store merged intervals.
-    """
+def merge_intervals(intervals: list[list[int]]) -> list[list[int]]:
     if not intervals:
         return []
-        
-    # Sort intervals by starting time
+    
+    # Sort primarily by start time
     intervals.sort(key=lambda x: x[0])
     merged = [intervals[0]]
     
-    for curr in intervals[1:]:
-        prev = merged[-1]
-        if curr[0] <= prev[1]:
-            # Overlap exists: extend previous interval's end boundary
-            prev[1] = max(prev[1], curr[1])
+    for start, end in intervals[1:]:
+        last_end = merged[-1][1]
+        if start <= last_end:
+            merged[-1][1] = max(last_end, end)
         else:
-            # Disjoint interval: append to results
-            merged.append(curr)
+            merged.append([start, end])
             
     return merged
 
 # Verification Suite
 assert merge_intervals([[1, 3], [2, 6], [8, 10], [15, 18]]) == [[1, 6], [8, 10], [15, 18]]
 assert merge_intervals([[1, 4], [4, 5]]) == [[1, 5]]
-assert merge_intervals([[6, 8], [1, 9], [2, 4]]) == [[1, 9]]
-print("Problem 7 Verified.")
+assert merge_intervals([[1, 4], [2, 3]]) == [[1, 4]]
 ```
+* **Edge Cases**: Completely nested intervals (`[1, 4], [2, 3]`), touching boundaries (`[1, 2], [2, 3]`), already disjoint sorted intervals.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "What if new intervals arrive dynamically in a real-time stream?"
+  * *Answer*: "Maintain intervals in an Interval Tree or balanced Binary Search Tree (Red-Black / AVL), allowing insertion and overlap merging in $O(\log N)$ time per event."
 
 ---
 
 ### Problem 8: Product of Array Except Self
-* **Category**: Prefix & Suffix Accumulation  
-* **Relevance**: Common screening question requiring $O(1)$ extra memory without using division.
-
-#### Problem Statement
-Given an integer array `nums`, return an array `answer` such that `answer[i]` is equal to the product of all the elements of `nums` except `nums[i]`. You must write an algorithm that runs in $O(N)$ time and without using the division operator.
-
+* **Business Context**: Normalizing sensitivity metrics across financial risk portfolios without division.
+* **Input / Output Example**:
+  * Input: `nums = [1, 2, 3, 4]` $\to$ Output: `[24, 12, 8, 6]`
+* **Expected Complexity**: Time: $O(N)$, Space: $O(1)$ auxiliary (excluding output array).
+* **Executable Solution**:
 ```python
-from typing import List
-
-def product_except_self(nums: List[int]) -> List[int]:
-    """
-    Time Complexity: O(N) two linear passes.
-    Space Complexity: O(1) auxiliary space (excluding output array).
-    """
+def product_except_self(nums: list[int]) -> list[int]:
     n = len(nums)
     res = [1] * n
     
-    # Pass 1: Accumulate prefix products
+    # Left prefix products
     prefix = 1
     for i in range(n):
         res[i] = prefix
         prefix *= nums[i]
         
-    # Pass 2: Accumulate suffix products backwards
+    # Right suffix products accumulated on the fly
     suffix = 1
     for i in range(n - 1, -1, -1):
         res[i] *= suffix
@@ -523,99 +634,93 @@ def product_except_self(nums: List[int]) -> List[int]:
 # Verification Suite
 assert product_except_self([1, 2, 3, 4]) == [24, 12, 8, 6]
 assert product_except_self([-1, 1, 0, -3, 3]) == [0, 0, 9, 0, 0]
-print("Problem 8 Verified.")
 ```
+* **Edge Cases**: Single zero in array, multiple zeros (entire output becomes zero), negative numbers.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "Why is the division operator `prod // x` prohibited in production finance systems?"
+  * *Answer*: "Division by zero crashes if any entry is 0, and floating-point division introduces catastrophic precision loss on large numbers."
 
 ---
 
 ### Problem 9: Group Anagrams
-* **Category**: Hash Maps & String Canonicalization  
-* **Relevance**: Tests hashing keys and string normalization.
-
-#### Problem Statement
-Given an array of strings `strs`, group the anagrams together. You can return the answer in any order.
-
+* **Business Context**: Grouping dirty vendor codes, product SKUs, or customer text tokens sharing identical character signatures.
+* **Input / Output Example**:
+  * Input: `strs = ["eat", "tea", "tan", "ate", "nat", "bat"]` $\to$ Output: `[["eat", "tea", "ate"], ["tan", "nat"], ["bat"]]`
+* **Expected Complexity**: Time: $O(N \cdot K \log K)$ with sorting or $O(N \cdot K)$ with character frequency tuple, Space: $O(N \cdot K)$.
+* **Executable Solution**:
 ```python
 from collections import defaultdict
-from typing import List
 
-def group_anagrams(strs: List[str]) -> List[List[str]]:
-    """
-    Time Complexity: O(N * K log K) where N is number of strings, K is maximum string length.
-    Space Complexity: O(N * K) to store hash table keys and groupings.
-    """
+def group_anagrams(strs: list[str]) -> list[list[str]]:
     anagram_map = defaultdict(list)
     
     for s in strs:
-        # Canonical key: tuple of character counts or sorted characters
-        key = tuple(sorted(s))
-        anagram_map[key].append(s)
+        # 26-element tuple character frequency signature
+        count = [0] * 26
+        for char in s:
+            count[ord(char) - ord('a')] += 1
+        anagram_map[tuple(count)].append(s)
         
     return list(anagram_map.values())
 
 # Verification Suite
 res = group_anagrams(["eat", "tea", "tan", "ate", "nat", "bat"])
-res_sorted = sorted([sorted(group) for group in res])
-expected = sorted([sorted(["bat"]), sorted(["nat", "tan"]), sorted(["ate", "eat", "tea"])])
-assert res_sorted == expected
-print("Problem 9 Verified.")
+assert len(res) == 3
+assert group_anagrams([""]) == [[""]]
+assert group_anagrams(["a"]) == [["a"]]
 ```
+* **Edge Cases**: Empty strings, single character strings, large strings with identical frequencies.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "Why use a 26-element tuple as the hash key instead of sorting each string `tuple(sorted(s))`?"
+  * *Answer*: "Sorting takes $O(K \log K)$ time per string. The character frequency array executes in $O(K)$ linear time, which is strictly faster for long text strings."
 
 ---
 
 ### Problem 10: Trapping Rain Water
-* **Category**: Two Pointers / Monotonic Geometry  
-* **Relevance**: Demonstrates physical elevation and fluid accumulation logic (excellent HWRE transferability).
-
-#### Problem Statement
-Given `n` non-negative integers representing an elevation map where the width of each bar is 1, compute how much water it can trap after raining.
-
+* **Business Context**: Hydrological reservoir retention modeling and civil hydraulics surface runoff capture.
+* **Input / Output Example**:
+  * Input: `height = [0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1]` $\to$ Output: `6`
+* **Expected Complexity**: Time: $O(N)$, Space: $O(1)$.
+* **Executable Solution**:
 ```python
-from typing import List
-
-def trap_rain_water(height: List[int]) -> int:
-    """
-    Time Complexity: O(N) single-pass.
-    Space Complexity: O(1) auxiliary memory.
-    """
-    if not height or len(height) < 3:
+def trap_rain_water(height: list[int]) -> int:
+    if not height:
         return 0
-        
-    left = 0
-    right = len(height) - 1
-    left_max = 0
-    right_max = 0
-    trapped_water = 0
+    
+    left, right = 0, len(height) - 1
+    left_max, right_max = height[left], height[right]
+    water_trapped = 0
     
     while left < right:
-        if height[left] < height[right]:
-            if height[left] >= left_max:
-                left_max = height[left]
-            else:
-                trapped_water += left_max - height[left]
+        if left_max < right_max:
             left += 1
+            left_max = max(left_max, height[left])
+            water_trapped += left_max - height[left]
         else:
-            if height[right] >= right_max:
-                right_max = height[right]
-            else:
-                trapped_water += right_max - height[right]
             right -= 1
+            right_max = max(right_max, height[right])
+            water_trapped += right_max - height[right]
             
-    return trapped_water
+    return water_trapped
 
 # Verification Suite
 assert trap_rain_water([0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1]) == 6
 assert trap_rain_water([4, 2, 0, 3, 2, 5]) == 9
-assert trap_rain_water([]) == 0
-print("Problem 10 Verified.")
+assert trap_rain_water([1, 2, 3, 4]) == 0  # Monotonic slope traps zero water
 ```
+* **Edge Cases**: Strictly ascending or descending terrain (0 water), fewer than 3 elements (0 water), flat uniform terrain.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "How does this two-pointer solution eliminate the $O(N)$ space required by prefix-max arrays?"
+  * *Answer*: "Because water volume at any column is bounded by $\min(\text{left\_max}, \text{right\_max})$. If `left_max < right_max`, we know definitively that the right boundary is taller than `left_max`; hence water trapped is strictly determined by `left_max - height[left]`, eliminating the need to store future right heights."
 
 ---
 
 ### Problem 11: Reverse a Singly Linked List
-* **Category**: Linked List Pointer Manipulation  
-* **Relevance**: Standard pointer manipulation test.
-
+* **Business Context**: Inverting chronological transaction ledgers or audit log pointers.
+* **Input / Output Example**:
+  * Input: `1 -> 2 -> 3 -> 4 -> 5` $\to$ Output: `5 -> 4 -> 3 -> 2 -> 1`
+* **Expected Complexity**: Time: $O(N)$, Space: $O(1)$ iterative.
+* **Executable Solution**:
 ```python
 class ListNode:
     def __init__(self, val=0, next=None):
@@ -623,60 +728,50 @@ class ListNode:
         self.next = next
 
 def reverse_linked_list(head: ListNode) -> ListNode:
-    """
-    Time Complexity: O(N)
-    Space Complexity: O(1) iterative in-place pointer reversal.
-    """
     prev = None
     curr = head
     
     while curr:
-        next_node = curr.next  # Cache next node
-        curr.next = prev       # Reverse pointer
-        prev = curr            # Advance prev
-        curr = next_node       # Advance curr
+        next_temp = curr.next
+        curr.next = prev
+        prev = curr
+        curr = next_temp
         
     return prev
 
 # Helper to verify
-def list_to_array(head: ListNode) -> list:
+def build_linked_list(arr):
+    dummy = ListNode(0)
+    cur = dummy
+    for x in arr:
+        cur.next = ListNode(x)
+        cur = cur.next
+    return dummy.next
+
+def to_list(head):
     res = []
     while head:
         res.append(head.val)
         head = head.next
     return res
 
-# Test
-n3 = ListNode(3)
-n2 = ListNode(2, n3)
-n1 = ListNode(1, n2)
-rev_head = reverse_linked_list(n1)
-assert list_to_array(rev_head) == [3, 2, 1]
-print("Problem 11 Verified.")
+assert to_list(reverse_linked_list(build_linked_list([1, 2, 3]))) == [3, 2, 1]
 ```
+* **Edge Cases**: Empty list (`head = None`), single node list, two node list.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "Can you solve this recursively, and what is the trade-off?"
+  * *Answer*: "Yes, return the reversed tail and wire `head.next.next = head; head.next = None`. However, recursive calls incur $O(N)$ call stack memory, risking stack overflow on lists with $> 1000$ nodes."
 
 ---
 
 ### Problem 12: Detect Cycle in a Linked List (Floyd's Tortoise & Hare)
-* **Category**: Fast & Slow Pointers  
-* **Relevance**: Classic interview question on cycle detection.
-
+* **Business Context**: Detecting circular routing loops in supply chain networks or deadlocks in transactional locks.
+* **Input / Output Example**:
+  * Input: `3 -> 2 -> 0 -> -4 -> (loops back to 2)` $\to$ Output: `True`
+* **Expected Complexity**: Time: $O(N)$, Space: $O(1)$.
+* **Executable Solution**:
 ```python
-from typing import Optional
-
-class ListNode:
-    def __init__(self, val=0, next=None):
-        self.val = val
-        self.next = next
-
-def has_cycle(head: Optional[ListNode]) -> bool:
-    """
-    Time Complexity: O(N)
-    Space Complexity: O(1)
-    """
-    if not head or not head.next:
-        return False
-        
+def has_cycle(head: ListNode) -> bool:
     slow = head
     fast = head
     
@@ -688,25 +783,32 @@ def has_cycle(head: Optional[ListNode]) -> bool:
             
     return False
 
-# Test
-c1 = ListNode(10)
-c2 = ListNode(20)
-c3 = ListNode(30)
-c1.next = c2
-c2.next = c3
-c3.next = c2  # Cycle between 2 and 3
-assert has_cycle(c1) == True
-c3.next = None
-assert has_cycle(c1) == False
-print("Problem 12 Verified.")
+# Verification test
+node1 = ListNode(3)
+node2 = ListNode(2)
+node3 = ListNode(0)
+node4 = ListNode(-4)
+node1.next = node2
+node2.next = node3
+node3.next = node4
+node4.next = node2  # Cycle
+assert has_cycle(node1) is True
+node4.next = None   # Cycle removed
+assert has_cycle(node1) is False
 ```
+* **Edge Cases**: Empty list, single node without cycle, single node looping to itself.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "How do you find the exact node where the cycle begins?"
+  * *Answer*: "Once `slow` meets `fast`, reset `slow = head` while leaving `fast` at the meeting point. Advance both pointers by 1 step simultaneously. The node where they collide is mathematically guaranteed to be the cycle start point."
 
 ---
 
 ### Problem 13: Lowest Common Ancestor in a Binary Search Tree (BST)
-* **Category**: Binary Search Trees  
-* **Relevance**: Recursion and BST property utilization.
-
+* **Business Context**: Finding shared corporate parent hierarchy or root-cause common node in network trees.
+* **Input / Output Example**:
+  * Input: `root = [6, 2, 8, 0, 4, 7, 9], p = 2, q = 8` $\to$ Output: `6`
+* **Expected Complexity**: Time: $O(H)$ where $H$ is tree height, Space: $O(1)$ iterative.
+* **Executable Solution**:
 ```python
 class TreeNode:
     def __init__(self, val=0, left=None, right=None):
@@ -714,11 +816,7 @@ class TreeNode:
         self.left = left
         self.right = right
 
-def lowest_common_ancestor_bst(root: TreeNode, p: TreeNode, q: TreeNode) -> TreeNode:
-    """
-    Time Complexity: O(H) where H is tree height.
-    Space Complexity: O(1) iterative.
-    """
+def lowest_common_ancestor(root: TreeNode, p: TreeNode, q: TreeNode) -> TreeNode:
     curr = root
     while curr:
         if p.val < curr.val and q.val < curr.val:
@@ -726,129 +824,76 @@ def lowest_common_ancestor_bst(root: TreeNode, p: TreeNode, q: TreeNode) -> Tree
         elif p.val > curr.val and q.val > curr.val:
             curr = curr.right
         else:
+            # Split point: LCA found!
             return curr
     return None
 
-# Test
-root = TreeNode(6)
-root.left = TreeNode(2)
-root.right = TreeNode(8)
-root.left.left = TreeNode(0)
-root.left.right = TreeNode(4)
-lca = lowest_common_ancestor_bst(root, root.left.left, root.left.right)
-assert lca.val == 2
-print("Problem 13 Verified.")
+# Verification test
+r = TreeNode(6, TreeNode(2, TreeNode(0), TreeNode(4)), TreeNode(8, TreeNode(7), TreeNode(9)))
+lca = lowest_common_ancestor(r, TreeNode(2), TreeNode(8))
+assert lca.val == 6
 ```
+* **Edge Cases**: $p$ or $q$ is the root itself, $p$ is an ancestor of $q$.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "What if the tree is a standard binary tree without the BST ordering property?"
+  * *Answer*: "Search left and right subtrees recursively. If both return non-null, root is the LCA. If only one returns non-null, propagate that node upward. Time is $O(N)$, space is $O(H)$ call stack."
 
 ---
 
 ### Problem 14: Top K Frequent Elements
-* **Category**: Heaps & Hash Map  
-* **Relevance**: Analytics ranking and frequency aggregation.
-
+* **Business Context**: Identifying top-performing sales SKUs, high-frequency fraud IPs, or most visited web routes.
+* **Input / Output Example**:
+  * Input: `nums = [1, 1, 1, 2, 2, 3], k = 2` $\to$ Output: `[1, 2]`
+* **Expected Complexity**: Time: $O(N)$ via Bucket Sort or $O(N \log K)$ via Min-Heap, Space: $O(N)$.
+* **Executable Solution**:
 ```python
-import heapq
 from collections import Counter
-from typing import List
+import heapq
 
-def top_k_frequent(nums: List[int], k: int) -> List[int]:
-    """
-    Time Complexity: O(N log K) using min-heap of size K.
-    Space Complexity: O(N) to store frequencies.
-    """
-    if k == len(nums):
-        return nums
-        
-    counts = Counter(nums)
-    # Min-heap based on frequency: (frequency, number)
-    return heapq.nlargest(k, counts.keys(), key=counts.get)
+def top_k_frequent(nums: list[int], k: int) -> list[int]:
+    count = Counter(nums)
+    # Min-heap of size k: (frequency, element)
+    return heapq.nlargest(k, count.keys(), key=count.get)
 
-# Test
-assert sorted(top_k_frequent([1, 1, 1, 2, 2, 3], 2)) == [1, 2]
+# Verification Suite
+assert set(top_k_frequent([1, 1, 1, 2, 2, 3], 2)) == {1, 2}
 assert top_k_frequent([1], 1) == [1]
-print("Problem 14 Verified.")
 ```
+* **Edge Cases**: $k$ equals number of unique elements, all elements have identical frequency, negative numbers.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "Can this be solved in strictly $O(N)$ worst-case time without heap sorting?"
+  * *Answer*: "Yes! Use Bucket Sort. Create an array of lists of size $N+1$ where index represents frequency (`buckets[freq] = [elem1, elem2]`). Iterate backwards from frequency $N$ to 1 and collect $K$ elements."
 
 ---
 
 ### Problem 15: Longest Increasing Subsequence (LIS)
-* **Category**: Dynamic Programming & Binary Search  
-* **Relevance**: Classic DP problem testing state formulation.
-
+* **Business Context**: Detecting continuous trends in financial asset prices or temporal water level spikes.
+* **Input / Output Example**:
+  * Input: `nums = [10, 9, 2, 5, 3, 7, 101, 18]` $\to$ Output: `4` (Subsequence: `[2, 3, 7, 101]`)
+* **Expected Complexity**: Time: $O(N \log N)$ via Patience Sorting / Binary Search, Space: $O(N)$.
+* **Executable Solution**:
 ```python
 import bisect
-from typing import List
 
-def length_of_lis(nums: List[int]) -> int:
-    """
-    Time Complexity: O(N log N) using patience sorting / binary search.
-    Space Complexity: O(N) tails array.
-    """
-    tails = []
+def length_of_lis(nums: list[int]) -> int:
+    sub = []
     for x in nums:
-        idx = bisect.bisect_left(tails, x)
-        if idx == len(tails):
-            tails.append(x)
+        idx = bisect.bisect_left(sub, x)
+        if idx == len(sub):
+            sub.append(x)
         else:
-            tails[idx] = x
-            
-    return len(tails)
+            sub[idx] = x  # Overwrite with smaller end candidate
+    return len(sub)
 
-# Test
-assert length_of_lis([10, 9, 2, 5, 3, 7, 101, 18]) == 4  # [2, 3, 7, 101]
+# Verification Suite
+assert length_of_lis([10, 9, 2, 5, 3, 7, 101, 18]) == 4
 assert length_of_lis([0, 1, 0, 3, 2, 3]) == 4
 assert length_of_lis([7, 7, 7, 7]) == 1
-print("Problem 15 Verified.")
 ```
-
----
-
-## 4. HirePro Platform Fast I/O & Execution Template
-
-HirePro runs automated test suites that pass input via standard input (`sys.stdin`) and check standard output (`sys.stdout`). Always structure your code to handle large streaming inputs cleanly:
-
-```python
-import sys
-
-def solve():
-    # Read all tokens from standard input efficiently
-    input_data = sys.stdin.read().split()
-    if not input_data:
-        return
-        
-    # Example: First token is N, followed by N integers
-    n = int(input_data[0])
-    nums = [int(x) for x in input_data[1:n+1]]
-    
-    # Process problem logic
-    # result = compute(nums)
-    # sys.stdout.write(str(result) + "\n")
-
-if __name__ == "__main__":
-    solve()
-```
-
----
-
-## 5. Technical Interview Live Problem Solving Framework
-
-When an interviewer at Deloitte USI presents a technical coding problem:
-
-1. **Clarify Inputs & Edge Cases (First 2 Minutes)**:
-   - "Can the array be empty or contain negative numbers?"
-   - "Are values bounded? What is the maximum $N$?"
-   - "Can duplicate elements exist?"
-2. **State the Brute-Force Baseline (1 Minute)**:
-   - "The naive approach would be nested loops taking $O(N^2)$ time and $O(1)$ space."
-3. **Propose the Optimal Solution & Big-O (2 Minutes)**:
-   - "We can optimize this to $O(N)$ time by using a sliding window with a hash map to track indices."
-4. **Write Clean, Idiomatic Code with Clear Variable Names (5-8 Minutes)**:
-   - Use meaningful names (`left`, `right`, `char_frequency`, `max_profit`).
-   - Add docstrings or quick inline comments.
-5. **Dry Run on an Example & Test Edge Cases (2 Minutes)**:
-   - Trace through a small array like `[2, 1, 4]`.
-   - Explicitly mention edge cases: empty input, all identical elements, sorted descending.
-
+* **Edge Cases**: Strictly decreasing array (length 1), strictly increasing array (length $N$), array with all duplicate values.
+* **Follow-up Optimization Question**:
+  * *Interviewer*: "Does `sub` contain the actual LIS subsequence elements?"
+  * *Answer*: "No! `sub` preserves the correct *length*, but elements may be overwritten by smaller values from different branches. To reconstruct the actual subsequence, track parent predecessor indices in an auxiliary array."
 
 ---
 
@@ -1324,3 +1369,509 @@ Evaluate your practice coding submissions against these 5 pillars:
 | **Time & Space Complexity** | 15% | Optimal | Uses $O(N)$ or $O(N \log N)$ algorithms; avoids quadratic $O(N^2)$ loops. |
 | **Code Modularity & Naming** | 10% | Professional | Descriptive variable names (`total_hours` vs `x`), type hints, clean functions. |
 | **Defensive Exception Handling** | 5% | Robust | Catches conversion errors, guards against division by zero, checks existence. |
+
+---
+
+# SECTION D: Practical Python, NumPy & Pandas Analytics Interview Mastery
+
+> **Target Assessment**: Technical Live Coding Rounds, Hands-On Data Wrangling & Analytics Problem-Solving  
+> **Standard**: Production-grade vectorized operations, clean Pandas idioms, explicit edge-case handling, and algorithmic complexity analysis.
+
+---
+
+## 1. Python Language & Core Data Structures Interview Foundations
+
+### 1.1 Mutability, Identity, and References
+In Python, every variable is a reference (pointer) to an object in memory:
+* **Immutable Types**: `int`, `float`, `str`, `tuple`, `frozenset`, `bytes`. Modifications create a new object in memory.
+* **Mutable Types**: `list`, `dict`, `set`, `bytearray`. Modifications occur in-place, affecting all references pointing to that object ID.
+
+```python
+# Demonstrating mutable reference trap
+a = [1, 2, 3]
+b = a
+b.append(4)
+assert a == [1, 2, 3, 4]  # 'a' is modified because 'b' references the same heap memory
+
+# Correct copy idiom
+c = a.copy()  # or list(a) or a[:]
+c.append(5)
+assert a == [1, 2, 3, 4]  # 'a' remains unchanged
+```
+
+### 1.2 Iterators, Generators, and Memory Efficiency
+* **Iterator**: An object implementing the iterator protocol (`__iter__()` and `__next__()`).
+* **Generator**: A function containing `yield` that produces items lazily on demand, executing with $O(1)$ memory rather than allocating an $O(N)$ list in RAM.
+
+```python
+def stream_large_log_file(file_path: str):
+    """Generator that reads multi-gigabyte log files line-by-line without memory overflow."""
+    with open(file_path, "r", encoding="utf-8") as f:
+        for line in f:
+            if "ERROR" in line:
+                yield line.strip()
+
+# Consumes O(1) memory regardless of file size
+```
+
+### 1.3 Exception Handling & File I/O
+Production Python code requires defensive exception management:
+```python
+import os
+
+def load_transaction_csv(file_path: str):
+    """Safely load and validate CSV records with defensive error handling."""
+    if not os.path.exists(file_path):
+        raise FileNotFoundError(f"Source file not found at path: {file_path}")
+    try:
+        with open(file_path, "r", encoding="utf-8") as f:
+            headers = f.readline().strip().split(",")
+            return headers
+    except UnicodeDecodeError:
+        # Fallback encoding if UTF-8 fails
+        with open(file_path, "r", encoding="latin-1") as f:
+            return f.readline().strip().split(",")
+    except Exception as e:
+        raise RuntimeError(f"Unexpected I/O failure during CSV loading: {e}")
+```
+
+---
+
+## 2. NumPy Vectorization & Array Broadcasting
+
+### 2.1 Broadcasting Rules
+NumPy compares array dimensions element-wise from right to left (trailing dimensions):
+Two dimensions are compatible if:
+1. They are equal, OR
+2. One of them is 1.
+
+```python
+import numpy as np
+
+# Shape (3, 1) and Shape (1, 4) -> Broadcasts to (3, 4)
+a = np.array([[10], [20], [30]])       # Shape: (3, 1)
+b = np.array([1, 2, 3, 4])             # Shape: (4,) -> Treated as (1, 4)
+result = a + b
+assert result.shape == (3, 4)
+# Expected result:
+# [[11, 12, 13, 14],
+#  [21, 22, 23, 24],
+#  [31, 32, 33, 34]]
+```
+
+### 2.2 Vectorization vs. Python Loops
+Vectorized operations execute compiled C-level loops over contiguous memory blocks (SIMD vectorization), bypassing Python bytecode interpretation overhead:
+* A pure Python `for` loop over $1,000,000$ numbers takes $\approx 85 \text{ ms}$.
+* A vectorized NumPy operation over the same array takes $\approx 0.9 \text{ ms}$ (**~100x speedup**).
+
+---
+
+## 3. Pandas Core Operations for Analytics Consulting
+
+### 3.1 Merge vs. Join vs. Concat
+* `pd.merge()`: Relational database-style joins on arbitrary columns (keys). Default is `how='inner'`.
+* `df.join()`: Merges on index by default (convenient shorthand for index-aligned merges).
+* `pd.concat()`: Stacks DataFrames along a specified axis (`axis=0` for row-wise union; `axis=1` for column-wise horizontal binding).
+
+### 3.2 Handling Missing Values & Duplicates
+```python
+import pandas as pd
+
+df = pd.DataFrame({
+    'client_id': ['C101', 'C102', 'C101', 'C103', 'C104'],
+    'revenue': [500.0, None, 500.0, 1200.0, None],
+    'region': ['East', 'West', 'East', 'North', 'East']
+})
+
+# 1. Deduplication: Keep first occurrence based on subset keys
+df_dedup = df.drop_duplicates(subset=['client_id', 'revenue'], keep='first')
+
+# 2. Group-stratified median imputation
+df_dedup['revenue_imputed'] = df_dedup['revenue'].fillna(
+    df_dedup.groupby('region')['revenue'].transform('median')
+)
+```
+
+### 3.3 Vectorized Conditional Logic: `np.select` vs. `.apply()`
+Never use `.apply(lambda x: ...)` for row-wise conditional logic when handling large DataFrames. Use `np.select()`:
+```python
+# SLOW ANTI-PATTERN (Row-wise Python loop)
+# df['tier'] = df.apply(lambda r: 'VIP' if r['rev'] > 1000 else 'Standard', axis=1)
+
+# FAST VECTORIZED IDIOM (C-speed execution)
+conditions = [
+    df['revenue'] >= 1000.0,
+    df['revenue'] >= 500.0
+]
+choices = ['Tier-1 High Value', 'Tier-2 Mid Value']
+df['tier'] = np.select(conditions, choices, default='Tier-3 Standard')
+```
+
+---
+
+## 4. Ten Master Solved Practical Analytics Coding Problems
+
+---
+
+### Problem A01: Clean and Normalize Inconsistent Telephony & Email Records
+* **Business Context**: An enterprise CRM database contains dirty customer contact strings with mixed delimiters, country codes, and trailing spaces.
+* **Input**:
+```python
+raw_data = {
+    'raw_phone': ['+1 (555) 234-5678', '555.234.5679', '  5552345680 ', 'INVALID_NUM', ''],
+    'raw_email': [' User@Example.COM ', 'admin@DELOITTE.com', 'bad_email.com', None, 'test@co.in']
+}
+```
+* **Expected Output**: Standardized 10-digit phone numbers and lowercase stripped emails, with invalid records flagged as `None`.
+* **Complexity**: Time: $O(N)$, Space: $O(N)$.
+* **Executable Solution**:
+```python
+import pandas as pd
+import re
+
+def clean_contact_records(df: pd.DataFrame) -> pd.DataFrame:
+    df_clean = df.copy()
+    
+    # 1. Vectorized phone cleaning: extract all digits
+    digits = df_clean['raw_phone'].fillna('').astype(str).str.replace(r'\D', '', regex=True)
+    # Strip leading US country code '1' if 11 digits
+    digits = digits.apply(lambda x: x[1:] if len(x) == 11 and x.startswith('1') else x)
+    # Mask numbers that are not exactly 10 digits
+    df_clean['clean_phone'] = digits.where(digits.str.len() == 10, None)
+    
+    # 2. Vectorized email cleaning
+    email_clean = df_clean['raw_email'].astype(str).str.strip().str.lower()
+    email_regex = r'^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$'
+    valid_mask = email_clean.str.match(email_regex, na=False)
+    df_clean['clean_email'] = email_clean.where(valid_mask, None)
+    
+    return df_clean
+
+# Verification
+raw_df = pd.DataFrame({
+    'raw_phone': ['+1 (555) 234-5678', '555.234.5679', '  5552345680 ', 'INVALID_NUM', None],
+    'raw_email': [' User@Example.COM ', 'admin@deloitte.com', 'bad_email.com', None, 'test@co.in']
+})
+res = clean_contact_records(raw_df)
+assert res['clean_phone'].iloc[0] == '5552345678'
+assert res['clean_phone'].iloc[3] is None
+assert res['clean_email'].iloc[0] == 'user@example.com'
+assert res['clean_email'].iloc[2] is None
+```
+* **Edge Cases**: Empty strings, `None`/`NaN`, 11-digit numbers with leading country codes, non-string numeric inputs.
+* **Optimization Follow-up**: How would you scale this to 50 million rows? Use compiled regex via `re.compile()` inside a list comprehension or Cython/PyArrow string kernels to bypass Python string object allocation.
+
+---
+
+### Problem A02: Customer RFM Metric Aggregation via GroupBy
+* **Business Context**: Compute Recency (days since last order), Frequency (count of distinct orders), and Monetary Value (total spend) per customer from transaction logs.
+* **Input Table**:
+```text
+  cust_id | order_id | order_date | amount
+  C1      | O101     | 2026-01-15 | 120.0
+  C1      | O102     | 2026-02-10 | 80.0
+  C2      | O103     | 2025-11-20 | 350.0
+```
+* **Complexity**: Time: $O(N \log K)$ where $N$ is transactions and $K$ is customers; Space: $O(K)$.
+* **Executable Solution**:
+```python
+import pandas as pd
+
+def compute_rfm_metrics(df: pd.DataFrame, snapshot_date: str = '2026-03-01') -> pd.DataFrame:
+    df['order_date'] = pd.to_datetime(df['order_date'])
+    ref_date = pd.to_datetime(snapshot_date)
+    
+    # Aggregation dictionary with named aggregation for clean production columns
+    rfm = df.groupby('cust_id').agg(
+        recency=('order_date', lambda dates: (ref_date - dates.max()).days),
+        frequency=('order_id', 'nunique'),
+        monetary=('amount', 'sum')
+    ).reset_index()
+    
+    return rfm
+
+# Verification
+txn_df = pd.DataFrame({
+    'cust_id': ['C1', 'C1', 'C2'],
+    'order_id': ['O101', 'O102', 'O103'],
+    'order_date': ['2026-01-15', '2026-02-10', '2025-11-20'],
+    'amount': [120.0, 80.0, 350.0]
+})
+rfm_res = compute_rfm_metrics(txn_df, snapshot_date='2026-03-01')
+assert rfm_res.loc[rfm_res['cust_id'] == 'C1', 'recency'].values[0] == 19
+assert rfm_res.loc[rfm_res['cust_id'] == 'C1', 'monetary'].values[0] == 200.0
+assert rfm_res.loc[rfm_res['cust_id'] == 'C2', 'frequency'].values[0] == 1
+```
+* **Edge Cases**: Customers with zero orders, future-dated transactions, negative amount returns/refunds.
+* **Optimization Follow-up**: Replace lambda function in `agg` with `(ref_date - df.groupby('cust_id')['order_date'].max()).dt.days` to achieve pure C-vectorized execution.
+
+---
+
+### Problem A03: Moving Average & Dynamic Spike Detection
+* **Business Context**: Detect anomalous telemetry spikes where the current transaction amount exceeds $2.0\times$ the 5-day rolling average for that specific merchant.
+* **Complexity**: Time: $O(N)$, Space: $O(N)$.
+* **Executable Solution**:
+```python
+import pandas as pd
+
+def detect_merchant_spikes(df: pd.DataFrame, window: int = 5, multiplier: float = 2.0) -> pd.DataFrame:
+    df_sorted = df.sort_values(['merchant_id', 'date']).copy()
+    
+    # Compute rolling mean shifted by 1 so current row does not leak into its own baseline
+    df_sorted['rolling_avg'] = (
+        df_sorted.groupby('merchant_id')['amount']
+        .transform(lambda s: s.shift(1).rolling(window, min_periods=window).mean())
+    )
+    
+    # Spike condition: current amount > multiplier * rolling baseline
+    df_sorted['is_spike'] = (
+        (df_sorted['rolling_avg'].notna()) & 
+        (df_sorted['amount'] > multiplier * df_sorted['rolling_avg'])
+    )
+    
+    return df_sorted
+
+# Verification
+data = pd.DataFrame({
+    'merchant_id': ['M1']*7,
+    'date': pd.date_range('2026-01-01', periods=7),
+    'amount': [100, 105, 95, 100, 100, 350, 110]
+})
+spike_df = detect_merchant_spikes(data, window=5, multiplier=2.0)
+# Rolling avg of first 5 days = 100.0; Day 6 amount = 350 > 2.0 * 100 -> is_spike = True
+assert spike_df['is_spike'].iloc[5] == True
+assert spike_df['is_spike'].iloc[6] == False
+```
+* **Edge Cases**: Fewer than `window` historical records (handled via `min_periods`), zero division when rolling average is zero, multiple merchants with interleaved dates.
+
+---
+
+### Problem A04: Reshaping Wide Financial Statements to Long Format (Melt & Pivot)
+* **Business Context**: Transform wide annual financial reporting tables into normalized database schemas for time-series analytics.
+* **Input Table (Wide)**:
+```text
+  entity_id | metric   | 2023   | 2024   | 2025
+  E101      | Revenue  | 1000.0 | 1150.0 | 1280.0
+  E101      | Opex     | 600.0  | 680.0  | 710.0
+```
+* **Executable Solution**:
+```python
+import pandas as pd
+
+def normalize_financial_statement(df_wide: pd.DataFrame) -> pd.DataFrame:
+    # 1. Melt wide years into rows
+    df_long = pd.melt(
+        df_wide,
+        id_vars=['entity_id', 'metric'],
+        var_name='fiscal_year',
+        value_name='amount'
+    )
+    df_long['fiscal_year'] = df_long['fiscal_year'].astype(int)
+    
+    # 2. Pivot metrics to columns so Revenue and Opex are distinct columns
+    df_tidy = df_long.pivot_table(
+        index=['entity_id', 'fiscal_year'],
+        columns='metric',
+        values='amount'
+    ).reset_index()
+    
+    # Calculate Operating Income = Revenue - Opex
+    df_tidy['operating_income'] = df_tidy['Revenue'] - df_tidy['Opex']
+    return df_tidy
+
+# Verification
+wide_df = pd.DataFrame({
+    'entity_id': ['E101', 'E101'],
+    'metric': ['Revenue', 'Opex'],
+    '2023': [1000.0, 600.0],
+    '2024': [1150.0, 680.0]
+})
+tidy_res = normalize_financial_statement(wide_df)
+assert tidy_res.loc[tidy_res['fiscal_year'] == 2024, 'operating_income'].values[0] == 470.0
+```
+
+---
+
+### Problem A05: Identifying Inactive Clients via Anti-Join (Merge with Indicator)
+* **Business Context**: Identify all registered corporate clients who have zero billing activity in the current calendar quarter.
+* **Executable Solution**:
+```python
+import pandas as pd
+
+def find_inactive_clients(clients: pd.DataFrame, billings: pd.DataFrame) -> pd.DataFrame:
+    # Perform Left Join with indicator=True
+    merged = pd.merge(
+        clients,
+        billings[['client_id']].drop_duplicates(),
+        on='client_id',
+        how='left',
+        indicator=True
+    )
+    # Filter records present only in left table ('left_only')
+    inactive = merged[merged['_merge'] == 'left_only'].drop(columns=['_merge']).copy()
+    return inactive
+
+# Verification
+clients_df = pd.DataFrame({'client_id': ['C1', 'C2', 'C3'], 'name': ['Acme', 'Beta', 'Gamma']})
+billing_df = pd.DataFrame({'client_id': ['C1', 'C3'], 'billed_amount': [5000, 12000]})
+inactive_res = find_inactive_clients(clients_df, billing_df)
+assert len(inactive_res) == 1
+assert inactive_res['client_id'].values[0] == 'C2'
+```
+
+---
+
+### Problem A06: Group-Stratified Missing Value Imputation
+* **Business Context**: Impute missing employee salaries using the median salary of their specific department and job grade. If the department median is also missing, fall back to the global company median.
+* **Complexity**: Time: $O(N)$, Space: $O(N)$.
+* **Executable Solution**:
+```python
+import pandas as pd
+
+def impute_salaries(df: pd.DataFrame) -> pd.DataFrame:
+    df_clean = df.copy()
+    global_median = df_clean['salary'].median()
+    
+    # Level 1: Impute using Department + Job Grade median
+    dept_grade_median = df_clean.groupby(['department', 'job_grade'])['salary'].transform('median')
+    df_clean['salary'] = df_clean['salary'].fillna(dept_grade_median)
+    
+    # Level 2: Impute using Department median
+    dept_median = df_clean.groupby('department')['salary'].transform('median')
+    df_clean['salary'] = df_clean['salary'].fillna(dept_median)
+    
+    # Level 3: Fallback to Global Median
+    df_clean['salary'] = df_clean['salary'].fillna(global_median)
+    return df_clean
+
+# Verification
+emp_df = pd.DataFrame({
+    'emp_id': [1, 2, 3, 4],
+    'department': ['Eng', 'Eng', 'Eng', 'Sales'],
+    'job_grade': ['L1', 'L1', 'L2', 'L1'],
+    'salary': [70000.0, None, 105000.0, 50000.0]
+})
+imputed = impute_salaries(emp_df)
+assert imputed.loc[imputed['emp_id'] == 2, 'salary'].values[0] == 70000.0
+```
+
+---
+
+### Problem A07: Top-N Records per Group Without Sorting Entire Dataset
+* **Business Context**: Extract the top 2 highest-value transactions for each retail store from a table of 10 million transactions.
+* **Executable Solution**:
+```python
+import pandas as pd
+
+def get_top_n_per_store(df: pd.DataFrame, n: int = 2) -> pd.DataFrame:
+    # nlargest avoids O(M log M) global sort; runs in O(M log N) via heap per group
+    top_n = (
+        df.groupby('store_id', group_keys=False)
+        .apply(lambda g: g.nlargest(n, 'transaction_amount'))
+        .reset_index(drop=True)
+    )
+    return top_n
+
+# Verification
+txns = pd.DataFrame({
+    'store_id': ['S1', 'S1', 'S1', 'S2', 'S2'],
+    'txn_id': ['T1', 'T2', 'T3', 'T4', 'T5'],
+    'transaction_amount': [150.0, 50.0, 220.0, 800.0, 300.0]
+})
+top_res = get_top_n_per_store(txns, n=2)
+assert set(top_res.loc[top_res['store_id'] == 'S1', 'txn_id']) == {'T3', 'T1'}
+assert len(top_res) == 4
+```
+
+---
+
+### Problem A08: Cumulative Sum with Value Reset Threshold
+* **Business Context**: Track cumulative customer loyalty spending that resets to 0 every time the user crosses a $500 reward voucher threshold.
+* **Complexity**: Time: $O(N)$, Space: $O(N)$.
+* **Executable Solution**:
+```python
+import pandas as pd
+
+def calculate_loyalty_cycles(transactions: pd.Series, threshold: float = 500.0) -> list:
+    """Iterative accumulator for stateful resets where vectorization is non-trivial."""
+    current_acc = 0.0
+    vouchers_awarded = 0
+    running_balances = []
+    
+    for amount in transactions:
+        current_acc += amount
+        if current_acc >= threshold:
+            vouchers_awarded += int(current_acc // threshold)
+            current_acc = current_acc % threshold
+        running_balances.append(current_acc)
+        
+    return running_balances
+
+# Verification
+txns = pd.Series([150.0, 200.0, 180.0, 50.0])
+# 150 -> 350 -> 530 (Resets to 30) -> 80
+balances = calculate_loyalty_cycles(txns, threshold=500.0)
+assert balances == [150.0, 350.0, 30.0, 80.0]
+```
+
+---
+
+### Problem A09: Vectorized String Parsing with Regular Expression Groups
+* **Business Context**: Extract server IP address, HTTP method, and response status code from semi-structured web access logs.
+* **Executable Solution**:
+```python
+import pandas as pd
+
+def parse_web_logs(log_series: pd.Series) -> pd.DataFrame:
+    regex_pattern = r'(?P<ip>\d{1,3}(?:\.\d{1,3}){3})\s+-\s+\[.*?\]\s+"(?P<method>[A-Z]+)\s+(?P<path>.*?)"\s+(?P<status>\d{3})'
+    extracted = log_series.str.extract(regex_pattern)
+    extracted['status'] = extracted['status'].astype(int)
+    return extracted
+
+# Verification
+logs = pd.Series([
+    '192.168.1.1 - [10/Feb/2026:14:02:11] "GET /api/v1/checkout" 200',
+    '10.0.0.45 - [10/Feb/2026:14:02:15] "POST /api/v1/auth" 401'
+])
+parsed = parse_web_logs(logs)
+assert parsed['ip'].iloc[0] == '192.168.1.1'
+assert parsed['method'].iloc[1] == 'POST'
+assert parsed['status'].iloc[1] == 401
+```
+
+---
+
+### Problem A10: Multi-Condition Vectorized Classification via `np.select`
+* **Business Context**: Categorize inventory parts into critical operational tiers based on lead time, unit cost, and daily demand.
+* **Complexity**: Time: $O(N)$ with zero Python-level loop overhead.
+* **Executable Solution**:
+```python
+import numpy as np
+import pandas as pd
+
+def classify_inventory_criticality(df: pd.DataFrame) -> pd.DataFrame:
+    df_out = df.copy()
+    
+    cond_strategic = (df_out['lead_time_days'] > 60) & (df_out['unit_cost'] > 1000.0)
+    cond_bottleneck = (df_out['lead_time_days'] > 60) & (df_out['daily_demand'] > 50)
+    cond_high_volume = (df_out['daily_demand'] > 100)
+    
+    conditions = [cond_strategic, cond_bottleneck, cond_high_volume]
+    choices = ['Strategic High-Risk', 'Bottleneck Risk', 'High-Volume Standard']
+    
+    df_out['criticality_tier'] = np.select(conditions, choices, default='General Routine')
+    return df_out
+
+# Verification
+inv_df = pd.DataFrame({
+    'part_id': ['P1', 'P2', 'P3', 'P4'],
+    'lead_time_days': [75, 90, 15, 10],
+    'unit_cost': [2500.0, 200.0, 50.0, 10.0],
+    'daily_demand': [5, 80, 150, 10]
+})
+classified = classify_inventory_criticality(inv_df)
+assert classified.loc[classified['part_id'] == 'P1', 'criticality_tier'].values[0] == 'Strategic High-Risk'
+assert classified.loc[classified['part_id'] == 'P2', 'criticality_tier'].values[0] == 'Bottleneck Risk'
+assert classified.loc[classified['part_id'] == 'P3', 'criticality_tier'].values[0] == 'High-Volume Standard'
+assert classified.loc[classified['part_id'] == 'P4', 'criticality_tier'].values[0] == 'General Routine'
+```

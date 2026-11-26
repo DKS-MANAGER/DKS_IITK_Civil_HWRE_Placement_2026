@@ -1,4 +1,4 @@
-# ============================
+﻿# ============================
 # OS
 # ============================
 .DS_Store
@@ -382,3 +382,71 @@ test_write.txt
 scripts/sanitize_files.py
 
 
+# ============================
+# Proprietary Exam Questions, Real OAs & Assessment Papers
+# ============================
+*exam_question*
+*exam-question*
+*exam_questions*
+*exam-questions*
+*exam_paper*
+*exam-paper*
+*exam_papers*
+*exam_leak*
+*exam-leak*
+*real_exam*
+*live_exam*
+*actual_exam*
+*oa_question*
+*oa-question*
+*oa_dump*
+*oa-dump*
+*assessment_dump*
+*campus_assessment*
+*assessment_leak*
+*question_paper*
+*question-paper*
+*_QUESTION_PAPERS_*
+*_EXAM_LEAKS*
+*_EXAM_SOLUTIONS*
+*_REAL_EXAM_*
+exam_questions/
+real_exams/
+oa_questions/
+oa_dumps/
+assessment_papers/
+
+# ============================
+# Scratch, Staging & Automation Scripts (Local-Only)
+# ============================
+*.ps1
+deploy_*.ps1
+**/deploy_*.ps1
+apply_staging_fixes.py
+audit_checker.py
+fix_mcq_options.py
+test_aptitude.py
+test_mcq_consistency.py
+test_write.txt
+test_file.txt
+test_*.txt
+test_*.py
+**/test_*.txt
+**/test_*.py
+validate_*.py
+**/validate_*.py
+*staging*
+*Staging*
+*_staging/
+*_Staging/
+scratch/
+**/scratch/
+
+# ============================
+# MS Office Lock & Temporary Files
+# ============================
+~$*.docx
+~$*.xlsx
+~$*.pptx
+~$*.doc
+~$*.tmp

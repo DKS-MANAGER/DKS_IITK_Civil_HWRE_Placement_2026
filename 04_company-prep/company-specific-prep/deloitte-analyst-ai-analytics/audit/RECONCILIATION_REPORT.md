@@ -1,4 +1,4 @@
-﻿# Audit Discrepancy & Repository Reconciliation Report
+# Audit Discrepancy & Repository Reconciliation Report
 
 * **Document Code**: DEL-AUDIT-RECON-2026
 * **Target Package**: `04_company-prep/company-specific-prep/deloitte-analyst-ai-analytics`
@@ -118,7 +118,7 @@ The apparent discrepancy arose because two different scopes were historically ev
   * $\text{ROI} = (\text{Net Financial Gain} / \text{Investment Cost}) \times 100\%$
 
 ### P1: Candidate Positioning & Academic Research Boundaries (Module 05 Section D)
-* Refactored all 4 candidate project defense modules (Academic Bridge Deterioration ML Model, Streamflow Time-Series, Extreme Precipitation IDF, and OpenFOAM CFD).
+* Refactored all 4 candidate project defense modules (BridgeRisk ML, Streamflow Time-Series, Extreme Precipitation IDF, and OpenFOAM CFD).
 * Strictly framed candidate work around postgraduate academic research, scientific computing pipelines (Python, NumPy, SciPy, Pandas), and numerical validation (Grid Convergence Index).
 * Removed unverified production performance metrics (e.g. unqualified claims of 0.983 ROC-AUC on FHWA dataset), labeling all projects as `[ACADEMIC COMPUTATIONAL RESEARCH - PROTOTYPE BENCHMARK]`.
 * Avoided false claims of commercial enterprise production deployment from academic prototypes.

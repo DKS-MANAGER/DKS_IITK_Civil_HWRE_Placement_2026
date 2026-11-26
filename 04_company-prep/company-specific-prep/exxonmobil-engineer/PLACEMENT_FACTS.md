@@ -13,20 +13,21 @@ All recruitment intelligence in this package is strictly governed by the followi
 
 | Tier | Source Category | Provenance Tag | Definition & Precedence |
 | :---: | :--- | :--- | :--- |
-| **Tier 1 (Primary)** | **Current IITK Notice & Invitation** | `[IITK PLACEMENT SOURCE]` | Active candidate invitation emails, SPO circulars, and official IIT Kanpur recruitment portal notifications for the current drive. Governs confirmed eligibility, test date, and stated format. |
-| **Tier 2 (Official)** | **Corporate Career Disclosures** | `[OFFICIAL COMPANY SOURCE]` | ExxonMobil Global Careers portal, EMSTPL India disclosures, OIMS regulatory filings, and primary job descriptions. Governs company profile, technology centers, and competency expectations. |
-| **Tier 3 (Historical)** | **External Campus Debriefs** | `[CANDIDATE-REPORTED — HISTORICAL]` | Debriefs from prior recruitment cycles at IITs/NITs. Sourced as historical indicators of structure, not binding guarantees for the 2026–27 IITK drive. |
-| **Tier 4 (Pedagogical)**| **Preparation Recommendations** | `[PREPARATION INFERENCE]` | Practice question models, suggested time allocations, and self-assessment benchmark targets. |
-| **Tier 5 (Unknown)** | **Unconfirmed Parameters** | `[UNKNOWN / UNVERIFIED]` | Specific operational details not explicitly confirmed in official 2026–27 communications. |
+| **Tier 1 (Primary)** | **Current IITK Notice & Invitation** | `[IITK PLACEMENT SOURCE]` | Active candidate invitation emails, SPO circulars, and official IIT Kanpur recruitment portal notifications for the current drive (Proforma #6130). Governs confirmed eligibility, test date, and stated format. |
+| **Tier 2 (Official)** | **Corporate Career Disclosures** | `[OFFICIAL COMPANY SOURCE]` | ExxonMobil Global Careers portal, EMSTPL India disclosures, SEC 10-K filings, OIMS regulatory frameworks, and primary job descriptions. Governs company profile, technology centers, and competency expectations. |
+| **Tier 3 (Historical)** | **External Campus Debriefs** | `[CANDIDATE-REPORTED — HISTORICAL]` | Debriefs from prior recruitment cycles at IITs/NITs. Sourced as historical indicators of structure, not binding guarantees for the current drive. |
+| **Tier 4 (Pedagogical)**| **Preparation Recommendations** | `[PREPARATION INFERENCE]` | Practice question models, suggested time allocations, mock interview rubrics, and self-assessment benchmark targets. |
+| **Tier 5 (Unknown)** | **Unconfirmed Parameters** | `[UNKNOWN / UNVERIFIED]` | Specific operational details not explicitly confirmed in official communications. |
 
 ---
 
 ## 2. Verified Corporate Profile & Role Context
 
 * **Operating Entity**: ExxonMobil Services & Technology Private Limited (EMSTPL) `[OFFICIAL COMPANY SOURCE]`.
-* **Primary Technology Hubs**: Bengaluru Technical Center (Bellandur / Mahadevapura, Bengaluru) and Chennai Technology Center `[OFFICIAL COMPANY SOURCE]`.
+* **Primary Technology Hubs**: Bengaluru Technology Center (BTC, RMZ Ecoworld / Mahadevapura, Bengaluru) and Chennai Technology Center `[OFFICIAL COMPANY SOURCE]`.
+* **Corporate Structure**: Reorganized into three primary operating businesses: **Upstream**, **Product Solutions** (Refining, Fuels & Chemicals), and **Low Carbon Solutions** (CCUS, Hydrogen, Lithium, Biofuels) `[OFFICIAL COMPANY SOURCE]`.
 * **Civil / HWRE Alignment**:
-  - **Facilities & Structural Engineering**: Civil infrastructure design, steel framing, heavy foundation analysis, dynamic equipment foundations, dyke containment (API 650), and coastal marine terminal facilities `[OFFICIAL COMPANY SOURCE]`.
+  - **Facilities & Structural Engineering**: Civil infrastructure design, steel framing (IS 800), heavy dynamic equipment foundations (IS 2974), dyke containment basins (API 650), and coastal marine terminal facilities `[OFFICIAL COMPANY SOURCE]`.
   - **Hydraulics & Water Resources (HWRE)**: Pipeline hydraulics, multi-phase flow assurance, transient surge/water hammer analysis (Joukowsky), drainage network design, flood routing, cooling water intake systems, and hydrodynamic sediment scour modeling (FHWA HEC-18) `[PREPARATION INFERENCE]`.
   - **Operations Integrity Management System (OIMS)**: Mandatory 11-element operational safety framework incorporating Stop-Work Authority (SWA), HAZOP reviews, and Layer of Protection Analysis (LOPA) `[OFFICIAL COMPANY SOURCE]`.
 
@@ -34,7 +35,7 @@ All recruitment intelligence in this package is strictly governed by the followi
 
 ## 3. Selection Process Architecture & Evidence Matrix
 
-Recruitment workflows across premier engineering campuses historically follow a structured three-stage funnel:
+Recruitment workflows across premier engineering campuses follow a structured multi-stage evaluation funnel:
 
 ```text
 [Stage 1: Online Screening Assessment]
@@ -43,15 +44,20 @@ Recruitment workflows across premier engineering campuses historically follow a 
    └── Component C: Core Engineering (Civil Fundamentals & Fluid Mechanics)
           │
           ▼
-[Stage 2: Technical Management Interview]
-   ├── Deep dive into SOM, Structural Mechanics, Geotechnical & Foundation Engineering
-   ├── Pipe Flow, Surge Wave Dynamics, Open Channel Flow, and Pump Operating Curves
-   └── Rigorous oral defense of M.Tech Civil/HWRE Thesis, CFD modeling & V&V methodology
+[Stage 2: Group Discussion (GD) Round - As Applicable in Select Drives]
+   ├── Technical / Energy / Sustainability Themes (Energy Security, Net Zero, AI in Energy)
+   └── Professional turn-taking, constructive disagreement, PEEL structure, group synthesis
           │
           ▼
-[Stage 3: Behavioral & Senior Leadership Interview]
-   ├── Stop-Work Authority (SWA) and personal safety culture
-   ├── Cross-disciplinary teamwork and stakeholder communication
+[Stage 3: Technical Management & Project Defense Interview]
+   ├── Deep oral defense of M.Tech Civil/HWRE Thesis, OpenFOAM CFD modeling & V&V methodology
+   ├── Academic project cross-examination (Asset deterioration ML, Streamflow SARIMA, IDF curves)
+   └── Core oral technical viva: Pipe flow, Joukowsky surge, Cavitation NPSH, RCC and soil mechanics
+          │
+          ▼
+[Stage 4: Behavioral & Senior Leadership Interview]
+   ├── Stop-Work Authority (SWA) and personal safety culture under OIMS
+   ├── 18 HR master questions (STAR format) and 9 industrial situational conflict simulations
    └── Long-term career vision in global energy operations & infrastructure
 ```
 
@@ -62,8 +68,7 @@ Recruitment workflows across premier engineering campuses historically follow a 
 | **Online Assessment Notice** | "Psychometric Test" specified in invitation | `[IITK PLACEMENT SOURCE]` | Confirmed by candidate invitation email for current screening round. |
 | **Assessment Platform Vendor** | Aon (CoCubes) / SHL / Mercer Mettl | `[UNKNOWN / UNVERIFIED]` | Historical energy sector campus drives have used Aon and SHL. Current IITK vendor is determined solely by the active test link in the invitation email. |
 | **Assessment Duration** | 60–90 Minutes | `[CANDIDATE-REPORTED — HISTORICAL]` | Prior campus drives report varying test durations depending on sectional composition. Check timer upon test launch. |
-| **Marking Scheme & Negative Marks**| +3/-1 or +1/-0.25 (Practice convention) | `[PREPARATION INFERENCE]` | Official ExxonMobil scoring algorithm is proprietary and not publicly disclosed. Practice negative marking is recommended to build disciplined speed and accuracy. |
-| **Shortlist Cutoffs** | Practice Target: ≥ 70% Net Score | `[PREPARATION INFERENCE]` | **Practice target ≠ Official cutoff.** ExxonMobil shortlists dynamically based on cohort distribution and psychometric thresholds. |
+| **Group Discussion Round** | Conducted in select engineering drives | `[CANDIDATE-REPORTED — HISTORICAL]` | Reported in prior premier engineering campus cycles (e.g., a Tier-1 National Institute of Technology (NIT) August 2026 drive). Covered in full in Modules 07 and 08. |
 | **Technical Interview Focus** | SOM, RCC, Geotech, Pipe Hydraulics, Thesis | `[CANDIDATE-REPORTED — HISTORICAL]` | Consistently reported across historical IIT/NIT engineering recruitment debriefs. |
 | **Behavioral Evaluation** | Safety First, OIMS, Stop-Work Authority | `[OFFICIAL COMPANY SOURCE]` | Grounded in core ExxonMobil operating principles and executive interview guidelines. |
 
@@ -71,12 +76,10 @@ Recruitment workflows across premier engineering campuses historically follow a 
 
 ## 4. Historical Campus Reports Register
 
-Historical student debriefs provide structural indicators but are strictly secondary to current IITK communications:
-
-| Year & Cycle | Institution & Branch | Sourced Format & Experience | Confidence Level | Relevance to 2026–27 Drive |
+| Year & Cycle | Institution & Branch | Sourced Format & Experience | Confidence Level | Relevance to Current Drive |
 | :---: | :--- | :--- | :---: | :--- |
-| **Aug 2026** | **NIT Warangal**<br>(Graduate Engineering Trainee) | Initial online behavioral/psychometric inventory followed by technical evaluation and interviews. | Medium `[CANDIDATE-REPORTED]` | High: Confirms ongoing focus on psychometric/behavioral screening. |
-| **Nov 2024** | **Premier Engineering Campus**<br>(Civil / Infrastructure) | 90-min multi-section assessment via Aon: 60 Qs aptitude (Quant, English, LR, DI) + 30 Qs core technical. | Medium `[CANDIDATE-REPORTED]` | Medium: Demonstrates combined aptitude + core engineering structure. |
+| **Aug 2026** | **a Tier-1 National Institute of Technology (NIT)**<br>(Graduate Engineering Trainee) | Initial online behavioral/psychometric inventory followed by GD round, technical evaluation, and interviews. | Medium `[CANDIDATE-REPORTED]` | High: Confirms ongoing focus on psychometric/behavioral screening and GD feasibility. |
+| **Nov 2024** | **Premier Engineering Campus**<br>(Civil / Infrastructure) | 90-min multi-section assessment via Aon: 60 Qs aptitude + 30 Qs core technical, followed by technical viva. | Medium `[CANDIDATE-REPORTED]` | High: Demonstrates combined aptitude + core engineering structure. |
 | **2023** | **National Institute of Technology**<br>(Mechanical / Civil) | Quantitative problem solving, technical comprehension, and situational interview questions. | Low-Medium `[CANDIDATE-REPORTED]` | Medium: Emphasizes scenario-based situational reasoning. |
 | **2018–19** | **Anna University**<br>(Mechanical / Production) | 60 Qs / 60 mins aptitude battery alongside core technical fundamentals. | Low (Dated) `[CANDIDATE-REPORTED]` | Low: Historical baseline showing long-term presence of quantitative screening. |
 
@@ -93,6 +96,7 @@ Historical student debriefs provide structural indicators but are strictly secon
 | [x] EMSTPL role targets Civil Engineering with core and HWRE hydraulic specialization.       |
 | [x] OIMS process safety, procedural integrity, and Stop-Work Authority are critical filters.  |
 | [x] Technical interview requires deep oral defense of M.Tech thesis research and methodology.  |
+| [x] GD rounds are utilized as selective elimination filters in premier engineering drives.     |
 |                                                                                               |
 | UNVERIFIED / DYNAMIC (DO NOT ASSUME AS FIXED):                                                |
 | [?] Exact testing platform vendor (check active test link URL).                               |

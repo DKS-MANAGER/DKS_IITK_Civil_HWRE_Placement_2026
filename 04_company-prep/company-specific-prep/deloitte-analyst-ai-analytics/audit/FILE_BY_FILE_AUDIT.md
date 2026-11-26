@@ -1,4 +1,4 @@
-﻿# File-by-File Technical Audit & Quality Assessment
+# File-by-File Technical Audit & Quality Assessment
 
 * **Audit Date**: 2026-11-22  
 * **Target Package**: `04_company-prep/company-specific-prep/deloitte-analyst-ai-analytics`  
@@ -32,7 +32,7 @@
 * **Lines**: 542 | **Size**: 42,261 bytes.
 * **Technical Quality**: Enterprise ERP workflows (Source-to-Pay 3-way match, Order-to-Cash DSO calculation, Master vs Transactional data), 8 complete worked business cases, and structured interview defense.
 * **Financial Arithmetic**: All 8 cases visibly tagged `[SYNTHETIC CASE DATA]`. Formulas for LTV, CAC, DSO, and ROI verified.
-* **Candidate Positioning**: Refactored Section D to strictly frame candidate research (Academic Bridge Deterioration ML Model, Streamflow Time-Series, Extreme Precipitation IDF, and OpenFOAM CFD) as postgraduate academic computational modeling and scientific computing pipelines (Python/NumPy/SciPy/Pandas) with zero commercial production deployment claims, tagged `[ACADEMIC COMPUTATIONAL RESEARCH - PROTOTYPE BENCHMARK]`.
+* **Candidate Positioning**: Refactored Section D to strictly frame candidate research (BridgeRisk ML, Streamflow Time-Series, Extreme Precipitation IDF, and OpenFOAM CFD) as postgraduate academic computational modeling and scientific computing pipelines (Python/NumPy/SciPy/Pandas) with zero commercial production deployment claims, tagged `[ACADEMIC COMPUTATIONAL RESEARCH - PROTOTYPE BENCHMARK]`.
 
 ### 6. 06_MOCK_TESTS_QUESTION_BANK_AND_REVISION.md
 * **Lines**: 3,778 | **Size**: 257,448 bytes.

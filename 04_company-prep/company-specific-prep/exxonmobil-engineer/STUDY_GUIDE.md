@@ -1,60 +1,41 @@
-# Study Guide & Sequential Learning Pathways — ExxonMobil Engineer
+# ExxonMobil — Master Study Guide & Structured Learning Pathways
 
-> **Document Type**: Course Roadmap & Topic-by-Topic Sequence  
-> **Target Candidate**: Civil Engineering (B.Tech / M.Tech) with HWRE Specialization targeting ExxonMobil Engineer Campus Selection  
-
----
-
-## 1. The 6-Topic Learning Flow
-
-```text
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                       CONSOLIDATED LEARNING GRAPH                           │
-├─────────────────────────────────────────────────────────────────────────────┤
-│                                                                             │
-│   [01_COMMON_ENGINEERING_APTITUDE] ─► Psychometric, SJT, Data & Speed Drill │
-│               │                                                             │
-│               ▼                                                             │
-│   [02_CIVIL_CORE_ENGINEERING] ──────► 9 Civil Disciplines & 56 Problems     │
-│               │                                                             │
-│               ▼                                                             │
-│   [03_FLUID_MECHANICS_AND_HWRE] ────► Fluids, Open Channel & 12 HWRE Probs  │
-│               │                                                             │
-│               ▼                                                             │
-│   [04_ENERGY_FACILITIES_SAFETY] ────► Flow Assurance, OIMS, SWA & HAZOP     │
-│               │                                                             │
-│               ▼                                                             │
-│   [05_BEHAVIORAL_THESIS_DEFENSE] ───► STAR Stories, HWRE Thesis Defense     │
-│               │                                                             │
-│               ▼                                                             │
-│   [06_MOCK_ASSESSMENTS_REVISION] ───► 4 Timed Mocks (210 Qs) & Cheat Sheet  │
-│                                                                             │
-└─────────────────────────────────────────────────────────────────────────────┘
-```
+> **Target Role:** Engineer (Campus Selection Drive, IIT Kanpur)  
+> **Target Candidate Profile:** Civil Engineering (B.Tech / M.Tech) with HWRE Specialization  
+> **Operating Entity:** ExxonMobil Services & Technology Private Limited (EMSTPL)  
+> **Master Architecture:** 13 Comprehensive Modules covering Written Tests, Group Discussions, Technical Viva, Behavioral STAR & Project Defense.
 
 ---
 
-## 2. Study Pathways by Time Available
+# Master Learning Pathways
 
-### Track A: Emergency Exam-Eve Action Plan (3.5 to 4 Hours)
-* **Block 1 (45 mins)**: Fluid Mechanics & Pipeline Hydraulics in [`03_FLUID_MECHANICS_AND_HWRE_HYDRAULIC_SYSTEMS.md`](03_FLUID_MECHANICS_AND_HWRE_HYDRAULIC_SYSTEMS.md).
-* **Block 2 (60 mins)**: Broad Civil Core Fundamentals in [`02_CIVIL_CORE_ENGINEERING_AND_WORKBOOK.md`](02_CIVIL_CORE_ENGINEERING_AND_WORKBOOK.md).
-* **Block 3 (45 mins)**: Psychometric & Situational Judgment (SJT) in [`01_COMMON_ENGINEERING_APTITUDE_AND_PSYCHOMETRIC.md`](01_COMMON_ENGINEERING_APTITUDE_AND_PSYCHOMETRIC.md).
-* **Block 4 (30 mins)**: Energy Facilities & OIMS Safety in [`04_ENERGY_FACILITIES_FLOW_ASSURANCE_AND_SAFETY_OIMS.md`](04_ENERGY_FACILITIES_FLOW_ASSURANCE_AND_SAFETY_OIMS.md).
-* **Block 5 (40 mins)**: Thesis & STAR Rehearsal in [`05_BEHAVIORAL_INTERVIEW_AND_HWRE_THESIS_DEFENSE.md`](05_BEHAVIORAL_INTERVIEW_AND_HWRE_THESIS_DEFENSE.md).
+Select the pathway that matches your available preparation time:
 
-### Track B: 7-Day Comprehensive Mastery Pathway
-* **Days 1–2**: Civil Core Engineering Fundamentals & 56 Practice Problems (Module 02).
-* **Days 3–4**: Fluid Mechanics, Hydraulic Systems & 12 Production HWRE Problems (Module 03).
-* **Day 5**: Psychometric Assessment, SJT Scenarios & Common Engineering (Module 01).
-* **Day 6**: Flow Assurance, Industrial Facilities & OIMS Safety (Module 04).
-* **Day 7**: Timed Mock Assessments in Module 06 & Thesis Defense in Module 05.
+### Pathway 1: Exam-Eve Action Plan (~3.5 to 4 Hours)
+For rapid, high-impact revision 24 hours prior to the recruitment drive:
+* **Block 1 (45 mins) — Fluid Mechanics & Pipe Flow:** Review Darcy-Weisbach vs. Fanning ($f_D = 4 f_F$), Joukowsky pressure surge ($\Delta P = \rho c \Delta V$), and $\mathrm{NPSH}_A$ cavitation calculations in [Module 03](03_FLUID_MECHANICS_AND_HWRE_HYDRAULIC_SYSTEMS.md) and [Module 09 Domain 1](09_TECHNICAL_INTERVIEW_QUESTION_BANK_CIVIL_HWRE.md).
+* **Block 2 (45 mins) — Thesis & Project Defense:** Rehearse the 2-minute M.Tech thesis pitch aloud, review ASME V&V 20 GCI formulas ($r = 1.414, GCI = 2.55\%$), and review XGBoost TreeSHAP asset deterioration metrics in [Module 05](05_BEHAVIORAL_INTERVIEW_AND_HWRE_THESIS_DEFENSE.md).
+* **Block 3 (45 mins) — Behavioral STAR & Situational Ethics:** Rehearse HR-01 ("Tell me about yourself"), HR-02 ("Why ExxonMobil"), and review the 9 industrial situational scenarios in [Module 10](10_BEHAVIORAL_SITUATIONAL_AND_HR_INTERVIEW_BANK.md).
+* **Block 4 (30 mins) — Corporate Intelligence & OIMS:** Study ExxonMobil's tri-segment structure, Denbury acquisition, Baytown hydrogen, and OIMS 11 elements in [Module 11](11_COMPANY_RESEARCH_OPERATIONS_AND_ENERGY_TRANSITION.md).
+* **Block 5 (45 mins) — Group Discussion Speaking Frameworks:** Practice Framework 01 (Opening), Framework 04 (Disagreeing Constructively), and Framework 09 (Polite Interruptions) aloud using [Module 07](07_GROUP_DISCUSSION_MASTERY_AND_TOPIC_BANK.md).
 
-### Track C: 15-Minute Pre-Test Rapid Checklist
-* Review Section C in [`06_MOCK_ASSESSMENTS_QUESTION_BANK_AND_RAPID_REVISION.md`](06_MOCK_ASSESSMENTS_QUESTION_BANK_AND_RAPID_REVISION.md):
-  - Darcy vs Fanning friction factor ($f = 4 c_f$).
-  - Mohr's circle center and radius.
-  - IS 456 limiting neutral axis depth ($0.53, 0.48, 0.46$).
-  - Terzaghi bearing capacity equation.
-  - Critical depth in rectangular channel ($y_c = (q^2/g)^{1/3}$).
-  - Stop-Work Authority golden rule: Safety overrides schedule 100% of the time.
+---
+
+### Pathway 2: 3-Day Accelerated Sprint
+* **Day 1: Technical Mastery (Civil, HWRE & Fluid Dynamics)**
+  - Morning: Fluid mechanics, pipe networks, pump cavitation, and water hammer ([Module 03](03_FLUID_MECHANICS_AND_HWRE_HYDRAULIC_SYSTEMS.md) & [Module 09 Domain 1](09_TECHNICAL_INTERVIEW_QUESTION_BANK_CIVIL_HWRE.md)).
+  - Afternoon: Core Civil engineering: RCC limit state (IS 456), structural steel (IS 800), and dynamic foundations (IS 2974) ([Module 02](02_CIVIL_CORE_ENGINEERING_AND_WORKBOOK.md) & [Module 09 Domain 4](09_TECHNICAL_INTERVIEW_QUESTION_BANK_CIVIL_HWRE.md)).
+  - Evening: Execute Daily 30-min GD drill on Energy Security and Transition ([Module 07](07_GROUP_DISCUSSION_MASTERY_AND_TOPIC_BANK.md)).
+* **Day 2: Academic Thesis, Projects & Process Safety**
+  - Morning: Exhaustive thesis defense drill—Navier-Stokes, PIMPLE algorithm, SST k-omega, and ASME GCI verification ([Module 05](05_BEHAVIORAL_INTERVIEW_AND_HWRE_THESIS_DEFENSE.md)).
+  - Afternoon: Asset integrity ML model (TreeSHAP) and hydrological streamflow models ([Module 05](05_BEHAVIORAL_INTERVIEW_AND_HWRE_THESIS_DEFENSE.md)).
+  - Evening: Energy facilities, API 650 dykes, OIMS process safety, and Mock GD Simulation 02 ([Module 04](04_ENERGY_FACILITIES_FLOW_ASSURANCE_AND_SAFETY_OIMS.md) & [Module 08](08_MOCK_GROUP_DISCUSSIONS_10_SIMULATIONS.md)).
+* **Day 3: Behavioral Interviews, Company Intelligence & Full Mock Panel**
+  - Morning: Rehearse all 18 HR master questions and 9 industrial situational dilemmas ([Module 10](10_BEHAVIORAL_SITUATIONAL_AND_HR_INTERVIEW_BANK.md)).
+  - Afternoon: Study corporate intelligence, Guyana FPSOs, Denbury CCUS, and BTC Bengaluru ([Module 11](11_COMPANY_RESEARCH_OPERATIONS_AND_ENERGY_TRANSITION.md)).
+  - Evening: Execute Mock Interview 5 (High-Stakes Mixed Panel) and self-score on readiness scorecard ([Module 12](12_FIVE_FULL_MOCK_INTERVIEWS_AND_EVALUATION.md) & [Module 13](13_PRACTICE_TRACKERS_AND_DAILY_PREPARATION_PLANS.md)).
+
+---
+
+### Pathway 3: 7-Day Comprehensive Master Plan
+Follow the day-by-day master schedule detailed in [Module 13: Practice Trackers and Preparation Plans](13_PRACTICE_TRACKERS_AND_DAILY_PREPARATION_PLANS.md).
