@@ -109,6 +109,8 @@ eslintcache
 *.aux
 *.log
 *.pdf
+!civil.pdf
+!HR.pdf
 *.synctex.gz
 *.out
 *.toc
@@ -287,9 +289,17 @@ pnpm-lock.yaml
 # ============================
 # Resumes, CVs, and application letters
 *resume*.pdf
+!civil.pdf
+!HR.pdf
 *cv*.pdf
+!civil.pdf
+!HR.pdf
 *Resume*.pdf
+!civil.pdf
+!HR.pdf
 *CV*.pdf
+!civil.pdf
+!HR.pdf
 *resume*.docx
 *cv*.docx
 *Resume*.docx
@@ -298,6 +308,8 @@ pnpm-lock.yaml
 *cover-letter*
 *statement_of_purpose*
 *sop*.pdf
+!civil.pdf
+!HR.pdf
 *sop*.docx
 
 # Course submissions, lab solutions, and academic records
@@ -307,11 +319,17 @@ student_records/
 transcripts/
 marksheets/
 *transcript*.pdf
+!civil.pdf
+!HR.pdf
 *marksheet*.pdf
+!civil.pdf
+!HR.pdf
 
 # Private thesis drafts and research notes
 *thesis*draft*
 *thesis*.pdf
+!civil.pdf
+!HR.pdf
 *thesis*.docx
 *dissertation*
 private_notes/
